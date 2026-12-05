@@ -1,0 +1,40 @@
+Rival Eleven: credits
+
+The footballers (people-model.js and people-skin.js in this folder) are made from free art, every piece under CC0 1.0
+(public domain): https://creativecommons.org/publicdomain/zero/1.0/
+Thank you to:
+
+MakeHuman team - CC0 1.0 (public domain)
+  MakeHuman team (copyright holders at the CC0 release in September 2020: Data Collection AB, Joel Palmius, Jonas Hauquier)
+  https://github.com/makehumancommunity/makehuman
+  https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+  - the body: the hm08 base mesh (its "body" group, the eye helpers)
+  - the joints the R11 skeleton is placed from, the re-pose
+  - the skin weights, summed onto the R11 bones
+  - skins (young light and dark male), the low-poly eyes, eyebrow001, the hair styles short01, short02, short04, afro01 (their shapes only), read from the zip
+
+MakeHuman community, MPFB2 - CC0 1.0 (public domain)
+  MakeHuman community, MPFB2 (the assets as released under CC0 1.0 by the MakeHuman team)
+  https://github.com/makehumancommunity/mpfb2
+  - the young adult male shape on the base mesh
+  - build: heavier
+  - build: muscular (stocky)
+  - build: lean and muscular (the athletic default)
+  - build: slight
+  - head shape (its difference from caucasian-male-young, on the head only)
+  - face variety: a long oval head
+  - face variety: a square head
+  - face variety: a wider nose
+  - face variety: a jutting chin
+
+Quaternius - CC0 1.0 (public domain)
+  Quaternius (Universal Animation Library, Standard); glTF mirror by J-Ponzo
+  https://quaternius.com/packs/universalanimationlibrary.html
+  - the clips retargeted to the R11 skeleton: Idle_Loop, Walk_Loop, Sprint_Loop (and the jog, made from it), Death01 (the backward fall), Hit_Chest (the stumble's jolt), Dance_Loop and Idle_Talking_Loop (the officials standing)
+  - the clips' data (with the glTF)
+
+three.js (r158), by the three.js authors - https://threejs.org/ - MIT License, see three.LICENSE.txt
+  the 3D drawing of the game
+
+Everything else in Rival Eleven (its code, and what it draws and plays) is its own: all rights reserved, see
+LICENSE.txt.

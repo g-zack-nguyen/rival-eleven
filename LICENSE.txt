@@ -1,0 +1,6 @@
+Rival Eleven
+All rights reserved, (c) 2026 Zack Nguyen
+
+This licence covers Rival Eleven's own code, pictures, sounds and words. The game also uses three.js, under the MIT
+License (its text ships beside the game as three.LICENSE.txt), and free CC0 1.0 (public domain) art, listed in
+CREDITS.txt.
