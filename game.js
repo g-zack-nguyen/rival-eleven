@@ -1,6 +1,6 @@
-/* Rival Eleven 1.0.0: the 35 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
+/* Rival Eleven 1.1.0: the 35 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
 window.R11 = window.R11 || {};
-window.R11.BUILD = "1.0.0-e0a1bf3d4d3d92ff";
+window.R11.BUILD = "1.1.0-b137bb5ebe5b62bd";
 void 0,
 /**
  * @license
@@ -228,7 +228,7 @@ window.CONFIG = {
   'use strict';
 
   R11.CODE_ID = 'rivaleleven';
-  R11.VERSION = '1.0.0';
+  R11.VERSION = '1.1.0';
 
   R11.tune = new Proxy({}, {
     get: function (_, k) {
@@ -303,11 +303,33 @@ window.CONFIG = {
   'use strict';
 
   var down = {}, hit = {}, up = {};
-  var KEYS = {
-    up: ['KeyW', 'ArrowUp'], down: ['KeyS', 'ArrowDown'], left: ['KeyA', 'ArrowLeft'], right: ['KeyD', 'ArrowRight'],
-    sprint: ['ShiftLeft', 'ShiftRight'], pass: ['KeyJ'], shoot: ['KeyK'], through: ['KeyL'], lob: ['KeyI'],
-    switch: ['Space'], pause: ['Escape', 'KeyP'], skip: ['Enter'],
+  var DEFAULT_KEYS = {
+    up: 'ArrowUp', down: 'ArrowDown', left: 'ArrowLeft', right: 'ArrowRight',
+    sprint: 'KeyE', pass: 'KeyS', shoot: 'KeyD', lob: 'KeyA', through: 'KeyW', switch: 'KeyQ',
   };
+  var BINDABLE = ['up', 'down', 'left', 'right', 'sprint', 'pass', 'shoot', 'lob', 'through', 'switch'];
+  var RESERVED = { Escape: 1, Enter: 1, NumpadEnter: 1, Tab: 1, MetaLeft: 1, MetaRight: 1, ContextMenu: 1, OSLeft: 1, OSRight: 1 };
+  var KEYS = {};
+  function setBindings(b) {
+    for (var i = 0; i < BINDABLE.length; i++) {
+      var a = BINDABLE[i], c = b && typeof b[a] === 'string' && !RESERVED[b[a]] ? b[a] : DEFAULT_KEYS[a];
+      KEYS[a] = [c];
+    }
+    KEYS.pause = ['Escape']; KEYS.skip = ['Enter'];
+  }
+  setBindings(null);
+  function keyOf(action) { return (KEYS[action] || [])[0] || ''; }
+  function keyName(code) {
+    if (!code) return '?';
+    var m = /^Key([A-Z])$/.exec(code); if (m) return m[1];
+    m = /^Digit([0-9])$/.exec(code); if (m) return m[1];
+    m = /^Numpad([0-9])$/.exec(code); if (m) return 'Num ' + m[1];
+    m = /^Arrow(Up|Down|Left|Right)$/.exec(code); if (m) return m[1] + ' arrow';
+    m = /^(Shift|Control|Alt)(Left|Right)$/.exec(code); if (m) return m[2] + ' ' + (m[1] === 'Control' ? 'Ctrl' : m[1]);
+    var names = { Space: 'Space', Backspace: 'Backspace', CapsLock: 'Caps Lock', Semicolon: ';', Quote: "'", Comma: ',', Period: '.', Slash: '/',
+      Backslash: '\\', BracketLeft: '[', BracketRight: ']', Minus: '-', Equal: '=', Backquote: '`' };
+    return names[code] || code;
+  }
   var PAD = { pass: 0, shoot: 1, lob: 2, through: 3, switch: 4, sprint: 7, pause: 9, skip: 0 };
 
   var actions = ['pass', 'shoot', 'through', 'lob', 'switch', 'sprint', 'pause', 'skip'];
@@ -384,7 +406,22 @@ window.CONFIG = {
   if (typeof addEventListener === 'function') addEventListener('keydown', function (e) { if (!e.repeat && !typing(e)) menuHit[e.code] = true; });
   function menuKeys() { var m = menuHit; menuHit = {}; return m; }
 
-  R11.Input = { read: read, press: press, hold: hold, KEYS: KEYS, menuKeys: menuKeys, menuPress: function (c) { menuHit[c] = true; } };
+  function controlRows() {
+    var k = function (a) { return keyName(keyOf(a)); };
+    var arrows = keyOf('up') === 'ArrowUp' && keyOf('down') === 'ArrowDown' && keyOf('left') === 'ArrowLeft' && keyOf('right') === 'ArrowRight';
+    var move = arrows ? 'Arrow keys' : [k('up'), k('left'), k('down'), k('right')].join(' ');
+    var p = k('pass'), s = k('shoot');
+    return [
+      ['Move', move, 'Left stick'], ['Sprint', k('sprint') + ' (hold)', 'RT'],
+      ['Pass · Tackle', p + ' (hold for power) · tap ' + p + ' to tackle, hold to close down', 'A'],
+      ['Shoot · Slide', s + ' (hold for power) · ' + s + ' slides off the ball', 'B'],
+      ['Through ball · Second presser', k('through'), 'Y'], ['Cross · Lofted pass', k('lob'), 'X'],
+      ['Switch player', k('switch'), 'LB'], ['Pause', 'Esc', 'Menu'],
+    ];
+  }
+
+  R11.Input = { read: read, controlRows: controlRows, press: press, hold: hold, KEYS: KEYS, menuKeys: menuKeys, menuPress: function (c) { menuHit[c] = true; },
+    setBindings: setBindings, keyOf: keyOf, keyName: keyName, DEFAULT_KEYS: DEFAULT_KEYS, BINDABLE: BINDABLE, RESERVED: RESERVED };
 })(window.R11 = window.R11 || {});
 ;
 (function (R11) {
@@ -396,6 +433,7 @@ window.CONFIG = {
     settings: {
       halfMinutes: 5, difficulty: 1, offside: true, fouls: true, shootout: false, autoSwitch: true,
       camZoom: 1, camHeight: 1, graphics: 'auto', showFps: false, volume: 0.7, radar: true, night: true,
+      keys: {},
     },
     results: [],
     created: '', lastPlayed: '',
@@ -10433,7 +10471,8 @@ window.CONFIG = {
       var kind = setup[sideKey + 'Tab'] || team.kind || 'nation';
       ['nation', 'club'].forEach(function (k) {
         var any = S.teams().some(function (t) { return t.kind === k; }); if (!any) return;
-        var tb = el('button', 'kind' + (kind === k ? ' on' : ''), k === 'nation' ? 'Nations' : 'Clubs');
+        var count = S.teams().filter(function (t) { return t.kind === k; }).length;
+        var tb = el('button', 'kind' + (kind === k ? ' on' : ''), (k === 'nation' ? 'National teams' : 'Clubs') + ' · ' + count);
         tb.addEventListener('click', function () { fire('tab', { side: sideKey, kind: k }); });
         tabs.appendChild(tb);
       });
@@ -10522,7 +10561,10 @@ window.CONFIG = {
     w.appendChild(el('h2', '', 'Controls'));
     w.appendChild(controlsTable());
     if (d.beforeKickoff) w.appendChild(el('div', 'hint', 'Press any key to kick off'));
-    else { var r = el('div', 'row'); r.appendChild(backBtn('Back', d.backTo || 'back')); w.appendChild(r); }
+    else {
+      var r = el('div', 'row'); r.appendChild(backBtn('Back', d.backTo || 'back'));
+      r.appendChild(btn('Change keys', 'changeKeys', false, d.backTo)); w.appendChild(r);
+    }
   }
   function pause(w, d) {
     w.appendChild(el('h2', '', 'Paused'));
@@ -10589,6 +10631,18 @@ window.CONFIG = {
     row('Radar', choice('radar', [[true, 'On'], [false, 'Off']]));
     row('Volume', choice('volume', [[0, 'Off'], [0.35, 'Low'], [0.7, 'Normal'], [1, 'Loud']]));
     w.appendChild(t);
+    w.appendChild(el('h3', 'sub', 'Keyboard'));
+    var LABELS = { up: 'Move up', down: 'Move down', left: 'Move left', right: 'Move right', sprint: 'Sprint', pass: 'Pass · tackle',
+      shoot: 'Shoot · slide', lob: 'Lofted pass · cross', through: 'Through ball · second presser', switch: 'Switch player' };
+    var kt = el('table', 'set keys');
+    R11.Input.BINDABLE.forEach(function (a) {
+      var tr = el('tr'); tr.appendChild(el('td', 'k', LABELS[a] || a));
+      var td = el('td'), b = el('button', 'chip keybtn', esc(keyLabel(a)));
+      b.addEventListener('click', function () { captureKey(a, b); });
+      td.appendChild(b); tr.appendChild(td); kt.appendChild(tr);
+    });
+    w.appendChild(kt);
+    var kr = el('div', 'row'); kr.appendChild(btn('Default keys', 'resetKeys')); w.appendChild(kr);
     var sv = el('div', 'saveblock');
     var copy = btn('Copy save code', 'copySave'); sv.appendChild(copy);
     var ta = el('textarea', 'code'); ta.placeholder = 'Paste a save code here to move your settings and results from another browser'; ta.id = 'importCode';
@@ -10598,6 +10652,17 @@ window.CONFIG = {
     w.appendChild(sv);
     w.appendChild(el('div', 'note', 'Graphics changes take effect at the next match (edge smoothing after the page is reloaded). Your settings and results stay on this device.'));
     var r = el('div', 'row'); r.appendChild(backBtn('Back', d.backTo || 'toTitle')); w.appendChild(r);
+  }
+
+  function captureKey(action, b) {
+    b.textContent = 'Press a key · Esc cancels'; b.classList.add('wait');
+    function onKey(e) {
+      if (e.repeat) return;
+      e.preventDefault(); e.stopPropagation();
+      removeEventListener('keydown', onKey, true);
+      fire('bindKey', { action: action, code: e.code === 'Escape' ? null : e.code });
+    }
+    addEventListener('keydown', onKey, true);
   }
 
   function results(w, d) {
@@ -10628,18 +10693,15 @@ window.CONFIG = {
     w.appendChild(row);
   }
 
+  function keyLabel(a) { return R11.Input.keyName(R11.Input.keyOf(a)); }
   function controlsTable() {
-    var rows = [
-      ['Move', 'W A S D', 'Left stick'], ['Sprint', 'Shift (hold)', 'RT'],
-      ['Pass · Tackle', 'J (hold for power) · tap J to tackle, hold to close down', 'A'],
-      ['Shoot · Slide', 'K (hold for power) · K slides off the ball', 'B'],
-      ['Through ball · Second presser', 'L', 'Y'], ['Cross · Lofted pass', 'I', 'X'],
-      ['Switch player', 'Space', 'LB'], ['Pause', 'Esc', 'Menu'],
-    ];
+    var rows = R11.Input.controlRows();
     var t = el('table', 'controls');
     t.appendChild(el('tr', '', '<th></th><th>Keyboard</th><th>Gamepad</th>'));
     rows.forEach(function (r) { t.appendChild(el('tr', '', '<td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td>')); });
-    return t;
+    var wrap = el('div', 'ctlwrap'); wrap.appendChild(t);
+    wrap.appendChild(el('div', 'note', 'Change the keys in Settings > Keyboard.'));
+    return wrap;
   }
   function scoreLine(m) {
     var a = m.teams[0], b = m.teams[1];
@@ -10684,6 +10746,7 @@ window.CONFIG = {
   var save = R11.Save.load();
   var set = save.settings;
   function applySettings() {
+    R11.Input.setBindings(set.keys);
     window.CONFIG.half_minutes.value = set.halfMinutes;
     R11.Sound.setVolume(set.volume);
     R11.HUD.showRadar = set.radar;
@@ -10764,6 +10827,14 @@ window.CONFIG = {
   Sc.on('newTeams', function () { showSelect(); });
   Sc.on('team', function (a) {
     setup[a.side] = a.id;
+    if (a.side === 'away') setup.awayChosen = true;
+    else if (!setup.awayChosen) {
+      var mine = Sc.teamById(a.id), theirs = Sc.teamById(setup.away);
+      if (mine && theirs && mine.kind !== theirs.kind) {
+        var alt = Sc.teams().filter(function (t) { return t.kind === mine.kind && t.id !== mine.id; })[0];
+        if (alt) { setup.away = alt.id; setup.awayTab = mine.kind; setup.awayPicked = null; }
+      }
+    }
     if (setup.home === setup.away) { var all = Sc.teams(); setup[a.side === 'home' ? 'away' : 'home'] = all.filter(function (t) { return t.id !== a.id; })[0].id; }
     if (a.side === 'home') { setup.formation = null; setup.lineup = null; setup.homeKit = 'home'; }
     setup.awayPicked = null;
@@ -10795,6 +10866,14 @@ window.CONFIG = {
     if (m && (a.key === 'offside' || a.key === 'fouls' || a.key === 'shootout' || a.key === 'difficulty')) m.o[a.key] = a.value;
     showSettings();
   });
+  Sc.on('bindKey', function (a) {
+    var I = R11.Input, keys = set.keys = set.keys || {}, old = I.keyOf(a.action);
+    if (!a.code || I.RESERVED[a.code]) { showSettings(); return; }
+    I.BINDABLE.forEach(function (other) { if (other !== a.action && I.keyOf(other) === a.code) keys[other] = old; });
+    keys[a.action] = a.code;
+    R11.Save.write(); applySettings(); showSettings();
+  });
+  Sc.on('resetKeys', function () { set.keys = {}; R11.Save.write(); applySettings(); showSettings(); });
   Sc.on('copySave', function () {
     var code = R11.Save.exportCode();
     var ta = document.getElementById('importCode'); if (ta) { ta.value = code; ta.select(); }
@@ -10811,6 +10890,10 @@ window.CONFIG = {
   Sc.on('results', function () { Sc.show('results', { results: save.results }); });
   Sc.on('controls', function () { Sc.show('controls', { backTo: 'toTitle' }); });
   Sc.on('pauseControls', function () { Sc.show('controls', { backTo: 'toPause' }); });
+  Sc.on('changeKeys', function (back) {
+    settingsMsg = ''; showSettings(back === 'toPause' ? 'toPause' : 'toTitle');
+    var k = document.querySelector('#ui .keys'); if (k && k.scrollIntoView) k.scrollIntoView({ block: 'center' });
+  });
   Sc.on('back', function () { Sc.show('title'); });
   Sc.on('resume', function () { scene = 'play'; Sc.hide(); });
   Sc.on('restart', function () { scene = 'play'; newMatch(false); });
@@ -10903,18 +10986,26 @@ window.CONFIG = {
         var hint = '';
         var r = m.restart;
         if (r && r.ready && r.team === m.human.team && m.human.pid === r.taker && scene === 'play') {
-          hint = r.type === 'throwin' ? 'J short throw · I long throw · aim with W A S D' :
-            r.type === 'penalty' ? 'K shoot · hold for power · aim with W / S' :
-            r.type === 'corner' ? 'I cross (hold for power) · W / S near or far post · J short' :
-            r.type === 'kickoff' ? 'J pass to kick off' : 'J pass · I lofted · K shoot · aim with W A S D';
+          var K = keyLabels();
+          hint = r.type === 'throwin' ? K.pass + ' short throw · ' + K.lob + ' long throw · aim with ' + K.move :
+            r.type === 'penalty' ? K.shoot + ' shoot · hold for power · aim with ' + K.up + ' / ' + K.down :
+            r.type === 'corner' ? K.lob + ' cross (hold for power) · ' + K.up + ' / ' + K.down + ' near or far post · ' + K.pass + ' short' :
+            r.type === 'kickoff' ? K.pass + ' pass to kick off' : K.pass + ' pass · ' + K.lob + ' lofted · ' + K.shoot + ' shoot · aim with ' + K.move;
         }
         if (r && r.type === 'penalty' && r.team !== m.human.team && m.human.team >= 0 && scene === 'play') {
-          hint = m.human.keeperDive === undefined ? 'Your keeper: hold W or S and press K to dive · or wait' : 'Your keeper is set';
+          var K2 = keyLabels();
+          hint = m.human.keeperDive === undefined ? 'Your keeper: hold ' + K2.up + ' or ' + K2.down + ' and press ' + K2.shoot + ' to dive · or wait' : 'Your keeper is set';
         }
         R11.HUD.draw(scene === 'title' || scene === 'menu' || R11.View.mode === 'intro' ? null : m, { hint: hint });
         if (set.showFps) { fpsN++; fpsT += frameDt; if (fpsT > 0.5) { fps = fpsN / fpsT; fpsN = 0; fpsT = 0; } drawFps(); }
       }
     } catch (e) { R11.report('draw', e); }
+  }
+  function keyLabels() {
+    var I = R11.Input, n = function (a) { return I.keyName(I.keyOf(a)); };
+    var arrows = I.keyOf('up') === 'ArrowUp' && I.keyOf('down') === 'ArrowDown' && I.keyOf('left') === 'ArrowLeft' && I.keyOf('right') === 'ArrowRight';
+    return { pass: n('pass'), shoot: n('shoot'), lob: n('lob'), through: n('through'), up: n('up'), down: n('down'),
+      move: arrows ? 'the arrow keys' : [n('up'), n('left'), n('down'), n('right')].join(' ') };
   }
   function drawFps() {
     var c = document.getElementById('hud').getContext('2d');

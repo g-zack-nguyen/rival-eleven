@@ -10,14 +10,15 @@ version.
 
 ## Controls
 
-- **Move**: W A S D (gamepad: Left stick)
-- **Sprint**: Shift (hold) (gamepad: RT)
-- **Pass · Tackle**: J (hold for power) · tap J to tackle, hold to close down (gamepad: A)
-- **Shoot · Slide**: K (hold for power) · K slides off the ball (gamepad: B)
-- **Through ball · Second presser**: L (gamepad: Y)
-- **Cross · Lofted pass**: I (gamepad: X)
-- **Switch player**: Space (gamepad: LB)
+- **Move**: Arrow keys (gamepad: Left stick)
+- **Sprint**: E (hold) (gamepad: RT)
+- **Pass · Tackle**: S (hold for power) · tap S to tackle, hold to close down (gamepad: A)
+- **Shoot · Slide**: D (hold for power) · D slides off the ball (gamepad: B)
+- **Through ball · Second presser**: W (gamepad: Y)
+- **Cross · Lofted pass**: A (gamepad: X)
+- **Switch player**: Q (gamepad: LB)
 - **Pause**: Esc (gamepad: Menu)
+- Every key can be changed in Settings > Keyboard.
 
 Enter presses the main button of a screen; Esc goes back, or pauses the match. The match also pauses when its window
 loses focus.
@@ -42,7 +43,7 @@ new version is out, the game says **New version ready** with an **Update now** b
 ## These files
 
 The finished game for GitHub Pages: 16 files in one folder, no sub-folders. A new version replaces all of them
-in one commit. Version 1.0.0 (build 1.0.0-e0a1bf3d4d3d92ff).
+in one commit. Version 1.1.0 (build 1.1.0-b137bb5ebe5b62bd).
 
 Rival Eleven itself: all rights reserved, see LICENSE.txt. The 3D world is drawn with three.js, under the MIT License:
 see three.LICENSE.txt. The free art the footballers are made from: see CREDITS.txt.

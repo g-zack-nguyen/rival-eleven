@@ -1,4 +1,4 @@
-/* Rival Eleven 1.0.0: the 1 stylesheet(s) of the game in their order, then the offline part of this folder. */
+/* Rival Eleven 1.1.0: the 1 stylesheet(s) of the game in their order, then the offline part of this folder. */
 html, body { margin: 0; height: 100%; background: #05070d; overflow: hidden; color: #eef2f8;
   font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }
 #view, #hud { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
@@ -54,7 +54,10 @@ canvas.badge { border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,0.5); }
 .kit { padding: 8px 12px; display: flex; align-items: center; gap: 6px; font-size: 14px; }
 .kit .sw { width: 14px; height: 14px; border-radius: 3px; display: inline-block; border: 1px solid rgba(255,255,255,0.4); }
 .kit.on, .kind.on, .chip.on, .team.on, .benchrow.on, .dot.on { border-color: #ffd34d; background: rgba(255,211,77,0.16); }
-.kinds { display: flex; gap: 6px; margin-bottom: 8px; } .kind { padding: 6px 14px; font-size: 14px; }
+.kinds { display: flex; gap: 6px; margin-bottom: 10px; } .kind { flex: 1; padding: 10px 14px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; }
+h3.sub { margin: 22px 0 6px; font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: #c9d3e4; font-weight: 700; }
+.keybtn { min-width: 150px; text-align: center; } .keybtn.wait { border-color: #ffd34d; background: rgba(255,211,77,0.22); color: #ffe9a8; }
+.ctlwrap .note { margin-top: 10px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; max-height: max(42vh, calc(100vh - 540px)); overflow-y: auto; padding-right: 4px; }
 .team { display: flex; align-items: center; gap: 8px; padding: 6px 8px; font-size: 13px; text-align: left; }
 .team .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
