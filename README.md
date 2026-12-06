@@ -1,6 +1,6 @@
 # Rival Eleven
 
-An original 3D football game for a desktop browser: one 11-a-side exhibition match against a computer team, filmed like a TV broadcast. It plays offline after the first visit.
+An original 3D football game for a desktop browser: 11-a-side matches against computer teams, filmed like a TV broadcast, with 48 nations and the clubs of 16 country leagues, player ratings, a career, league seasons, cups and international tournaments. It plays offline after the first visit.
 
 **Play:** https://g-zack-nguyen.github.io/rival-eleven/
 
@@ -10,14 +10,16 @@ version.
 
 ## Controls
 
-- **Move**: Arrow keys (gamepad: Left stick)
-- **Sprint**: E (hold) (gamepad: RT)
-- **Pass · Tackle**: S (hold for power) · tap S to tackle, hold to close down (gamepad: A)
-- **Shoot · Slide**: D (hold for power) · D slides off the ball (gamepad: B)
-- **Through ball · Second presser**: W (gamepad: Y)
-- **Cross · Lofted pass**: A (gamepad: X)
-- **Switch player**: Q (gamepad: LB)
-- **Pause**: Esc (gamepad: Menu)
+- **Move**: Arrow keys · gamepad: Left stick
+- **Sprint**: E (hold) · gamepad: RT
+- **Pass · Tackle**: S pass to the man you aim at · defending: tap S to tackle, hold to close down · gamepad: A
+- **Shoot · Team press**: D shoot, hold for power · defending: hold D and a teammate presses too · gamepad: B
+- **Curve shot**: hold Z and shoot with D: a placed shot that curls into the corner · gamepad: RB + B
+- **Lofted pass, cross · Slide**: A lofted pass or cross · defending: A slide tackle · gamepad: X
+- **Through ball · Keeper out**: W through ball · defending: hold W and your keeper comes out · gamepad: Y
+- **Switch player**: Q · gamepad: LB
+- **Your keeper with the ball**: S throw or roll · A long kick · W throw into space · D driven kick · aim with the arrow keys (goal kicks too: S is a short pass) · gamepad: A · X · Y · B
+- **Pause**: Esc · gamepad: Menu
 - Every key can be changed in Settings > Keyboard.
 
 Enter presses the main button of a screen; Esc goes back, or pauses the match. The match also pauses when its window
@@ -25,7 +27,7 @@ loses focus.
 
 ## Keep your progress
 
-Your settings and past results are saved in this browser, on this computer. Keep them safe:
+Your settings, your results and your career, league season, cup and tournament progress are saved in this browser, on this computer. Keep them safe:
 
 - Safari on a Mac: File > Add to Dock keeps Rival Eleven as an app with its own saved progress. Safari may clear a
   site's data after 7 days without a visit.
@@ -43,7 +45,7 @@ new version is out, the game says **New version ready** with an **Update now** b
 ## These files
 
 The finished game for GitHub Pages: 16 files in one folder, no sub-folders. A new version replaces all of them
-in one commit. Version 1.1.0 (build 1.1.0-b137bb5ebe5b62bd).
+in one commit. Version 1.2.0 (build 1.2.0-832f83c78f7b709a).
 
 Rival Eleven itself: all rights reserved, see LICENSE.txt. The 3D world is drawn with three.js, under the MIT License:
 see three.LICENSE.txt. The free art the footballers are made from: see CREDITS.txt.

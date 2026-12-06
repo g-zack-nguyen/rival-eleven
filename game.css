@@ -1,4 +1,4 @@
-/* Rival Eleven 1.1.0: the 1 stylesheet(s) of the game in their order, then the offline part of this folder. */
+/* Rival Eleven 1.2.0: the 1 stylesheet(s) of the game in their order, then the offline part of this folder. */
 html, body { margin: 0; height: 100%; background: #05070d; overflow: hidden; color: #eef2f8;
   font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }
 #view, #hud { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
@@ -88,6 +88,80 @@ textarea.code { width: min(640px, 90vw); height: 54px; background: rgba(255,255,
 
 .tip { position: absolute; right: 24px; bottom: 54px; width: 268px; text-align: left; background: rgba(8,14,28,0.86); border: 1px solid rgba(255,211,77,0.5); border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.45; }
 .tip b { color: #ffd34d; } .tip span { display: block; margin-top: 4px; color: #9aa6bb; font-size: 12px; } .tip .btn { display: block; min-width: 0; padding: 8px 18px; margin: 10px 0 0; font-size: 14px; }
+
+.ovr { display: inline-block; flex: 0 0 auto; min-width: 26px; padding: 2px 4px; border-radius: 5px; font-size: 12px; font-weight: 800; font-style: normal;
+  line-height: 1.25; text-align: center; letter-spacing: 0; color: #0b1328; background: #9aa6bb; }
+.ovr.hi { background: #ffd34d; } .ovr.mid { background: #eef2f8; } .ovr.lo { background: #9aa6bb; }
+.ovr.end, .as.end { margin-left: auto; }
+.screen.select { padding-top: 18px; } .screen.select h2 { font-size: 30px; margin-bottom: 12px; }
+.side { padding: 12px 14px; }
+.side-head { margin-bottom: 8px; } .side-head .tname { min-width: 0; }
+.tnums { display: flex; align-items: center; gap: 10px; margin-top: 4px; font-size: 13px; font-weight: 600; color: #c9d3e4; white-space: nowrap; letter-spacing: 0; }
+.tnums .lvl { letter-spacing: 1px; } .tnums .tov { display: inline-flex; align-items: center; gap: 5px; }
+.tnums .tsub { color: #9aa6bb; } .tnums .tsub b { color: #eef2f8; }
+.kits { margin-bottom: 8px; } .kit { padding: 7px 12px; }
+.kinds { margin-bottom: 8px; } .kind { padding: 9px 14px; }
+.team .ovr { margin-left: auto; }
+.picker { position: relative; display: flex; flex-direction: column; height: clamp(250px, calc(100vh - 352px), 660px); }
+.picker .grid { max-height: none; flex: 1 1 auto; min-height: 0; align-content: start; gap: 3px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.picker .grid .team { gap: 6px; padding: 3px 6px; line-height: 16px; }
+.picker .grid .team .ovr { font-size: 11.5px; line-height: 15px; min-width: 20px; padding: 1px 3px; }
+.picker .grid.c3 .team { gap: 5px; padding: 3px 5px; font-size: 12px; }
+.leagues { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin-bottom: 8px; flex: 0 0 auto; }
+.league { pointer-events: auto; cursor: pointer; font-family: inherit; color: #eef2f8; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 8px; display: flex; align-items: center; gap: 7px; padding: 3px 7px; font-size: 13px; line-height: 16px; font-weight: 600; text-align: left; min-width: 0; }
+.league:hover, .league:focus, .team:hover, .team:focus { border-color: rgba(255,255,255,0.45); outline: none; }
+.league .ln { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.league.on { border-color: #ffd34d; background: rgba(255,211,77,0.16); }
+.lgtitle { display: flex; align-items: center; gap: 9px; margin: 0 0 6px; font-size: 15px; line-height: 18px; font-weight: 700; flex: 0 0 auto; }
+.lgtitle .cnt { margin-left: auto; color: #8f9bb0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; }
+.more { position: absolute; left: 0; right: 0; bottom: 0; height: 38px; box-sizing: border-box; padding-bottom: 3px; display: none; align-items: flex-end; justify-content: center;
+  background: linear-gradient(180deg, rgba(11,15,26,0) 0%, rgba(11,15,26,0.93) 64%); pointer-events: none; }
+.more.on { display: flex; }
+.morebtn { pointer-events: auto; cursor: pointer; font-family: inherit; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: #ffd34d;
+  background: rgba(8,14,28,0.94); border: 1px solid rgba(255,211,77,0.45); border-radius: 12px; padding: 3px 12px; }
+.morebtn:hover, .morebtn:focus { border-color: #ffd34d; outline: none; }
+.foot-row { align-items: center; margin-top: 12px; }
+.foot-row .opts { display: flex; align-items: center; gap: 2px; margin: 0 20px 0 0; }
+.optk { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #8f9bb0; margin-right: 8px; }
+.sheetbox { gap: 18px; }
+.sheetbox .bench { width: 300px; }
+.dot { min-width: 0; box-sizing: border-box; padding: 3px; justify-content: center; overflow: hidden; }
+.dtop { display: flex; align-items: center; gap: 5px; line-height: 17px; }
+.dot .dn { display: block; max-width: 100%; font-size: 11.5px; line-height: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dot i { line-height: 12px; }
+.dot .dtop .ovr { font-size: 11px; min-width: 22px; padding: 1px 3px; }
+.dot.out .dtop .ovr { box-shadow: 0 0 0 2px #e8743b; }
+.dot.on i { color: #e9d9a0; }
+.sheettop { align-items: center; gap: 18px; min-height: 38px; }
+.views { display: flex; gap: 4px; } .views .kind { flex: 0 0 auto; padding: 7px 14px; font-size: 14px; }
+.forms { display: flex; align-items: center; }
+.formk { font-size: 14px; color: #c9d3e4; letter-spacing: 0.02em; } .formk b { color: #ffd34d; margin-left: 6px; }
+.cardcol { width: 290px; text-align: left; }
+.pcard { background: rgba(8,14,28,0.72); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 12px 14px; text-align: left; }
+.pch { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; min-height: 26px; }
+.pch .pnum { min-width: 26px; text-align: center; font-size: 13px; padding: 2px 0; border-radius: 5px; background: rgba(255,255,255,0.1); }
+.pch .pname { line-height: 1.2; overflow-wrap: anywhere; }
+.pch .ovr { margin-left: auto; font-size: 15px; padding: 3px 7px; min-width: 32px; }
+.psub { color: #9aa6bb; font-size: 13px; margin: 3px 0 8px; }
+.pplace { font-size: 13px; color: #c9d3e4; margin: -2px 0 8px; }
+.srow { display: grid; grid-template-columns: 74px 1fr 26px; align-items: center; gap: 8px; font-size: 13px; padding: 3px 0; }
+.pcard.cmp .srow { grid-template-columns: 74px 1fr 26px 28px; }
+.srow .sl { color: #c9d3e4; } .srow .sv { text-align: right; font-weight: 800; }
+.srow .st { height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; overflow: hidden; } .srow .sf { display: block; height: 100%; border-radius: 4px; }
+.sd { font-size: 12px; font-weight: 700; text-align: right; } .sd.up { color: #56d17a; } .sd.down { color: #f07a5a; } .sd.same { color: #8f9bb0; }
+.psec { margin: 8px 0 2px; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #8f9bb0; }
+.pfoot, .phint { margin-top: 8px; color: #8f9bb0; font-size: 12px; }
+.benchrow .ovr.end + .stam { margin-left: 8px; }
+.benchrow .bn { flex: 0 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.benchrow i { flex: 0 0 auto; white-space: nowrap; }
+.benchrow .as { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: #9aa6bb; white-space: nowrap; }
+.subsbox .list { width: 320px; }
+.scoreline, .scorers, table.stats { flex-shrink: 0; }
+.screen { justify-content: safe center; }
+.screen.halftime, .screen.fulltime { overflow-y: auto; }
+.luf { display: flex; align-items: center; gap: 6px; } .luf .ovr { font-size: 11px; letter-spacing: 0; }
+.lur .ovr { margin-left: 8px; font-size: 11px; min-width: 22px; padding: 1px 3px; }
 .r11-update { position: fixed; top: 18px; right: 18px; z-index: 50; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 18px; background: rgba(8, 14, 28, 0.92); border: 1px solid rgba(255, 211, 77, 0.5); border-radius: 12px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); color: #eef2f8; font-size: 15px; pointer-events: auto; }
 .r11-update.r11-on { display: flex; }
 .r11-update-text { margin-right: 4px; font-weight: 700; letter-spacing: 0.04em; }
