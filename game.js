@@ -1,6 +1,6 @@
-/* Rival Eleven 1.2.0: the 55 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
+/* Rival Eleven 1.2.1: the 55 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
 window.R11 = window.R11 || {};
-window.R11.BUILD = "1.2.0-832f83c78f7b709a";
+window.R11.BUILD = "1.2.1-e048722fb73acf4c";
 void 0,
 /**
  * @license
@@ -38,7 +38,7 @@ window.CONFIG = {
   dribble_far: { value: 1.6, min: 0.8, max: 3, step: 0.05 },
   dribble_spring: { value: 9.0, min: 3, max: 20, step: 0.5 },
   first_touch_easy: { value: 10, min: 4, max: 20, step: 0.5 },
-  first_touch_risk: { value: 0.55, min: 0, max: 1.5, step: 0.05 },
+  first_touch_risk: { value: 0.45, min: 0, max: 1.5, step: 0.05 },
 
   pass_arrive_base: { value: 4.5, min: 2, max: 8, step: 0.25 },
   pass_arrive_per_m: { value: 0.12, min: 0, max: 0.3, step: 0.01 },
@@ -49,13 +49,13 @@ window.CONFIG = {
   shot_speed_min: { value: 13, min: 8, max: 20, step: 0.5 },
   shot_speed_max: { value: 31, min: 22, max: 40, step: 0.5 },
   shot_curl: { value: 9, min: 0, max: 25, step: 0.5 },
-  pass_error: { value: 0.09, min: 0, max: 0.3, step: 0.005 },
+  pass_error: { value: 0.08, min: 0, max: 0.3, step: 0.005 },
   loft_error: { value: 0.06, min: 0, max: 0.3, step: 0.005 },
   shot_error: { value: 0.12, min: 0, max: 0.3, step: 0.005 },
   loft_drop_short: { value: 4, min: 0, max: 10, step: 0.5 },
   header_error: { value: 0.12, min: 0, max: 0.4, step: 0.005 },
   through_arrive: { value: 6, min: 3, max: 10, step: 0.25 },
-  kick_pressure_cost: { value: 0.9, min: 0, max: 3, step: 0.05 },
+  kick_pressure_cost: { value: 0.5, min: 0, max: 3, step: 0.05 },
   sweet_spot_gain: { value: 0.6, min: 0.2, max: 1, step: 0.05 },
 
   tackle_radius: { value: 0.75, min: 0.3, max: 1.4, step: 0.05 },
@@ -102,16 +102,16 @@ window.CONFIG = {
   easy_slide_rate: { value: 0.15, min: 0, max: 2, step: 0.05 },
   normal_slide_rate: { value: 0.35, min: 0, max: 2, step: 0.05 },
   hard_slide_rate: { value: 0.55, min: 0, max: 2, step: 0.05 },
-  easy_think: { value: 0.7, min: 0.1, max: 1.2, step: 0.01 },
+  easy_think: { value: 0.9, min: 0.1, max: 1.2, step: 0.01 },
   normal_think: { value: 0.38, min: 0.1, max: 1.2, step: 0.01 },
   hard_think: { value: 0.26, min: 0.1, max: 1.2, step: 0.01 },
-  easy_choice_noise: { value: 0.3, min: 0, max: 0.6, step: 0.01 },
+  easy_choice_noise: { value: 0.45, min: 0, max: 0.6, step: 0.01 },
   normal_choice_noise: { value: 0.12, min: 0, max: 0.6, step: 0.01 },
   hard_choice_noise: { value: 0.06, min: 0, max: 0.6, step: 0.01 },
   easy_offside_noise: { value: 2.6, min: 0, max: 5, step: 0.1 },
   normal_offside_noise: { value: 1.7, min: 0, max: 5, step: 0.1 },
   hard_offside_noise: { value: 1.0, min: 0, max: 5, step: 0.1 },
-  easy_kick_error: { value: 1.8, min: 0.3, max: 3, step: 0.05 },
+  easy_kick_error: { value: 2.2, min: 0.3, max: 3, step: 0.05 },
   normal_kick_error: { value: 1, min: 0.3, max: 3, step: 0.05 },
   hard_kick_error: { value: 0.8, min: 0.3, max: 3, step: 0.05 },
   easy_keeper_react: { value: 0.08, min: -0.2, max: 0.3, step: 0.01 },
@@ -120,7 +120,7 @@ window.CONFIG = {
   easy_keeper_catch: { value: -0.12, min: -0.5, max: 0.5, step: 0.01 },
   normal_keeper_catch: { value: 0, min: -0.5, max: 0.5, step: 0.01 },
   hard_keeper_catch: { value: 0.06, min: -0.5, max: 0.5, step: 0.01 },
-  easy_keeper_stop: { value: -0.14, min: -0.5, max: 0.5, step: 0.01 },
+  easy_keeper_stop: { value: -0.22, min: -0.5, max: 0.5, step: 0.01 },
   normal_keeper_stop: { value: 0, min: -0.5, max: 0.5, step: 0.01 },
   hard_keeper_stop: { value: 0.05, min: -0.5, max: 0.5, step: 0.01 },
   easy_keeper_pen_read: { value: 0.3, min: 0, max: 1, step: 0.01 },
@@ -376,13 +376,143 @@ window.CONFIG = {
   celeb_hug_sway: { value: 11, min: 0, max: 20, step: 1 },
   people_catch_lead: { value: 0.32, min: 0.1, max: 0.6, step: 0.02 },
   people_catch_gather: { value: 0.36, min: 0.12, max: 0.5, step: 0.02 },
+  ai_chase_ease_coming: { value: 2, min: 0, max: 8, step: 0.25 },
+  ai_chase_stop: { value: 0.3, min: 0.05, max: 1.5, step: 0.05 },
+  ai_chase_sprint_from: { value: 1.5, min: 0, max: 8, step: 0.25 },
+  ai_chase_close_speed: { value: 1.5, min: 0, max: 4, step: 0.1 },
+  ai_chase_keep: { value: 0.25, min: 0, max: 1, step: 0.05 },
+  ai_press_keep: { value: 1.0, min: 0, max: 4, step: 0.1 },
+  ai_press_behind_ramp: { value: 1.0, min: 0, max: 3, step: 0.25 },
+  ai_person_absent_after: { value: 0.4, min: 0, max: 2, step: 0.05 },
+  ai_person_contain_dist: { value: 3, min: 1, max: 6, step: 0.25 },
+  ai_person_close_speed: { value: 1.5, min: 0, max: 5, step: 0.1 },
+  ai_person_stand_keep: { value: 1.5, min: 0, max: 5, step: 0.1 },
+  ai_tackle_reach: { value: 1.9, min: 1, max: 2.5, step: 0.05 },
+  ai_commit_after: { value: 0.4, min: 0.1, max: 3, step: 0.05 },
+  ai_counter_time: { value: 0, min: 0, max: 5, step: 0.25 },
+  ai_counter_range: { value: 12, min: 0, max: 30, step: 1 },
+  ai_lob_lane_shut: { value: 0.6, min: 0, max: 1, step: 0.05 },
+  ai_lob_value: { value: 1, min: 0, max: 1.5, step: 0.05 },
+  ai_commit_zone: { value: 3, min: 1, max: 5, step: 0.1 },
+  ai_commit_go: { value: 0.8, min: 0.2, max: 2, step: 0.05 },
+  ai_commit_close: { value: 4, min: 0.5, max: 7, step: 0.25 },
+  ai_commit_box: { value: 1, min: 0, max: 1, step: 1 },
+  ai_commit_person: { value: 1.3, min: 1, max: 4, step: 0.1 },
+  ai_person_hold_speed: { value: 99, min: 0, max: 99, step: 0.25 },
+  ai_person_move_speed: { value: 1.0, min: 0.2, max: 3, step: 0.1 },
+  ai_chase_busy_max: { value: 0.5, min: 0, max: 99, step: 0.05 },
+  ai_chase_busy_cost: { value: 2, min: 0, max: 5, step: 0.25 },
+  ai_throwin_jog: { value: 0.9, min: 0, max: 1, step: 0.05 },
+  ai_throwin_brake: { value: 4, min: 0.5, max: 6, step: 0.25 },
+  ai_throwin_delay: { value: 0.15, min: 0, max: 1.5, step: 0.05 },
+  ai_freekick_aim: { value: 1, min: 0, max: 1, step: 1 },
+  ai_intercept_person_soft: { value: 1, min: 0, max: 1, step: 1 },
+  ai_intercept_person_pace: { value: 0.6, min: 0.3, max: 1, step: 0.05 },
+  ai_commit_reach: { value: 1.4, min: 1, max: 2, step: 0.05 },
+  ai_commit_side_reach: { value: 1.25, min: 0.8, max: 2, step: 0.05 },
+  ai_commit_person_reach: { value: 1.25, min: 0.8, max: 2, step: 0.05 },
+  ai_commit_face: { value: 25, min: 10, max: 90, step: 5 },
+  ai_commit_side_max: { value: 120, min: 60, max: 180, step: 5 },
+  ai_commit_kick_gap: { value: 0.15, min: 0, max: 0.3, step: 0.01 },
+  ai_commit_last: { value: 0.5, min: 0, max: 1.2, step: 0.05 },
+  ai_commit_last_share: { value: 0.4, min: 0, max: 1, step: 0.05 },
+  ai_commit_go_gap: { value: 0.95, min: 0.35, max: 1.5, step: 0.05 },
+  ai_commit_go_sprint: { value: 1, min: 0, max: 1, step: 1 },
+  ai_commit_once: { value: 1, min: 0, max: 1, step: 1 },
+  ai_commit_min_odds: { value: 0, min: 0, max: 0.8, step: 0.05 },
+  ai_contain_lead_max: { value: 0.3, min: 0, max: 2, step: 0.05 },
+  ai_second_press: { value: 1, min: 0, max: 1, step: 1 },
+  ai_second_time: { value: 0, min: 0, max: 3, step: 0.1 },
+  ai_second_range: { value: 12, min: 0, max: 30, step: 1 },
+  ai_contain_lead_scope: { value: 2, min: 0, max: 2, step: 1 },
+  ai_tackle_clear_hit: { value: 0, min: 0, max: 2, step: 1 },
+  ai_shot_press: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  ai_shot_press_xg: { value: 0.06, min: 0, max: 0.3, step: 0.01 },
+  control_idle_chase: { value: 1, min: 0, max: 1, step: 1 },
+  control_receive_cone: { value: 60, min: 0, max: 90, step: 1 },
+  throwin_pick_cone: { value: 30, min: 5, max: 90, step: 1 },
+  throwin_space: { value: 10, min: 4, max: 20, step: 0.5 },
+  throwin_space_long: { value: 16, min: 8, max: 30, step: 0.5 },
+  throwin_stick_out: { value: 0.05, min: 0, max: 0.5, step: 0.01 },
+  control_chase_agree: { value: 1, min: 0, max: 1, step: 1 },
+  control_chase_grace: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  control_throwin_keep_off: { value: 1, min: 0, max: 1, step: 1 },
+  tackle_press_start: { value: 1, min: 0, max: 1, step: 1 },
+  tackle_assist_reach: { value: 2.2, min: 1, max: 2.5, step: 0.05 },
+  tackle_buffer_reach: { value: 3.2, min: 1.9, max: 5, step: 0.1 },
+  tackle_buffer_t: { value: 0.3, min: 0, max: 0.6, step: 0.05 },
+  control_throwin_margin: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  tackle_assist_clear: { value: 0.45, min: 0, max: 1, step: 0.05 },
+  tackle_press_side_max: { value: 120, min: 60, max: 180, step: 5 },
+  throwin_pickup_dist: { value: 0.8, min: 0.2, max: 2, step: 0.05 },
+  throwin_pickup_speed: { value: 1.0, min: 0.2, max: 3, step: 0.1 },
+  throwin_pickup_t: { value: 0.4, min: 0.1, max: 1.2, step: 0.05 },
+  throwin_stand_back: { value: 0.25, min: 0.1, max: 0.8, step: 0.05 },
+  throwin_hold_up: { value: 0.15, min: 0, max: 0.4, step: 0.01 },
+  throwin_hold_back: { value: 0.05, min: -0.2, max: 0.4, step: 0.01 },
+  throwin_release_fwd: { value: 0.4, min: 0, max: 0.8, step: 0.01 },
+  throwin_release_up: { value: 0.25, min: 0, max: 0.6, step: 0.01 },
+  throwin_turn_rate: { value: 6, min: 2, max: 14, step: 0.5 },
+  throwin_face_tol: { value: 15, min: 0, max: 60, step: 1 },
+  slide_won_speed: { value: 0.6, min: 0.2, max: 1, step: 0.05 },
+  slide_won_back: { value: 0.9, min: 0, max: 2, step: 0.05 },
+  tackle_clean_goalside: { value: 0.6, min: 0, max: 1, step: 0.05 },
+  kick_react_facing: { value: 0.16, min: 0, max: 0.4, step: 0.01 },
+  kick_react_face_deg: { value: 70, min: 10, max: 180, step: 5 },
+  leg_block_reach: { value: 0.75, min: 0.42, max: 1.2, step: 0.01 },
+  leg_block_chance: { value: 0, min: 0, max: 1, step: 0.05 },
+  tackle_commit_win: { value: 1, min: 0.2, max: 1, step: 0.05 },
+  poke_reach: { value: 0.7, min: 0.3, max: 1.2, step: 0.05 },
+  poke_rate: { value: 1, min: 0, max: 10, step: 0.25 },
+  poke_face_deg: { value: 60, min: 10, max: 120, step: 5 },
+  poke_hit: { value: 0.1, min: 0.03, max: 0.3, step: 0.01 },
+  poke_dur: { value: 0.3, min: 0.1, max: 0.6, step: 0.01 },
+  restart_room: { value: 6, min: 0, max: 12, step: 0.5 },
+  duel_front: { value: 0.05, min: -0.3, max: 0.3, step: 0.01 },
+  duel_side: { value: 0.04, min: -0.3, max: 0.3, step: 0.01 },
+  duel_behind: { value: -0.2, min: -0.5, max: 0.3, step: 0.01 },
+  duel_clean: { value: 0.06, min: 0, max: 0.3, step: 0.01 },
+  duel_clean_bd: { value: 0.35, min: 0.1, max: 0.54, step: 0.01 },
+  duel_exposed: { value: 0.05, min: 0, max: 0.3, step: 0.01 },
+  duel_tired: { value: 0.25, min: 0, max: 1, step: 0.05 },
+  duel_min: { value: 0.12, min: 0, max: 1, step: 0.01 },
+  duel_max: { value: 0.82, min: 0, max: 1, step: 0.01 },
+  duel_behind_foul: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  easy_duel_win: { value: 0.9, min: 0.5, max: 1.5, step: 0.01 },
+  normal_duel_win: { value: 1, min: 0.5, max: 1.5, step: 0.01 },
+  hard_duel_win: { value: 1.05, min: 0.5, max: 1.5, step: 0.01 },
+  poke_win: { value: 0.8, min: 0, max: 1.5, step: 0.05 },
+  tackle_miss_beaten: { value: 0.4, min: 0, max: 1.5, step: 0.05 },
+  tackle_assist_extra: { value: 0.25, min: 0, max: 0.6, step: 0.05 },
+  tackle_block_reach: { value: 0.9, min: 0.3, max: 1.5, step: 0.05 },
+  tackle_block_chance: { value: 0.6, min: 0, max: 1, step: 0.05 },
+  cushion_ahead: { value: 0.35, min: 0, max: 1, step: 0.05 },
+  cushion_min_t: { value: 0.25, min: 0.1, max: 0.6, step: 0.05 },
+  cushion_soft_h: { value: 0.45, min: 0.11, max: 0.75, step: 0.01 },
+  throwin_keep_dist: { value: 2.15, min: 0, max: 4, step: 0.05 },
+  duel_through: { value: 0.3, min: 0, max: 0.6, step: 0.05 },
+  duel_assist_late: { value: 0.5, min: 0, max: 1, step: 0.05 },
+  slide_won_back_person: { value: 1.5, min: 0, max: 3, step: 0.05 },
+  throwin_hold_blend: { value: 0.12, min: 0.02, max: 0.5, step: 0.01 },
+  throwin_hand_gap: { value: 0.24, min: 0.2, max: 0.34, step: 0.01 },
+  view_restart_cut: { value: 5, min: 0, max: 40, step: 0.5 },
+  block_poke_t: { value: 0.3, min: 0, max: 0.8, step: 0.05 },
+  throwin_lift_ahead: { value: 0.5, min: 0.25, max: 0.8, step: 0.01 },
+  throwin_foot_down: { value: 0.06, min: 0.02, max: 0.2, step: 0.01 },
+  throwin_twist_turn: { value: 6.5, min: 3, max: 14, step: 0.5 },
+  view_assist_gap: { value: 4, min: 0, max: 10, step: 0.5 },
+  cushion_blend: { value: 0.08, min: 0.02, max: 0.3, step: 0.01 },
+  cushion_out: { value: 0.3, min: 0.05, max: 0.6, step: 0.05 },
+  cushion_chest_y: { value: 1.05, min: 0.8, max: 1.4, step: 0.05 },
+  cushion_ball_ease: { value: 0.05, min: 0, max: 0.2, step: 0.01 },
+  beaten_lean: { value: 0.3, min: 0, max: 1, step: 0.05 },
 };
 ;
 (function (R11) {
   'use strict';
 
   R11.CODE_ID = 'rivaleleven';
-  R11.VERSION = '1.2.0';
+  R11.VERSION = '1.2.1';
 
   R11.tune = new Proxy({}, {
     get: function (_, k) {
@@ -1097,6 +1227,7 @@ window.CONFIG = {
       heightBoost: 0,
       animPhase: 0,
       queued: null,
+      throwHold: false,
       stats: { passes: 0, passesDone: 0, shots: 0, tackles: 0, saves: 0, goals: 0 },
     };
   }
@@ -1192,12 +1323,13 @@ window.CONFIG = {
   function faceStep(p, dt) {
     var it = p.intent, a = p.act, ty = a ? a.type : '';
     var aim = a ? actionFace(a) : null;
-    if (aim !== null) { p.facing = M.turnToward(p.facing, aim, (KICKS[ty] ? T.kick_turn_rate : T.action_turn_rate) * dt); return; }
+    var cap = p.throwHold || ty === 'throwin' ? T.throwin_turn_rate : 1e9;
+    if (aim !== null) { p.facing = M.turnToward(p.facing, aim, Math.min(KICKS[ty] ? T.kick_turn_rate : T.action_turn_rate, cap) * dt); return; }
     if (ty === 'fall' || ty === 'gk_dive' || ty === 'slide') return;
     var sp = p.speed, moving = sp > 0.6, rate, target;
-    if (it.jockey) { p.facing = M.turnToward(p.facing, Math.atan2(it.faceZ, it.faceX), T.turn_rate_slow * 1.2 * dt); return; }
+    if (it.jockey) { p.facing = M.turnToward(p.facing, Math.atan2(it.faceZ, it.faceX), Math.min(T.turn_rate_slow * 1.2, cap) * dt); return; }
     if (!moving && !it.face) return;
-    rate = faceRate(sp);
+    rate = Math.min(faceRate(sp), cap);
     var run = moving ? Math.atan2(p.vel.z, p.vel.x) : p.facing;
     if (it.face) {
       var look = Math.atan2(it.faceZ, it.faceX);
@@ -1262,27 +1394,44 @@ window.CONFIG = {
     return { f: dx * c + dz * s, s: -dx * s + dz * c, d: Math.sqrt(dx * dx + dz * dz) };
   }
 
-  function dribble(p, b, dt, near) {
-    var r = p.who.ratings, skill = (r.dribbling || 70) / 99;
-    var sp = p.speed;
+  function dribbleAhead(p, near) {
+    var skill = (p.who.ratings.dribbling || 70) / 99, sp = p.speed;
     var ahead = M.lerp(T.dribble_close, T.dribble_far, M.clamp((sp - 2) / (T.player_sprint_speed - 2), 0, 1));
     if (p.act && !p.act.done && p.act.hit < 5) ahead = Math.min(ahead, 0.5);
     if (near && near.d < 3.2) ahead = Math.min(ahead, M.lerp(0.55, 0.85, 1 - skill));
-    var fx = Math.cos(p.facing), fz = Math.sin(p.facing);
-    var tx = p.pos.x + fx * ahead, tz = p.pos.z + fz * ahead;
-    if (near && sp < 3 && near.d < 2.2) {
+    return ahead;
+  }
+  function dribbleSpring(p) { return T.dribble_spring * (0.75 + 0.5 * ((p.who.ratings.dribbling || 70) / 99)); }
+  function touchOffset(p, near, ahead, out) {
+    out.x = Math.cos(p.facing) * ahead; out.z = Math.sin(p.facing) * ahead;
+    if (near && p.speed < 3 && near.d < 2.2) {
       var ox = p.pos.x - near.p.pos.x, oz = p.pos.z - near.p.pos.z, od = Math.sqrt(ox * ox + oz * oz) || 1;
-      tx = p.pos.x + ox / od * 0.55; tz = p.pos.z + oz / od * 0.55;
+      out.x = ox / od * 0.55; out.z = oz / od * 0.55;
+    }
+    return out;
+  }
+
+  var tOff = { x: 0, z: 0 };
+  function dribble(p, b, dt, near, cushion) {
+    var sp = p.speed;
+    var ahead = dribbleAhead(p, near);
+    var tx, tz;
+    if (cushion > 0) {
+      var run = sp > 0.5 ? Math.atan2(p.vel.z, p.vel.x) : p.facing;
+      ahead = cushion; tx = p.pos.x + Math.cos(run) * cushion; tz = p.pos.z + Math.sin(run) * cushion;
+    } else {
+      touchOffset(p, near, ahead, tOff);
+      tx = p.pos.x + tOff.x; tz = p.pos.z + tOff.z;
     }
     var dx = b.pos.x - p.pos.x, dz = b.pos.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz);
     var reach = 1.05 + ahead * 0.9;
-    if (d > reach + 0.9 || b.pos.y > 0.7) return false;
-    var k = T.dribble_spring * (0.75 + 0.5 * skill);
+    if (d > reach + 0.9 || (b.pos.y > 0.7 && !(cushion > 0))) return false;
+    var k = dribbleSpring(p);
     b.vel.x = p.vel.x + (tx - b.pos.x) * k;
     b.vel.z = p.vel.z + (tz - b.pos.z) * k;
     var bs = Math.sqrt(b.vel.x * b.vel.x + b.vel.z * b.vel.z), cap = sp + 3.5;
     if (bs > cap) { b.vel.x *= cap / bs; b.vel.z *= cap / bs; }
-    b.vel.y = 0;
+    if (!(cushion > 0)) b.vel.y = 0;
     return true;
   }
 
@@ -1290,6 +1439,7 @@ window.CONFIG = {
     ACT: ACT, KICKS: KICKS, make: make, move: move, topSpeed: topSpeed,
     startAction: startAction, stepAction: stepAction, canPlay: canPlay,
     ballLocal: ballLocal, dribble: dribble, faceOff: faceOff, faceRate: faceRate, runUpLength: runUpLength,
+    dribbleAhead: dribbleAhead, dribbleSpring: dribbleSpring, touchOffset: touchOffset,
   };
 })(window.R11 = window.R11 || {});
 ;
@@ -9714,10 +9864,42 @@ window.CONFIG = {
 
   function pressCost(p, c, side) {
     var d = M.dist2(p.pos, c.pos);
-    if (-side * (p.pos.x - c.pos.x) < -0.4 && c.speed > T.ai_press_behind_speed && M.dist2(c.pos, { x: -side * P.HALF_L, z: 0 }) > T.ai_press_behind_from) {
-      d += T.ai_press_behind_cost + T.ai_press_behind_per_speed * c.speed;
+    if (-side * (p.pos.x - c.pos.x) < -0.4 && M.dist2(c.pos, { x: -side * P.HALF_L, z: 0 }) > T.ai_press_behind_from) {
+      var ramp = cfg('ai_press_behind_ramp', 1.0), sp0 = T.ai_press_behind_speed;
+      var w = ramp > 0 ? M.clamp((c.speed - (sp0 - ramp)) / (2 * ramp), 0, 1) : (c.speed > sp0 ? 1 : 0);
+      d += w * (T.ai_press_behind_cost + T.ai_press_behind_per_speed * c.speed);
     }
     return d;
+  }
+
+  function cfg(k, d) {
+    var c = window.CONFIG && window.CONFIG[k];
+    if (c === undefined || c === null) return d;
+    return typeof c === 'object' ? c.value : c;
+  }
+
+  function busyFor(m, p) {
+    var t = 0, a = p.act;
+    if (a && (a.type === 'fall' || a.type === 'stumble' || a.type === 'slide')) t = Math.max(0, a.dur - a.t);
+    if (p.beatenUntil && p.beatenUntil > m.t) t = Math.max(t, p.beatenUntil - m.t);
+    return t;
+  }
+
+  function personEngaged(m, br, h, c, side) {
+    if (!h || h.off) return false;
+    if (h.act && (h.act.type === 'tackle' || h.act.type === 'slide')) return true;
+    var dx = c.pos.x - h.pos.x, dz = c.pos.z - h.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 1e-6;
+    var goal = { x: -side * P.HALF_L, z: 0 };
+    var goalSide = -side * (h.pos.x - c.pos.x) > 0.4 || M.dist2(h.pos, goal) < M.dist2(c.pos, goal) - 0.8;
+    if (br.personStandT === undefined) br.personStandT = -1;
+    if (goalSide && d < cfg('ai_person_contain_dist', 3)) {
+      if (h.speed > cfg('ai_person_move_speed', 0.5)) { br.personStandT = -1; return true; }
+      if (c.speed < cfg('ai_person_hold_speed', 99)) {
+        if (br.personStandT < 0) br.personStandT = m.t;
+        if (m.t - br.personStandT < cfg('ai_person_stand_keep', 1.5)) return true;
+      }
+    } else if (h.speed > cfg('ai_person_move_speed', 0.5)) br.personStandT = -1;
+    return d < 15 && (h.vel.x * dx + h.vel.z * dz) / d > cfg('ai_person_close_speed', 1.5);
   }
 
   function plan(m, team) {
@@ -9746,21 +9928,47 @@ window.CONFIG = {
 
     var players = m.players, best = null, bestT = 1e9, second = null, secondT = 1e9;
     var closestToCarrier = null, cd = 1e9, cover = null, cvd = 1e9;
+    var hp = m.human && m.human.team === team && owner && owner.team !== team && m.human.pid >= 0 ? players[m.human.pid] : null;
+    var absent = false;
+    if (hp) {
+      if (personEngaged(m, br, hp, owner, side)) br.personEngT = m.t;
+      absent = m.t - (br.personEngT === undefined ? -1e9 : br.personEngT) > cfg('ai_person_absent_after', 0.4);
+    }
+    br.personAbsent = absent;
+    var prevChaser = br.chaser, prevPresser = br.presser, keepT = 1e9, keepD = 1e9;
+    var chaseKeep = cfg('ai_chase_keep', 0.25), pressKeep = cfg('ai_press_keep', 1.0);
+    var ids = [], costs = [];
     for (i = 0; i < players.length; i++) {
       var p = players[i]; if (p.team !== team || p.off || p.isGK && !P.inBox(-side, b.pos)) continue;
       if (p.isGK) continue;
+      var busy = busyFor(m, p);
       if (!owner) {
         if (b.lastKick && b.lastKick.by === p.id && m.t - b.lastKick.t < 0.8) continue;
         R11.Match.intercept(m, p, 0.9, icpt);
-        var tt = icpt.t;
+        var tt = icpt.t + busy;
+        if (busy > cfg('ai_chase_busy_max', 99)) tt += cfg('ai_chase_busy_cost', 0);
         if (b.lastKick && b.lastKick.pass && b.lastKick.team === team && b.lastKick.receiver === p.id) tt -= 0.6;
+        if (p.id === prevChaser && busy <= 0 && PL.canPlay(p)) keepT = tt;
+        ids.push(p.id); costs.push(tt);
         if (tt < bestT) { second = best; secondT = bestT; best = p; bestT = tt; }
         else if (tt < secondT) { second = p; secondT = tt; }
       } else if (owner.team !== team) {
-        var d = pressCost(p, owner, side);
+        if (absent && p === hp) continue;
+        var d = pressCost(p, owner, side) + busy * 6;
+        if (p.id === prevPresser && busy <= 0 && PL.canPlay(p)) keepD = d;
+        ids.push(p.id); costs.push(d);
         if (d < cd) { cover = closestToCarrier; cvd = cd; closestToCarrier = p; cd = d; }
         else if (d < cvd) { cover = p; cvd = d; }
       }
+    }
+    var k;
+    if (!owner && best && keepT < 1e9 && prevChaser !== best.id && keepT < bestT + chaseKeep) {
+      best = players[prevChaser]; bestT = keepT; second = null; secondT = 1e9;
+      for (k = 0; k < ids.length; k++) if (ids[k] !== best.id && costs[k] < secondT) { secondT = costs[k]; second = players[ids[k]]; }
+    }
+    if (owner && owner.team !== team && closestToCarrier && keepD < 1e9 && prevPresser !== closestToCarrier.id && keepD < cd + pressKeep) {
+      closestToCarrier = players[prevPresser]; cd = keepD; cover = null; cvd = 1e9;
+      for (k = 0; k < ids.length; k++) if (ids[k] !== closestToCarrier.id && costs[k] < cvd) { cvd = costs[k]; cover = players[ids[k]]; }
     }
     br.chaser = best ? best.id : -1;
     br.chaseT = bestT;
@@ -9769,7 +9977,25 @@ window.CONFIG = {
     br.presser = closestToCarrier && !inHands ? closestToCarrier.id : -1;
     var trap = owner && owner.team !== team && (Math.abs(owner.pos.z) > P.HALF_W - 9 || R11.lv(m, team, 'double_press') > 0.5 || br.mood > 0.25);
     br.cover = cover ? cover.id : -1;
-    br.press2 = trap && cover && !inHands && cvd < 14 ? cover.id : -1;
+    br.counter = !!(owner && owner.team !== team && cover && !inHands && br.switchT !== undefined && m.t - br.switchT < cfg('ai_counter_time', 0) &&
+      M.dist2(cover.pos, owner.pos) < cfg('ai_counter_range', 12) && -side * (cover.pos.x - b.pos.x) > -1);
+    br.press2 = (trap && cover && !inHands && cvd < 14) || br.counter ? cover.id : -1;
+    br.second = false;
+    if (owner && owner.team !== team && !inHands && br.press2 < 0 && cfg('ai_second_press', 1) >= 0.5) {
+      for (k = 0; k < ids.length; k++) {
+        var qb = players[ids[k]];
+        if (qb.commitOn === owner.id && qb.commitSpell === owner.gotBallAt && qb.beatenUntil > m.t) { br.secondOn = owner.id; br.secondSpell = owner.gotBallAt; br.secondT = m.t; br.secondBy = qb.id; }
+      }
+      if (br.secondOn === owner.id && br.secondSpell === owner.gotBallAt && m.t - br.secondT <= cfg('ai_second_time', 0) + 1e-6) {
+        var sec = null, sd = 1e9;
+        for (k = 0; k < ids.length; k++) {
+          var qs = players[ids[k]];
+          if (qs.id === br.secondBy || qs.id === br.presser || (m.human && m.human.team === team && qs.id === m.human.pid)) continue;
+          if (costs[k] < sd) { sd = costs[k]; sec = qs; }
+        }
+        if (sec && M.dist2(sec.pos, owner.pos) < cfg('ai_second_range', 12)) { br.press2 = sec.id; br.second = true; }
+      }
+    }
     br.humanPresser = -1;
     if (br.humanPress && m.t - br.humanPress < 0.25 && owner && owner.team !== team && !inHands) {
       var hd = 1e9;
@@ -9890,6 +10116,12 @@ window.CONFIG = {
 
   function sharp(m, p) { return R11.levelOf(m, p.team); }
 
+  function cfg(k, d) {
+    var c = window.CONFIG && window.CONFIG[k];
+    if (c === undefined || c === null) return d;
+    return typeof c === 'object' ? c.value : c;
+  }
+
   function goTo(p, x, z, urgency, stopDist) {
     var dx = x - p.pos.x, dz = z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz), it = p.intent;
     var sd = stopDist === undefined ? 0.6 : stopDist;
@@ -9902,6 +10134,38 @@ window.CONFIG = {
   }
   function face(p, x, z) { p.intent.face = true; p.intent.faceX = x - p.pos.x; p.intent.faceZ = z - p.pos.z; }
 
+  function chaseRun(m, p, urgency) {
+    var b = m.ball, it = p.intent;
+    R11.Match.intercept(m, p, 0.9, icpt);
+    var ix = icpt.x - p.pos.x, iz = icpt.z - p.pos.z, d = Math.sqrt(ix * ix + iz * iz);
+    var ox = p.pos.x - b.pos.x, oz = p.pos.z - b.pos.z, ol = Math.sqrt(ox * ox + oz * oz) || 1;
+    var coming = (b.vel.x * ox + b.vel.z * oz) / ol;
+    face(p, b.pos.x, b.pos.z);
+    var lk = b.lastKick, h = m.human;
+    var soft = !!(lk && lk.pass && h && h.team >= 0 && lk.team === h.team && p.team !== h.team && cfg('ai_intercept_person_soft', 0) >= 0.5 && R11.levelOf(m, p.team) < 2);
+    if (coming > cfg('ai_chase_ease_coming', 2)) {
+      goTo(p, icpt.x, icpt.z, urgency, 0.05);
+      it.sprint = d > 2.5;
+      return d;
+    }
+    var u = M.clamp(urgency, 0, 1);
+    if (soft) u = Math.min(u, cfg('ai_intercept_person_pace', 1));
+    if (d >= cfg('ai_chase_stop', 0.3)) {
+      it.mx = ix / d; it.mz = iz / d; it.want = u;
+      it.sprint = !soft && d > cfg('ai_chase_sprint_from', 1.5) && p.stamina > 0.15;
+    } else { it.mx = 0; it.mz = 0; it.want = 0; it.sprint = false; }
+    if (coming < -0.3) {
+      var hs = Math.sqrt(b.vel.x * b.vel.x + b.vel.z * b.vel.z);
+      var need = (hs + cfg('ai_chase_close_speed', 1.5)) / PL.topSpeed(p, it.sprint);
+      if (it.want < need) {
+        if (d < 0.05) { it.mx = b.vel.x / (hs || 1); it.mz = b.vel.z / (hs || 1); }
+        else { it.mx = ix / d; it.mz = iz / d; }
+        it.want = Math.min(1, need);
+      }
+    }
+    return d;
+  }
+
   function think(m, p, dt) {
     var it = p.intent;
     it.jockey = false; it.face = false; it.sprint = false;
@@ -9912,10 +10176,13 @@ window.CONFIG = {
     if (m.phase === 'goal') { celebrateOrReturn(m, p); return; }
     if (m.phase === 'stopped' || m.phase === 'kickoff') {
       var r = m.restart;
-      goTo(p, p.target.x, p.target.z, r && p.id === r.taker ? 0.9 : 0.6, 0.3);
+      if (r && r.type === 'throwin' && p.id === r.taker && !p.throwHold && cfg('ai_throwin_jog', 0) > 0) runTo(p, p.target.x, p.target.z, cfg('ai_throwin_jog', 0), false, cfg('ai_throwin_brake', 2.5), 0.3);
+      else goTo(p, p.target.x, p.target.z, r && p.id === r.taker ? 0.9 : 0.6, 0.3);
       if (p.targetHold && M.dist2(p.pos, p.target) < 0.9) { it.face = true; it.faceX = p.targetFaceX; it.faceZ = p.targetFaceZ; }
+      if (r && r.type === 'throwin' && p.id === r.taker && p.throwHold && !p.act && !takerIsHuman(m, r)) throwAim(m, p, r);
+      if (r && (r.type === 'freekick' || r.type === 'indirect') && p.id === r.taker && !p.act && !takerIsHuman(m, r) && cfg('ai_freekick_aim', 0) >= 0.5) freeKickAim(m, p, r);
       if (r && r.ready && p.id === r.taker && !p.act && !takerIsHuman(m, r)) {
-        if (!r.aiDelay) r.aiDelay = m.t + (r.type === 'kickoff' ? 0.4 : 0.6 + m.rng.next() * 0.9);
+        if (!r.aiDelay) r.aiDelay = m.t + (r.type === 'kickoff' ? 0.4 : r.type === 'throwin' && cfg('ai_throwin_delay', 0) > 0 ? cfg('ai_throwin_delay', 0) * (1 + m.rng.next()) : 0.6 + m.rng.next() * 0.9);
         if (m.t >= r.aiDelay) setPiece(m, p, r);
       }
       if (p.act && r && p.id === r.taker) faceKick(m, p);
@@ -9924,16 +10191,17 @@ window.CONFIG = {
     if (m.phase !== 'play') { it.want = 0; return; }
 
     if (m.owner === p.id) { carrier(m, p, dt); return; }
-    if (p.act) { it.want = Math.min(it.want, 0.4); return; }
+    if (p.act) {
+      if (p.act.type === 'tackle' && p.act.data && p.act.data.ai) { tackleStep(m, p); return; }
+      it.want = Math.min(it.want, 0.4); return;
+    }
 
     if (aerial(m, p)) return;
 
     var attacking = br.phase === 'attack';
     if (!attacking || m.owner < 0) {
       if (br.chaser === p.id || br.chaser2 === p.id) {
-        R11.Match.intercept(m, p, 0.9, icpt);
-        goTo(p, icpt.x, icpt.z, br.chaser === p.id ? 1 : 0.8, 0.05);
-        it.sprint = M.dist2(p.pos, icpt) > 2.5;
+        chaseRun(m, p, br.chaser === p.id ? 1 : 0.8);
         maybeQueueClear(m, p);
         return;
       }
@@ -10071,28 +10339,69 @@ window.CONFIG = {
     if (d < 1.0 || p.speed < 0.8 || (it.want > 0 && (it.mx * sx + it.mz * sz) / sl > -0.2)) face(p, s.pos.x, s.pos.z);
   }
 
+  var D2R = Math.PI / 180;
+  var spot = { x: 0, z: 0 }, cpt = { x: 0, z: 0, lead: 0, gap: 0 };
+  function ballSpot(m, t, out) {
+    if (R11.Match && typeof R11.Match.ballSpotAt === 'function') { R11.Match.ballSpotAt(m, t, out); return out; }
+    var b = m.ball; out.x = b.pos.x + b.vel.x * t; out.z = b.pos.z + b.vel.z * t;
+    return out;
+  }
+  function headingOf(c) { return c.speed > 1 ? Math.atan2(c.vel.z, c.vel.x) : c.facing; }
+  function bearingFrom(c, p) { return Math.abs(M.angDiff(headingOf(c), Math.atan2(p.pos.z - c.pos.z, p.pos.x - c.pos.x))); }
+
+  function leadCapped(m, p, c) {
+    var scope = cfg('ai_contain_lead_scope', 2), h = m.human;
+    if (scope < 0.5) return true;
+    if (!h || h.team < 0) return false;
+    if (h.team !== p.team && c.id === h.pid) return true;
+    return scope >= 1.5 && h.team === p.team;
+  }
+
+  function containPoint(m, p, c, first, out) {
+    var gx = -m.attackSide(p.team) * P.HALF_L;
+    var dx = gx - c.pos.x, dz = -c.pos.z * 0.6, d = Math.sqrt(dx * dx + dz * dz) || 1;
+    var engage = first && M.dist2(c.pos, { x: gx, z: 0 }) < T.ai_engage_dist;
+    var gap = engage ? T.ai_engage_gap : first ? T.ai_contain_gap : T.ai_contain_gap + T.ai_press2_gap;
+    var lx = c.vel.x * 0.2, lz = c.vel.z * 0.2, ll = Math.sqrt(lx * lx + lz * lz), lmax = leadCapped(m, p, c) ? cfg('ai_contain_lead_max', 0.3) : 1e9;
+    if (ll > lmax) { lx *= lmax / ll; lz *= lmax / ll; ll = lmax; }
+    out.x = c.pos.x + dx / d * gap + lx; out.z = c.pos.z + dz / d * gap + lz; out.lead = ll; out.gap = gap;
+    return out;
+  }
+
   function press(m, p, dt, first) {
     var c = m.owner >= 0 ? m.players[m.owner] : null, it = p.intent, b = m.ball;
     if (!c) { goTo(p, p.target.x, p.target.z, 0.6); return; }
-    var side = m.attackSide(p.team), gx = -side * P.HALF_L, lvl = sharp(m, p);
+    var side = m.attackSide(p.team), gx = -side * P.HALF_L;
     var goalSide = -side * (p.pos.x - c.pos.x) > 0.4 || M.dist2(p.pos, { x: gx, z: 0 }) < M.dist2(c.pos, { x: gx, z: 0 }) - 0.8;
     var dist = M.dist2(p.pos, c.pos), bd = M.dist2(p.pos, b.pos);
     var dawdle = first && (c.speed < T.ai_dawdle_speed || m.t - (c.gotBallAt || m.t) > T.ai_dawdle_time + (c.speed < 4 ? 0 : 1.5));
-    if (goalSide && dawdle) {
+    var shielding = dawdle && c.speed < 3;
+    var gw = p.pressGate || (p.pressGate = { t: -1, near: 0, nearFail: 0, goT: -1 });
+    if (m.t - gw.t > 0.1) { gw.near = 0; gw.nearFail = 0; gw.goT = -1; }
+    gw.t = m.t;
+    var win = p.act ? null : commitWindow(m, p, c, shielding), winA = win ? win.a : 0;
+    var going = commitStep(m, p, c, b, gw, first, bd, dawdle, dt, !!win);
+    if (going) {
+      ballSpot(m, 0.15, spot);
+      var gx2 = spot.x - p.pos.x, gz2 = spot.z - p.pos.z, gl2 = Math.sqrt(gx2 * gx2 + gz2 * gz2) || 1;
+      var cl = cfg('ai_commit_close', 3.5) * M.clamp((gl2 - cfg('ai_commit_go_gap', 0.95)) / 0.8, 0, 1);
+      steer(p, c.vel.x + gx2 / gl2 * cl, c.vel.z + gz2 / gl2 * cl, cfg('ai_commit_go_sprint', 1) >= 0.5 && gl2 > cfg('ai_commit_reach', 1.6) && p.stamina > 0.15);
+      it.face = true; it.faceX = b.pos.x - p.pos.x; it.faceZ = b.pos.z - p.pos.z; it.jockey = false;
+    } else if (goalSide && dawdle) {
       var ax = b.pos.x - p.pos.x, az = b.pos.z - p.pos.z, al = Math.sqrt(ax * ax + az * az) || 1;
       var want = Math.max(0, al - 0.55);
       steer(p, c.vel.x + ax / al * Math.min(want * 3, 6), c.vel.z + az / al * Math.min(want * 3, 6), al > 4);
       it.face = true; it.faceX = ax; it.faceZ = az;
     } else if (goalSide) {
-      var dx = gx - c.pos.x, dz = -c.pos.z * 0.6, d = Math.sqrt(dx * dx + dz * dz) || 1;
-      var engage = first && M.dist2(c.pos, { x: gx, z: 0 }) < T.ai_engage_dist;
-      var gap = engage ? T.ai_engage_gap : first ? T.ai_contain_gap : T.ai_contain_gap + T.ai_press2_gap;
-      var cx = c.pos.x + dx / d * gap + c.vel.x * 0.2, cz = c.pos.z + dz / d * gap + c.vel.z * 0.2;
-      var ex = cx - p.pos.x, ez = cz - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
+      containPoint(m, p, c, first, cpt);
+      var ex = cpt.x - p.pos.x, ez = cpt.z - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
       var close = Math.min(el * 2.4, 7.5);
       var vx = c.vel.x + (el > 0.01 ? ex / el * close : 0), vz = c.vel.z + (el > 0.01 ? ez / el * close : 0);
       steer(p, vx, vz, dist > 3);
-      if (dist < 4.0 && c.speed < 5.5) { it.jockey = true; it.face = true; it.faceX = c.pos.x - p.pos.x; it.faceZ = c.pos.z - p.pos.z; it.sprint = false; }
+      if (dist < 4.0 && c.speed < 5.5) {
+        var fb = bd < 2.5;
+        it.jockey = true; it.face = true; it.faceX = (fb ? b.pos.x : c.pos.x) - p.pos.x; it.faceZ = (fb ? b.pos.z : c.pos.z) - p.pos.z; it.sprint = false;
+      }
     } else {
       var lead = 0.25 + Math.min(bd, 8) * 0.03;
       var tx = b.pos.x + b.vel.x * lead, tz = b.pos.z + b.vel.z * lead;
@@ -10100,34 +10409,121 @@ window.CONFIG = {
       steer(p, fx / fl * 9 + c.vel.x * 0.3, fz / fl * 9 + c.vel.z * 0.3, true);
     }
     if (p.act) return;
-    var bl = PL.ballLocal(c, b), share = first ? 1 : T.ai_press2_tackle, faceMax = T.ai_action_face_max * Math.PI / 180;
+    if (p.beatenUntil && m.t < p.beatenUntil) return;
+    var hisBall = m.human && m.human.team >= 0 && c.id === m.human.pid;
+    var last = win && !hisBall && gw.near > 0 && win.d < cfg('ai_commit_last', 0.5) && gw.near >= cfg('ai_commit_last_share', 0.4) * commitWait(m, p, first);
+    if (win && (going || last)) { startTackle(m, p, winA, true); gw.near = 0; gw.goT = -1; return; }
+    var bl = PL.ballLocal(c, b), share = first ? 1 : T.ai_press2_tackle, faceMax = T.ai_action_face_max * D2R;
     var exposed = bl.d > 1.05 || Math.abs(bl.s) > 0.7;
     var rate = R11.lv(m, p.team, 'press_rate') * (0.6 + 0.8 * (p.who.ratings.defending || 50) / 99) * share;
     var stand = M.dist2(c.pos, { x: gx, z: 0 }) < T.ai_engage_dist ? T.ai_engage_tackle : T.ai_mid_tackle;
     if (dawdle) stand = Math.max(stand, T.ai_engage_tackle * 1.5);
-    var meet = tackleMeets(p, b);
-    if (bd < 1.45 && meet && Math.abs(M.angDiff(p.facing, meet.a)) < faceMax && (exposed ? m.rng.next() < rate * dt * 3 : m.rng.next() < rate * dt * stand)) {
-      p.facing = meet.a;
-      PL.startAction(p, 'tackle', { moveScale: 0.3 });
+    if (shielding) stand = 1.5;
+    var meet = tackleMeets(m, p, !shielding);
+    var gates = !!(bd < (shielding ? 1.45 : cfg('ai_tackle_reach', 1.9)) && meet && Math.abs(M.angDiff(p.facing, meet.a)) < faceMax &&
+      (shielding || M.segDist(c.pos, p.pos, b.pos) >= 0.45 && !(cfg('ai_tackle_clear_hit', 0) >= 1.5 && throughAtHit(c, meet))));
+    if (gates && (exposed ? m.rng.next() < rate * dt * 3 : m.rng.next() < rate * dt * stand)) {
+      if (shielding) { p.facing = meet.a; PL.startAction(p, 'tackle', { moveScale: 0.3, shield: true }); }
+      else startTackle(m, p, meet.a, false);
+      gw.near = 0; gw.goT = -1;
       return;
     }
     var behind = goalSide ? 0 : (-side * (p.pos.x - c.pos.x) < -0.8 ? 1 : 0);
     var slideRate = R11.lv(m, p.team, 'slide_rate') * ((p.who.ratings.defending || 50) / 70) * (behind ? 0.35 : 1) * (p.cards > 0 ? T.ai_booked_slide : 1) * share;
     if (bd > 1.5 && bd < 3.4 && c.speed > 4.5 && m.rng.next() < slideRate * dt) {
       var sx = b.pos.x + b.vel.x * 0.3, sz = b.pos.z + b.vel.z * 0.3;
-      if (Math.abs(M.angDiff(p.facing, Math.atan2(sz - p.pos.z, sx - p.pos.x))) < T.ai_slide_face_max * Math.PI / 180) startSlide(m, p, sx, sz);
+      if (Math.abs(M.angDiff(p.facing, Math.atan2(sz - p.pos.z, sx - p.pos.x))) < T.ai_slide_face_max * D2R) startSlide(m, p, sx, sz);
     }
   }
 
-  var meetOut = { a: 0, d: 0 };
-  function tackleMeets(p, b) {
+  function throughAtHit(c, meet) {
+    cAt.x = c.pos.x + c.vel.x * meet.h; cAt.z = c.pos.z + c.vel.z * meet.h; pAt.x = meet.px; pAt.z = meet.pz; bAt.x = meet.bx; bAt.z = meet.bz;
+    return M.segDist(cAt, pAt, bAt) < 0.45;
+  }
+
+  function commitUsed(p, c) { return cfg('ai_commit_once', 1) >= 0.5 && p.commitOn === c.id && p.commitSpell === c.gotBallAt; }
+
+  var winOut = { a: 0, d: 0 }, cAt = { x: 0, z: 0 }, pAt = { x: 0, z: 0 }, bAt = { x: 0, z: 0 };
+  function commitWindow(m, p, c, shielding) {
+    if (shielding || commitUsed(p, c)) return null;
+    var brg = bearingFrom(c, p);
+    if (brg > cfg('ai_commit_side_max', 120) * D2R) return null;
+    if (M.segDist(c.pos, p.pos, m.ball.pos) < 0.45) return null;
+    var ca = c.act;
+    if (ca && PL.KICKS[ca.type] && !ca.done && ca.hit - ca.t < cfg('ai_commit_kick_gap', 0.1)) return null;
+    var meet = tackleMeets(m, p, true);
+    var his = m.human && m.human.team >= 0 && c.id === m.human.pid;
+    var sideReach = his ? cfg('ai_commit_person_reach', cfg('ai_commit_side_reach', 1.25)) : cfg('ai_commit_side_reach', 1.25);
+    if (!meet || meet.d > (brg < 60 * D2R ? cfg('ai_commit_reach', 1.6) : sideReach)) return null;
+    if (Math.abs(M.angDiff(p.facing, meet.a)) > cfg('ai_commit_face', 35) * D2R) return null;
+    if (cfg('ai_tackle_clear_hit', 0) >= 0.5 && throughAtHit(c, meet)) return null;
+    var minOdds = cfg('ai_commit_min_odds', 0);
+    if (minOdds > 0 && R11.Match && typeof R11.Match.duelOdds === 'function') {
+      var gapHit = Math.max(0, meet.d - 0.75 - T.tackle_lunge_speed * PL.ACT.tackle.hit);
+      if (R11.Match.duelOdds(m, p, c, gapHit) < minOdds) return null;
+    }
+    winOut.a = meet.a; winOut.d = meet.d;
+    return winOut;
+  }
+
+  function commitStep(m, p, c, b, gw, first, bd, dawdle, dt, inWin) {
+    if (commitUsed(p, c)) { gw.goT = -1; gw.near = 0; return false; }
+    var zone = cfg('ai_commit_zone', 2.6);
+    if (gw.goT >= 0) {
+      if (m.t - gw.goT < cfg('ai_commit_go', 0.8) && bd < zone + 1.5) return true;
+      gw.goT = -1; gw.near = 0;
+    }
+    var inOwnBox = cfg('ai_commit_box', 1) < 0.5 && P.inBox(-m.attackSide(p.team), c.pos);
+    var front = bearingFrom(c, p) <= cfg('ai_commit_side_max', 120) * D2R;
+    var close = (inWin || (bd < zone && front)) && !(dawdle && c.speed < 3) && !inOwnBox && M.segDist(c.pos, p.pos, b.pos) >= 0.45;
+    if (close) { gw.near += dt; gw.nearFail = 0; } else { gw.nearFail += dt; if (gw.nearFail > 0.2) gw.near = 0; }
+    if (gw.near >= commitWait(m, p, first)) { gw.goT = m.t; return true; }
+    return false;
+  }
+
+  function commitWait(m, p, first) {
+    var rate = Math.max(0.05, R11.lv(m, p.team, 'press_rate'));
+    var his = m.human && m.human.team >= 0 && m.owner >= 0 && m.owner === m.human.pid ? cfg('ai_commit_person', 1) : 1;
+    return cfg('ai_commit_after', 0.5) * T.normal_press_rate / rate * (first ? 1 : 2) * his;
+  }
+
+  var meetOut = { a: 0, d: 0, px: 0, pz: 0, bx: 0, bz: 0, h: 0 };
+  function tackleMeets(m, p, stepIn) {
     var h = Math.max(0, Math.ceil(PL.ACT.tackle.hit * 60 - 1e-6) - 1) / 60;
     var px = p.pos.x + p.vel.x * h * 0.85, pz = p.pos.z + p.vel.z * h * 0.85;
-    var bx = b.pos.x + b.vel.x * h, bz = b.pos.z + b.vel.z * h;
+    var b = m.ball, bx = b.pos.x + b.vel.x * h, bz = b.pos.z + b.vel.z * h;
+    if (stepIn) { ballSpot(m, h, spot); bx = spot.x; bz = spot.z; }
     var dx = bx - px, dz = bz - pz, d = Math.sqrt(dx * dx + dz * dz);
-    if (d < 0.25 || d > 1.3) return null;
+    var far = 1.3 + (stepIn ? 0.8 * T.tackle_lunge_speed * h : 0);
+    if (d < 0.25 || d > far) return null;
     meetOut.a = Math.atan2(dz, dx); meetOut.d = d;
+    meetOut.px = px; meetOut.pz = pz; meetOut.bx = bx; meetOut.bz = bz; meetOut.h = h;
     return meetOut;
+  }
+
+  function startTackle(m, p, a, commit) {
+    var c = m.owner >= 0 ? m.players[m.owner] : null;
+    var act = PL.startAction(p, 'tackle', commit ? { moveScale: 1, ai: true, commit: true } : { moveScale: 1, ai: true });
+    if (commit && c) { p.commitOn = c.id; p.commitSpell = c.gotBallAt; }
+    p.facing = a;
+    var h = act.hit; ballSpot(m, h, spot);
+    var dx = spot.x - p.pos.x, dz = spot.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 0.01, ux = dx / d, uz = dz / d;
+    var need = M.clamp((d - 0.75) / h, 0, T.tackle_lunge_speed), along = p.vel.x * ux + p.vel.z * uz;
+    if (along < need) {
+      var sx = p.vel.x - ux * along, sz = p.vel.z - uz * along;
+      p.vel.x = ux * need + sx * 0.5; p.vel.z = uz * need + sz * 0.5;
+      p.speed = Math.sqrt(p.vel.x * p.vel.x + p.vel.z * p.vel.z);
+    }
+    tackleStep(m, p);
+  }
+
+  function tackleStep(m, p) {
+    var a = p.act, it = p.intent, left = Math.max(0, a.hit - a.t);
+    ballSpot(m, left, spot);
+    var dx = spot.x - p.pos.x, dz = spot.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 0.01;
+    it.face = true; it.faceX = dx; it.faceZ = dz; it.jockey = false; it.sprint = false;
+    var v = a.done ? 0 : M.clamp((d - 0.7) / Math.max(0.05, left), 0, T.tackle_lunge_speed);
+    it.mx = dx / d; it.mz = dz / d; it.want = v / Math.max(1, PL.topSpeed(p, false));
   }
 
   function steer(p, vx, vz, sprint) {
@@ -10272,7 +10668,8 @@ window.CONFIG = {
     var rx = side * p.pos.x, opts = [];
     var chance = xg(m, p, side);
     var longOk = chance > 0.025 && (p.who.ratings.shooting || 50) > 72;
-    if (rx > 10 && (chance > 0.045 || longOk)) opts.push({ k: 'shoot', u: chance * 4.6 * ((p.who.ratings.shooting || 50) / 80) + (rx > 36 ? 0.12 : 0) });
+    var shotPress = chance > cfg('ai_shot_press_xg', 0.06) ? press * cfg('ai_shot_press', 0) : 0;
+    if (rx > 10 && (chance > 0.045 || longOk)) opts.push({ k: 'shoot', u: chance * 4.6 * ((p.who.ratings.shooting || 50) / 80) + (rx > 36 ? 0.12 : 0) + shotPress });
     var here = value(rx, p.pos.z);
     for (var i = 0; i < m.players.length; i++) {
       var q = m.players[i]; if (q.team !== p.team || q.off || q.id === p.id) continue;
@@ -10294,10 +10691,10 @@ window.CONFIG = {
         var spT = spaceAt(m, pt, p.team);
         opts.push({ k: 'through', q: q, u: (0.45 + (value(side * pt.x, pt.z) - here) * 2.2) * openT * openT * spT });
       }
-      if (d > 22 && open < 0.6) {
+      if (d > 22 && (open < cfg('ai_lob_lane_shut', 0.6) || (open < 0.6 && Math.abs(q.pos.z - p.pos.z) > 25))) {
         pt.x = q.pos.x + q.vel.x * 1.4; pt.z = q.pos.z + q.vel.z * 1.4;
         var land = M.clamp((nearOpp(m, pt, p.team) - T.ai_lob_clear_min) / T.ai_lob_clear_span, 0, 1);
-        opts.push({ k: 'lob', q: q, u: (0.3 + gain * 1.6) * land * 0.85 - 0.05 });
+        opts.push({ k: 'lob', q: q, u: (0.3 + gain * 1.6) * land * 0.85 * cfg('ai_lob_value', 1) - 0.05 });
       }
     }
     if (rx > 28 && Math.abs(p.pos.z) > 13) {
@@ -10391,6 +10788,35 @@ window.CONFIG = {
     return null;
   }
 
+  function throwAim(m, p, r) {
+    var side = m.attackSide(p.team), q;
+    if (!r.aim || r.aimBy !== p.id) {
+      q = bestMate(m, p, 22);
+      r.aim = q ? { x: q.pos.x + q.vel.x * 0.4, z: q.pos.z + q.vel.z * 0.4, pid: q.id } : { x: p.pos.x + side * 10, z: p.pos.z * 0.7, pid: -1 };
+      r.aimBy = p.id; r.aimT = m.t;
+      return;
+    }
+    if (m.t - (r.aimT || 0) < 0.5) return;
+    r.aimT = m.t;
+    q = r.aim.pid >= 0 ? m.players[r.aim.pid] : null;
+    if (q && !q.off) { r.aim.x = q.pos.x + q.vel.x * 0.4; r.aim.z = q.pos.z + q.vel.z * 0.4; }
+  }
+
+  function freeKickAim(m, p, r) {
+    var side = m.attackSide(p.team);
+    if (r.direct && side * r.x > P.HALF_L - 30 && Math.abs(r.z) < 22) return;
+    if (!r.aim || r.aimBy !== p.id) {
+      var q = bestMate(m, p, side * r.x < -25 ? 45 : 28);
+      r.aim = q ? { x: q.pos.x, z: q.pos.z, pid: q.id } : { x: p.pos.x + side * 35, z: p.pos.z * 0.5, pid: -1 };
+      r.aimBy = p.id; r.aimT = m.t;
+      return;
+    }
+    if (m.t - (r.aimT || 0) < 0.5) return;
+    r.aimT = m.t;
+    var q2 = r.aim.pid >= 0 ? m.players[r.aim.pid] : null;
+    if (q2 && !q2.off) { r.aim.x = q2.pos.x; r.aim.z = q2.pos.z; }
+  }
+
   function setPiece(m, p, r) {
     var side = m.attackSide(p.team), gx = side * P.HALF_L;
     if (r.type === 'kickoff') {
@@ -10401,8 +10827,15 @@ window.CONFIG = {
       return;
     }
     if (r.type === 'throwin') {
-      var mate2 = bestMate(m, p, 22);
-      var t2 = mate2 ? { x: mate2.pos.x + mate2.vel.x * 0.4, z: mate2.pos.z } : { x: p.pos.x + side * 10, z: p.pos.z * 0.7 };
+      var mate2, t2;
+      if (r.aim) {
+        mate2 = r.aim.pid >= 0 ? m.players[r.aim.pid] : null;
+        if (mate2 && mate2.off) mate2 = null;
+        t2 = mate2 ? { x: mate2.pos.x + mate2.vel.x * 0.4, z: mate2.pos.z + mate2.vel.z * 0.4 } : { x: r.aim.x, z: r.aim.z };
+      } else {
+        mate2 = bestMate(m, p, 22);
+        t2 = mate2 ? { x: mate2.pos.x + mate2.vel.x * 0.4, z: mate2.pos.z } : { x: p.pos.x + side * 10, z: p.pos.z * 0.7 };
+      }
       PL.startAction(p, 'throwin', { target: t2, receiver: mate2 ? mate2.id : -1 });
       return;
     }
@@ -10420,7 +10853,7 @@ window.CONFIG = {
       PL.startAction(p, 'shoot', { aimZ: (r.z > 0 ? -1 : 1) * m.rng.range(0.55, 0.95), power: m.rng.range(0.6, 0.78), setPiece: true });
       return;
     }
-    var mt = bestMate(m, p, side * r.x < -25 ? 45 : 28);
+    var mt = r.aim && r.aimBy === p.id && r.aim.pid >= 0 && !m.players[r.aim.pid].off ? m.players[r.aim.pid] : bestMate(m, p, side * r.x < -25 ? 45 : 28);
     if (mt && M.dist2(mt.pos, p.pos) < 28) PL.startAction(p, 'pass', { target: { x: mt.pos.x, z: mt.pos.z }, receiver: mt.id, setPiece: true });
     else {
       var far = mt || { pos: { x: p.pos.x + side * 35, z: p.pos.z * 0.5 } };
@@ -10428,7 +10861,8 @@ window.CONFIG = {
     }
   }
 
-  R11.AI = { think: think, carrier: carrier, goTo: goTo, setPiece: setPiece, startSlide: startSlide, xg: xg, value: value, spaceAt: spaceAt, keeperOf: keeperOf, bestMate: bestMate, aerial: aerial };
+  R11.AI = { think: think, carrier: carrier, goTo: goTo, chaseRun: chaseRun, setPiece: setPiece, startSlide: startSlide, xg: xg, value: value, spaceAt: spaceAt, keeperOf: keeperOf, bestMate: bestMate, aerial: aerial, commitWait: commitWait,
+    commitWindow: commitWindow, containPoint: containPoint, bearingFrom: bearingFrom };
 })(window.R11 = window.R11 || {});
 ;
 (function (R11) {
@@ -11092,7 +11526,7 @@ window.CONFIG = {
 
   function endHalf(m) {
     m.addedShown = false; m.gkHold = null;
-    m.restart = null; m.advantage = null;
+    m.restart = null; m.advantage = null; clearThrowHold(m);
     R11.Match.loseOwner(m);
     if (m.half === 1) {
       m.phase = 'halftime'; m.phaseT = 0;
@@ -11113,7 +11547,7 @@ window.CONFIG = {
   }
 
   function setupKickoff(m, team, teleport) {
-    m.phase = 'kickoff'; m.phaseT = 0; m.kickoffTeam = team; m.gkHold = null;
+    m.phase = 'kickoff'; m.phaseT = 0; m.kickoffTeam = team; m.gkHold = null; clearThrowHold(m);
     aiSubs(m); applySubs(m);
     m.offsideSnap = null; m.advantage = null; m.owner = -1;
     B.place(m.ball, 0, 0);
@@ -11144,7 +11578,7 @@ window.CONFIG = {
   }
 
   function stop(m, type, team, x, z, extra) {
-    m.phase = 'stopped'; m.phaseT = 0; m.gkHold = null;
+    m.phase = 'stopped'; m.phaseT = 0; m.gkHold = null; clearThrowHold(m);
     if (type !== 'penalty') { aiSubs(m); applySubs(m); }
     R11.Match.loseOwner(m);
     m.offsideSnap = null; m.advantage = null;
@@ -11181,7 +11615,7 @@ window.CONFIG = {
       r.wall = type !== 'penalty' ? wallFor(m, r) : null;
     }
     m.restart = r;
-    if (type === 'throwin') B.place(m.ball, r.x, r.z); else B.place(m.ball, r.x, r.z);
+    if (type === 'throwin') { throwBallSpot(r, tb); B.place(m.ball, tb.x, tb.z); } else B.place(m.ball, r.x, r.z);
     ev(m, 'restart', { kind: type, team: team, x: r.x, z: r.z });
     if (type === 'freekick' || type === 'indirect' || type === 'penalty') m.whistle = { t: m.t, kind: 'short' };
   }
@@ -11225,11 +11659,15 @@ window.CONFIG = {
       return out;
     }
     if (p.id === r.taker) {
-      if (r.type === 'throwin') { out.x = r.x; out.z = r.z + (r.z > 0 ? 0.15 : -0.15); out.faceX = side * 0.4; out.faceZ = -Math.sign(r.z); }
+      if (r.type === 'throwin') throwInTarget(r, side);
       else {
         var gx = side * P.HALF_L, dx = gx - r.x, dz = -r.z;
         if (r.type === 'goalkick' || (side * r.x < -20 && r.type !== 'penalty')) { dx = side; dz = -r.z * 0.03; }
         if (r.type === 'corner') { dx = side * -6; dz = -r.z; }
+        if ((r.type === 'freekick' || r.type === 'indirect') && r.aim && r.aimBy === p.id) {
+          var fax = r.aim.x - r.x, faz = r.aim.z - r.z;
+          if (fax * fax + faz * faz > 1) { dx = fax; dz = faz; }
+        }
         var d = Math.sqrt(dx * dx + dz * dz) || 1;
         out.x = r.x - dx / d * 1.7; out.z = r.z - dz / d * 1.7; out.faceX = dx; out.faceZ = dz;
       }
@@ -11270,6 +11708,14 @@ window.CONFIG = {
     if (r.type === 'goalkick') {
       var gs = -m.attackSide(r.team);
       if (!atk && P.inBox(gs, out)) out.x = gs * (P.HALF_L - P.BOX_D - 1.2);
+      var room = cfgR('restart_room', 0);
+      if (atk && room > 0) {
+        var rx3 = out.x - r.x, rz3 = out.z - r.z, rd3 = Math.sqrt(rx3 * rx3 + rz3 * rz3);
+        if (rd3 < room) {
+          if (rd3 < 0.05) { rx3 = m.attackSide(r.team); rz3 = 0; rd3 = 1; }
+          out.x = r.x + rx3 / rd3 * room; out.z = r.z + rz3 / rd3 * room; P.clampIn(out, 1);
+        }
+      }
       return out;
     }
     if ((r.type === 'freekick' || r.type === 'indirect') && r.wall && !atk) {
@@ -11299,15 +11745,106 @@ window.CONFIG = {
     return arr.indexOf(p);
   }
 
+  function cfgR(k, d) {
+    var c = window.CONFIG && window.CONFIG[k];
+    if (c === undefined || c === null) return d;
+    return typeof c === 'object' ? c.value : c;
+  }
+
+  var tb = { x: 0, z: 0 }, hp = { x: 0, y: 0, z: 0 };
+  function throwBallSpot(r, o) { o.x = r.x; o.z = (r.z > 0 ? 1 : -1) * P.HALF_W; return o; }
+  function headTop(p) { return (p.who.build && p.who.build.height) || 1.8; }
+  function throwHoldPoint(p, o) {
+    o.x = p.pos.x - Math.cos(p.facing) * T.throwin_hold_back; o.z = p.pos.z - Math.sin(p.facing) * T.throwin_hold_back;
+    o.y = headTop(p) + T.throwin_hold_up;
+    return o;
+  }
+  function clearThrowHold(m) { for (var i = 0; i < m.players.length; i++) m.players[i].throwHold = false; }
+  function throwInTarget(r, side) {
+    throwBallSpot(r, tb);
+    var nz = r.z > 0 ? -1 : 1;
+    var held = r.holdT !== undefined && r.holdX !== undefined;
+    var ox = held ? r.holdX : tb.x, oz = held ? r.holdZ : tb.z;
+    var fx = side * 0.4, fz = nz;
+    if (r.aim) { var ax = r.aim.x - ox, az = r.aim.z - oz; if (ax * ax + az * az > 0.01) { fx = ax; fz = az; } }
+    var fl = Math.sqrt(fx * fx + fz * fz) || 1; fx /= fl; fz /= fl;
+    out.faceX = fx; out.faceZ = fz;
+    if (held) { out.x = r.holdX; out.z = r.holdZ; return; }
+    var sx = fx, sz = fz;
+    if (sz * nz < 0.5) { sz = nz * 0.5; sx = (fx >= 0 ? 1 : -1) * 0.866; }
+    out.x = tb.x - sx * T.throwin_stand_back; out.z = tb.z - sz * T.throwin_stand_back;
+  }
+  function throwInStep(m, r, taker, dt) {
+    var b = m.ball;
+    b.vel.x = b.vel.y = b.vel.z = 0;
+    throwBallSpot(r, tb);
+    throwInKeepOff(m, r, taker, dt);
+    if (r.holdT === undefined) {
+      b.pos.x = tb.x; b.pos.z = tb.z; b.pos.y = B.R;
+      var sp = setPieceTarget(m, taker, {}), spx = sp.x, spz = sp.z;
+      var wx = r.walkIn ? r.walkX : taker.pos.x, wz = r.walkIn ? r.walkZ : taker.pos.z;
+      var dx = spx - wx, dz = spz - wz, dist = Math.sqrt(dx * dx + dz * dz);
+      if (!r.walkIn && dist < T.throwin_pickup_dist && taker.speed < T.throwin_pickup_speed) r.walkIn = true;
+      if (r.walkIn) {
+        var ws = T.throwin_pickup_speed, stepL = ws * dt;
+        if (dist > stepL + 1e-6) {
+          r.walkX = wx + dx / dist * stepL; r.walkZ = wz + dz / dist * stepL;
+          taker.pos.x = r.walkX; taker.pos.z = r.walkZ;
+          taker.vel.x = dx / dist * ws; taker.vel.z = dz / dist * ws; taker.speed = ws;
+          return;
+        }
+      } else if (r.setT > r.wait + T.setpiece_wait_max) {
+        taker._px = spx; taker._pz = spz;
+      } else return;
+      r.holdT = m.t; r.holdX = spx; r.holdZ = spz;
+    }
+    taker.throwHold = true;
+    var k = M.clamp((m.t - r.holdT) / T.throwin_pickup_t, 0, 1), s = M.smooth((k - 0.4) / 0.6);
+    taker.pos.x = r.holdX; taker.pos.z = r.holdZ;
+    taker.vel.x = taker.vel.z = 0; taker.speed = 0;
+    throwHoldPoint(taker, hp);
+    b.pos.x = M.lerp(tb.x, hp.x, s); b.pos.z = M.lerp(tb.z, hp.z, s); b.pos.y = M.lerp(B.R, hp.y, s);
+    if (!r.ready && r.setT > r.wait && k >= 1) { r.ready = true; r.readyT = m.t; }
+  }
+
+  var KEEP_STEP = 0.06, anc = [{ x: 0, z: 0 }, { x: 0, z: 0 }];
+  function throwInKeepOff(m, r, taker, dt) {
+    var keep = cfgR('throwin_keep_dist', 2.15);
+    if (!(keep > 0)) return;
+    var held = r.holdT !== undefined && r.holdX !== undefined, na = 1, inZ = r.z > 0 ? -1 : 1;
+    anc[0].x = tb.x; anc[0].z = tb.z;
+    if (held) { anc[1].x = r.holdX; anc[1].z = r.holdZ; na = 2; }
+    else if (taker && !taker.off && M.dist2(taker.pos, tb) < 1.2) { anc[1].x = taker.pos.x; anc[1].z = taker.pos.z; na = 2; }
+    for (var i = 0; i < m.players.length; i++) {
+      var o = m.players[i];
+      if (o.off || o.team === r.team) continue;
+      for (var k = 0; k < na; k++) {
+        var a = anc[k], dx = o.pos.x - a.x, dz = o.pos.z - a.z, d = Math.sqrt(dx * dx + dz * dz);
+        if (d >= keep) continue;
+        var push = keep - d;
+        if (d < 1e-6) { dx = 0; dz = inZ; } else { dx /= d; dz /= d; }
+        if (!held) push = Math.min(push, KEEP_STEP);
+        o.pos.x += dx * push; o.pos.z += dz * push;
+        var vn = o.vel.x * dx + o.vel.z * dz;
+        if (vn < 0) { o.vel.x -= vn * dx; o.vel.z -= vn * dz; o.speed = Math.sqrt(o.vel.x * o.vel.x + o.vel.z * o.vel.z); }
+        P.clampIn(o.pos, -4);
+      }
+    }
+  }
+
   function holdBall(m, dt) {
     var r = m.restart, b = m.ball;
     if (!r) { if (!(m.shootout && !m.shootout.done)) m.phase = 'play'; return; }
     r.setT += dt;
     var taker = m.players[r.taker];
-    if (!taker || taker.off) { r.taker = pickBy(m, r.team, function (p) { return p.isGK ? -99 : -M.dist2(p.pos, r); }).id; taker = m.players[r.taker]; }
-    if (r.type === 'throwin') {
-      b.pos.x = taker.pos.x; b.pos.z = taker.pos.z + (r.z > 0 ? 0.1 : -0.1); b.pos.y = 2.15; b.vel.x = b.vel.y = b.vel.z = 0;
-    } else { b.pos.x = r.x; b.pos.z = r.z; b.pos.y = B.R; b.vel.x = b.vel.y = b.vel.z = 0; }
+    if (!taker || taker.off) {
+      if (taker) taker.throwHold = false;
+      r.holdT = r.holdX = r.holdZ = undefined; r.walkIn = false;
+      if (r.type === 'throwin') { r.ready = false; r.readyT = undefined; }
+      r.taker = pickBy(m, r.team, function (p) { return p.isGK ? -99 : -M.dist2(p.pos, r); }).id; taker = m.players[r.taker];
+    }
+    if (r.type === 'throwin') { throwInStep(m, r, taker, dt); return; }
+    b.pos.x = r.x; b.pos.z = r.z; b.pos.y = B.R; b.vel.x = b.vel.y = b.vel.z = 0;
     var at = M.dist2(taker.pos, setPieceTarget(m, taker, {})) < 0.8;
     if (!r.ready && r.setT > r.wait && (at || r.setT > r.wait + T.setpiece_wait_max)) {
       r.ready = true; r.readyT = m.t;
@@ -11333,12 +11870,15 @@ window.CONFIG = {
 
   function throwRelease(m, p) {
     var d = p.act.data, b = m.ball;
-    var sz = p.pos.z >= 0 ? 1 : -1;
+    p.throwHold = false;
     var tgt = { x: d.target.x, z: M.clamp(d.target.z, -(P.HALF_W - 3), P.HALF_W - 3) };
-    b.pos.x = p.pos.x; b.pos.z = sz * Math.min(Math.abs(p.pos.z), P.HALF_W - 0.02); b.pos.y = 2.1;
+    var fx = Math.cos(p.facing), fz = Math.sin(p.facing), h0 = headTop(p) + T.throwin_release_up;
+    b.pos.x = M.clamp(p.pos.x + fx * T.throwin_release_fwd, -P.HALF_L, P.HALF_L);
+    b.pos.z = M.clamp(p.pos.z + fz * T.throwin_release_fwd, -(P.HALF_W - 0.02), P.HALF_W - 0.02);
+    b.pos.y = h0;
     var dx = tgt.x - b.pos.x, dz = tgt.z - b.pos.z, dist = Math.sqrt(dx * dx + dz * dz) || 1;
     var flight = M.clamp(0.45 + dist * 0.045, 0.55, 1.4);
-    var vh = Math.min(dist / flight, d.long ? 17 : 13), vy = (0.4 - 2.1) / flight + 0.5 * B.G * flight;
+    var vh = Math.min(dist / flight, d.long ? 17 : 13), vy = (0.4 - h0) / flight + 0.5 * B.G * flight;
     B.kick(b, dx / dist * vh, vy, dz / dist * vh);
     b.lastTouch = p.id; b.lastTeam = p.team; b.lastKick = { by: p.id, team: p.team, type: 'throw', t: m.t, pass: true, receiver: d.receiver };
     m.lastTeam = p.team;
@@ -11641,12 +12181,18 @@ window.CONFIG = {
     ballCheck: ballCheck, onKick: onKick, onTouch: onTouch, foul: foul, giveCard: giveCard,
     advantageStep: advantageStep, goalStep: goalStep, startShootout: startShootout, shootoutStep: shootoutStep,
     minuteOf: minuteOf, secondLastX: secondLastX,
+    throwBallSpot: throwBallSpot, throwHoldPoint: throwHoldPoint, clearThrowHold: clearThrowHold,
   };
 })(window.R11 = window.R11 || {});
 ;
 (function (R11) {
   'use strict';
   var M = R11.M, T = R11.tune, P = R11.Pitch, PL = R11.Player;
+  function cfg(k, d) {
+    var c = window.CONFIG && window.CONFIG[k];
+    if (c === undefined || c === null) return d;
+    return typeof c === 'object' ? c.value : c;
+  }
 
   var CHARGE = { pass: 0.55, through: 0.6, lob: 0.75, shoot: 0.95 };
   var KICK_ACTS = { pass: 1, through: 1, lob: 1, cross: 1, shoot: 1, clear: 1 };
@@ -11659,6 +12205,7 @@ window.CONFIG = {
     for (var i = 0; i < m.players.length; i++) m.players[i].human = false;
     if (h.team < 0) return;
     m.teams[h.team].brain.humanPress = 0; h.keeperRush = 0;
+    if (m.phase !== 'play') h.tapBuf = null;
     choose(m, h, input);
     var r = m.restart;
     if (r && r.type === 'penalty' && r.team !== h.team && input) {
@@ -11750,13 +12297,14 @@ window.CONFIG = {
     var it = p.intent, b = m.ball;
     it.jockey = false; it.face = false;
     var mx = input.mx, mz = input.mz, ml = M.len2(mx, mz);
+    var agree = ml > 0.2 && (receiveAgrees(m, p, mx, mz, ml) || chaseAgrees(m, p, mx, mz, ml));
     var la = h.latch;
-    if (la && (ml < 0.2 || (mx * la.x + mz * la.z) / (ml * (M.len2(la.x, la.z) || 1)) < 0.707 || m.owner === p.id || b.lastTeam !== p.team)) h.latch = la = null;
-    var steer = !la && ml > 0.05;
+    if (la && (ml < 0.2 || (!agree && (mx * la.x + mz * la.z) / (ml * (M.len2(la.x, la.z) || 1)) < 0.707) || m.owner === p.id || b.lastTeam !== p.team)) h.latch = la = null;
+    var steer = !la && !agree && ml > 0.05;
     it.mx = steer ? mx / Math.max(1, ml) : 0; it.mz = steer ? mz / Math.max(1, ml) : 0;
     it.want = steer ? Math.min(1, ml) : 0;
     it.sprint = !!input.sprint;
-    var rest = !!la || ml < 0.2;
+    var rest = !!la || agree || ml < 0.2;
     if (ml > 0.2 || anyKey(input)) h.keyT = m.t;
     if (p.act && (p.act.type === 'fall' || p.act.type === 'stumble')) { it.want = 0; h.charge = null; return; }
 
@@ -11764,9 +12312,15 @@ window.CONFIG = {
     if ((m.phase === 'stopped' || m.phase === 'kickoff') && r && r.taker === p.id) {
       var dd = M.dist2(p.pos, p.target);
       it.want = dd > 0.25 ? M.clamp(0.25 + dd * 0.35, 0.3, 0.9) : 0;
-      if (!r.ready) h.charge = null;
+      if (h.stopFor !== r) { h.stopFor = r; h.stopT = m.t - (r.setT || 0); if (h.charge && h.charge.t0 < h.stopT) h.charge = null; }
+      if (!r.ready) { if (r.type === 'throwin') earlyKeys(m, h, input); else h.charge = null; }
+      var holding = r.type === 'throwin' && throwHolding(p, r);
+      var thrown = holding && p.act && p.act.type === 'throwin' && p.act.data && p.act.data.target;
+      if (holding && !thrown) throwAimStep(m, p, input, r);
       if (it.want > 0) { var dx = p.target.x - p.pos.x, dz = p.target.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 1; it.mx = dx / d; it.mz = dz / d; }
-      else { it.face = true; it.faceX = p.targetFaceX; it.faceZ = p.targetFaceZ; }
+      var aimAt = thrown || (holding && r.aim);
+      if (aimAt && M.len2(aimAt.x - p.pos.x, aimAt.z - p.pos.z) > 0.5) { it.face = true; it.faceX = aimAt.x - p.pos.x; it.faceZ = aimAt.z - p.pos.z; }
+      else if (!(it.want > 0)) { it.face = true; it.faceX = p.targetFaceX; it.faceZ = p.targetFaceZ; }
       if (r.ready) {
         if (p.isGK && m.t - Math.max(r.readyT || 0, h.keyT || 0) > T.keeper_person_hold_max) { r.auto = true; h.charge = null; return; }
         setPieceKeys(m, p, h, input, r);
@@ -11774,11 +12328,11 @@ window.CONFIG = {
       return;
     }
     if (m.phase !== 'play') {
-      h.charge = null;
-      if (r && r.team !== p.team && it.want > 0) keepOff(p, it, r);
+      h.charge = null; h.tapBuf = null;
+      if (r && r.team !== p.team && it.want > 0) keepOff(m, p, it, r);
       return;
     }
-    if (keeperInHands(m, h) === p) { handsKeys(m, p, h, input, dt); return; }
+    if (keeperInHands(m, h) === p) { h.tapBuf = h.tapPress = null; handsKeys(m, p, h, input, dt); return; }
 
     var mine = m.owner === p.id;
     var a = p.act;
@@ -11786,13 +12340,39 @@ window.CONFIG = {
     else if (a && a.type === 'tackle' && !a.done) tackleStep(m, p, it);
     else if (!mine && rest) assistRun(m, p, h, it);
     var attacking = mine || (m.owner < 0 && (b.lastTeam === p.team || firstTo(m, p)));
-    if (attacking) kickKeys(m, p, h, input, dt, mine);
+    if (attacking) { h.tapBuf = h.tapPress = null; kickKeys(m, p, h, input, dt, mine); }
     else { h.charge = null; defendKeys(m, p, h, input, dt, rest); }
     var gkh = oppKeeperHolding(m, p);
     if (gkh && it.want > 0 && !(p.act && (p.act.type === 'slide' || p.act.type === 'tackle'))) keepOffKeeper(m, p, it, gkh);
   }
 
-  function keepOff(p, it, r) { keepFrom(p, it, r.x, r.z, (r.type === 'throwin' ? 2.0 : 9.15) + 0.45); }
+  function keepOff(m, p, it, r) {
+    if (r.type !== 'throwin') { keepFrom(p, it, r.x, r.z, 9.15 + 0.45); return; }
+    var gap = cfg('throwin_keep_dist', 2.15) + cfg('control_throwin_margin', 0.3);
+    var tk = r.taker >= 0 ? m.players[r.taker] : null, lz = (r.z > 0 ? 1 : -1) * P.HALF_W;
+    var pts = [r.x, lz];
+    if (r.holdT !== undefined && r.holdX !== undefined) pts.push(r.holdX, r.holdZ);
+    else if (tk && !tk.off && M.len2(tk.pos.x - r.x, tk.pos.z - lz) < 1.2) pts.push(tk.pos.x, tk.pos.z);
+    var near = -1, nd = 1e9, i;
+    for (i = 0; i < pts.length; i += 2) {
+      var ex = p.pos.x - pts[i], ez = p.pos.z - pts[i + 1], el = Math.sqrt(ex * ex + ez * ez);
+      if (el < nd) { nd = el; near = i; }
+    }
+    var order = pts.length > 2 ? [2 - near, near, 2 - near] : [0];
+    var brake = false;
+    for (var j = 0; j < order.length; j++) {
+      var qx = pts[order[j]], qz = pts[order[j] + 1], dx = qx - p.pos.x, dz = qz - p.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 1;
+      var vin = Math.max(0, (p.vel.x * dx + p.vel.z * dz) / d), stopD = vin * vin / (2 * T.player_decel);
+      keepFrom(p, it, qx, qz, gap + stopD);
+      if (vin > 0.2 && d < gap + stopD + 0.1) brake = true;
+    }
+    if (brake) it.want = 0;
+    if (cfg('control_throwin_keep_off', 0) < 0.5) return;
+    if (nd < gap - 0.05) {
+      var ox = p.pos.x - pts[near], oz = p.pos.z - pts[near + 1];
+      it.mx = nd > 0.01 ? ox / nd : 0; it.mz = nd > 0.01 ? oz / nd : (r.z > 0 ? -1 : 1); it.want = Math.max(it.want, 0.4);
+    }
+  }
   function keepFrom(p, it, x, z, gap) {
     var dx = p.pos.x - x, dz = p.pos.z - z, d = Math.sqrt(dx * dx + dz * dz) || 1;
     if (d > gap) return;
@@ -11825,6 +12405,8 @@ window.CONFIG = {
     var toHim = lk && lk.team === p.team && lk.pass && lk.receiver === p.id && m.t - lk.t < 4;
     var queued = p.queued && p.queued.t === h.queuedT && m.t - p.queued.t < 0.9;
     if (m.owner < 0 && (toHim || queued)) {
+      var ox = p.pos.x - b.pos.x, oz = p.pos.z - b.pos.z, ol = Math.sqrt(ox * ox + oz * oz) || 1;
+      if (R11.AI.chaseRun && (b.vel.x * ox + b.vel.z * oz) / ol <= cfg('ai_chase_ease_coming', 2)) { looseRun(m, p, it); return; }
       R11.Match.intercept(m, p, 0.9, icpt);
       var ex = icpt.x - p.pos.x, ez = icpt.z - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
       if (el > 0.15) { it.mx = ex / el; it.mz = ez / el; it.want = M.clamp(el / 2, 0.35, 1); it.sprint = it.sprint || el > 4; }
@@ -11833,17 +12415,38 @@ window.CONFIG = {
       return;
     }
     if (m.t < (h.carryUntil || 0) && carryRun(m, p, it)) return;
+    if (idleChaser(m, p)) { looseRun(m, p, it); return; }
     it.face = true;
     var c = m.owner >= 0 ? m.players[m.owner] : null, fx = c ? c.pos.x : b.pos.x, fz = c ? c.pos.z : b.pos.z;
     it.faceX = fx - p.pos.x; it.faceZ = fz - p.pos.z;
   }
 
-  function carryRun(m, p, it) {
-    var b = m.ball, c = m.owner >= 0 ? m.players[m.owner] : null;
-    if (!c) {
+  function idleChaser(m, p) {
+    if (cfg('control_idle_chase', 1) < 0.5 || m.owner >= 0 || m.phase !== 'play') return false;
+    var br = m.teams[p.team].brain, h = m.human;
+    if (br.chaser === p.id) { h.idleChaseT = m.t; h.idleChasePid = p.id; return true; }
+    if (h.idleChasePid !== p.id || m.t - h.idleChaseT >= cfg('control_chase_grace', 0)) return false;
+    var q = br.chaser >= 0 ? m.players[br.chaser] : null;
+    return !q || M.dist2(q.pos, m.ball.pos) >= M.dist2(p.pos, m.ball.pos);
+  }
+
+  function looseRun(m, p, it) {
+    var b = m.ball, sprint = !!it.sprint;
+    if (R11.AI.chaseRun) R11.AI.chaseRun(m, p, 1);
+    else {
       R11.Match.intercept(m, p, 0.9, icpt);
       R11.AI.goTo(p, icpt.x, icpt.z, 1, 0.05);
       it.sprint = M.dist2(p.pos, icpt) > 2.5;
+    }
+    it.sprint = !!it.sprint || sprint;
+    it.face = true; it.faceX = b.pos.x - p.pos.x; it.faceZ = b.pos.z - p.pos.z;
+  }
+
+  function carryRun(m, p, it) {
+    var b = m.ball, c = m.owner >= 0 ? m.players[m.owner] : null;
+    if (!c) {
+      looseRun(m, p, it);
+      return true;
     } else if (c.team !== p.team) {
       var side = m.attackSide(p.team), gx = -side * P.HALF_L, dx = gx - c.pos.x, dz = -c.pos.z * 0.5, d = Math.sqrt(dx * dx + dz * dz) || 1;
       R11.AI.goTo(p, c.pos.x + dx / d * T.ai_contain_gap + c.vel.x * 0.2, c.pos.z + dz / d * T.ai_contain_gap + c.vel.z * 0.2, 1, 0.3);
@@ -11879,10 +12482,11 @@ window.CONFIG = {
     return M.clamp((bd - 1.5) / 6, 0, 1);
   }
 
-  function receiverFor(m, p, dir, maxD, ahead, minD, loft) {
+  function receiverFor(m, p, dir, maxD, ahead, minD, loft, cone1) {
     var side = m.attackSide(p.team), lo = minD === undefined ? 3 : minD;
     for (var pass = 0; pass < 2; pass++) {
-      var cone = pass === 0 ? T.pass_pick_cone : T.pass_pick_wide, best = null, bs = -1e9;
+      if (pass === 1 && cone1 !== undefined) break;
+      var cone = cone1 !== undefined ? cone1 : pass === 0 ? T.pass_pick_cone : T.pass_pick_wide, best = null, bs = -1e9;
       for (var i = 0; i < m.players.length; i++) {
         var q = m.players[i]; if (q.team !== p.team || q.off || q.id === p.id || (loft && q.isGK)) continue;
         var dx = q.pos.x - p.pos.x, dz = q.pos.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz);
@@ -11912,6 +12516,25 @@ window.CONFIG = {
   function passToHim(m, p) {
     var lk = m.ball.lastKick;
     return !!(lk && lk.team === p.team && lk.pass && lk.receiver === p.id && m.t - lk.t < 4);
+  }
+  function receiveAgrees(m, p, mx, mz, ml) {
+    var b = m.ball;
+    if (m.owner >= 0 || m.phase !== 'play' || !passToHim(m, p)) return false;
+    var cc = Math.cos(cfg('control_receive_cone', 60) * Math.PI / 180);
+    R11.Match.intercept(m, p, 0.9, icpt);
+    var ex = icpt.x - p.pos.x, ez = icpt.z - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
+    if (el > 0.05 && (mx * ex + mz * ez) / (ml * el) >= cc) return true;
+    var bx = b.pos.x - p.pos.x, bz = b.pos.z - p.pos.z, bl = Math.sqrt(bx * bx + bz * bz);
+    return bl > 0.05 && (mx * bx + mz * bz) / (ml * bl) >= cc;
+  }
+  function chaseAgrees(m, p, mx, mz, ml) {
+    if (cfg('control_chase_agree', 1) < 0.5 || !idleChaser(m, p)) return false;
+    var b = m.ball, cc = Math.cos(cfg('control_receive_cone', 60) * Math.PI / 180);
+    R11.Match.intercept(m, p, 0.9, icpt);
+    var ex = icpt.x - p.pos.x, ez = icpt.z - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
+    if (el > 0.05 && (mx * ex + mz * ez) / (ml * el) >= cc) return true;
+    var bx = b.pos.x - p.pos.x, bz = b.pos.z - p.pos.z, bl = Math.sqrt(bx * bx + bz * bz);
+    return bl > 0.05 && (mx * bx + mz * bz) / (ml * bl) >= cc;
   }
 
   function kickKeys(m, p, h, input, dt, mine) {
@@ -11981,6 +12604,43 @@ window.CONFIG = {
     }
   }
 
+  var spotO = { x: 0, z: 0 };
+  function ballSpot(m, t, out) {
+    var b = m.ball;
+    if (R11.Match.ballSpotAt) {
+      R11.Match.ballSpotAt(m, t, out);
+      if (isFinite(out.x) && isFinite(out.z)) return out;
+    }
+    out.x = b.pos.x + b.vel.x * t; out.z = b.pos.z + b.vel.z * t;
+    return out;
+  }
+  var look = { d: 0, clear: true, foot: 0, bear: 0 }, segO = { t: 0, x: 0, z: 0, d: 0 };
+  function tapLook(m, p) {
+    var hit = PL.ACT.tackle ? PL.ACT.tackle.hit : 0.16;
+    ballSpot(m, hit, spotO);
+    var dx = spotO.x - p.pos.x, dz = spotO.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz);
+    var c = m.owner >= 0 ? m.players[m.owner] : null;
+    look.d = d;
+    look.clear = true; look.bear = 0;
+    if (c && c.team !== p.team) {
+      M.segDist(c.pos, p.pos, spotO, segO); look.clear = !(segO.t < 0.98 && segO.d < cfg('tackle_assist_clear', 0.45));
+      var hd = c.speed > 1 ? Math.atan2(c.vel.z, c.vel.x) : c.facing;
+      look.bear = Math.abs(M.angDiff(hd, Math.atan2(p.pos.z - c.pos.z, p.pos.x - c.pos.x))) * 180 / Math.PI;
+    }
+    var along = d > 0.01 ? Math.max(0, (p.vel.x * dx + p.vel.z * dz) / d) : 0;
+    look.foot = 0.75 + Math.max(T.tackle_lunge_speed, along) * hit + T.tackle_radius;
+    return look;
+  }
+  function tapFree(m, p) {
+    if (p.act || (p.beatenUntil && m.t < p.beatenUntil)) return false;
+    if (m.fall && m.owner >= 0 && m.fall.pid === m.owner && m.players[m.owner].team !== p.team) return false;
+    return tapLow(m);
+  }
+  function tapLow(m) {
+    var b = m.ball, h = PL.ACT.tackle ? PL.ACT.tackle.hit : 0.16;
+    return b.pos.y < 0.6 && b.pos.y + b.vel.y * h - 4.9 * h * h < 0.6;
+  }
+
   function steerV(p, vx, vz, sprint) {
     var it = p.intent, vl = Math.sqrt(vx * vx + vz * vz);
     if (vl < 0.05) { it.want = 0; return; }
@@ -11990,34 +12650,41 @@ window.CONFIG = {
     it.want = M.clamp(vl / (it.sprint ? PL.topSpeed(p, true) : run), 0, 1);
   }
 
-  function startTackle(m, p) {
+  function startTackle(m, p, assist) {
     var b = m.ball, hit = PL.ACT.tackle ? PL.ACT.tackle.hit : 0.16, lead = T.tackle_lead;
-    var px = b.pos.x + b.vel.x * hit * lead, pz = b.pos.z + b.vel.z * hit * lead;
+    ballSpot(m, hit * lead, spotO);
+    var px = spotO.x, pz = spotO.z;
     var dx = px - p.pos.x, dz = pz - p.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 0.01, ux = dx / d, uz = dz / d;
     var turn = Math.abs(M.angDiff(p.facing, Math.atan2(dz, dx)));
-    var a = PL.startAction(p, 'tackle', { moveScale: 1, person: true });
+    var a = PL.startAction(p, 'tackle', assist ? { moveScale: 1, person: true, assist: true } : { moveScale: 1, person: true });
     var extra = Math.max(0, turn - 2.0) / (T.turn_rate_slow * 1.2);
-    a.hit += extra; a.dur += extra;
+    if (extra > 0) {
+      a.hit += extra; a.dur += extra;
+      ballSpot(m, a.hit * lead, spotO); px = spotO.x; pz = spotO.z;
+      dx = px - p.pos.x; dz = pz - p.pos.z; d = Math.sqrt(dx * dx + dz * dz) || 0.01; ux = dx / d; uz = dz / d;
+    }
     var need = M.clamp((d - 0.75) / a.hit, 0, T.tackle_lunge_speed), along = p.vel.x * ux + p.vel.z * uz;
     var sx = p.vel.x - ux * along, sz = p.vel.z - uz * along;
     if (along < need) {
       p.vel.x = ux * need + sx * 0.5; p.vel.z = uz * need + sz * 0.5;
     } else if (along > need + 0.25) {
-      var bAlong = (b.vel.x * ux + b.vel.z * uz) * lead, gap = (b.pos.x - p.pos.x) * ux + (b.pos.z - p.pos.z) * uz - 0.75;
+      var bAlong = ((px - b.pos.x) * ux + (pz - b.pos.z) * uz) / a.hit, gap = (b.pos.x - p.pos.x) * ux + (b.pos.z - p.pos.z) * uz - 0.75;
       var close = along - bAlong;
       if (close > 0.1) {
         var nh = M.clamp(Math.max(0, gap) / close, T.tackle_hit_min, a.hit);
         a.dur -= a.hit - nh; a.hit = nh;
       }
-      var fit = Math.max(0, (gap + bAlong * a.hit) / a.hit);
+      ballSpot(m, a.hit * lead, spotO);
+      var fit = Math.max(0, ((spotO.x - p.pos.x) * ux + (spotO.z - p.pos.z) * uz - 0.75) / a.hit);
       if (along > fit) { p.vel.x = ux * fit + sx; p.vel.z = uz * fit + sz; }
     }
     p.speed = M.len2(p.vel.x, p.vel.z);
     tackleStep(m, p, p.intent);
   }
   function tackleStep(m, p, it) {
-    var a = p.act, b = m.ball, left = Math.max(0, a.hit - a.t);
-    var px = b.pos.x + b.vel.x * left * T.tackle_lead, pz = b.pos.z + b.vel.z * left * T.tackle_lead;
+    var a = p.act, left = Math.max(0, a.hit - a.t);
+    ballSpot(m, left * T.tackle_lead, spotO);
+    var px = spotO.x, pz = spotO.z;
     var dx = px - p.pos.x, dz = pz - p.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 0.01;
     it.face = true; it.faceX = dx; it.faceZ = dz; it.jockey = false; it.sprint = false;
     var v = M.clamp((d - 0.7) / Math.max(0.05, left), 0, T.tackle_lunge_speed);
@@ -12044,7 +12711,7 @@ window.CONFIG = {
         it.face = true; it.faceX = lx; it.faceZ = lz;
       }
     }
-    if (!gkh && input.pass && input.pass.released && input.pass.heldFor < 0.25 && !p.act && M.dist2(p.pos, b.pos) < 2.2) startTackle(m, p);
+    if (!gkh) tapKeys(m, p, h, input); else h.tapBuf = h.tapPress = null;
     if (!gkh && input.lob && input.lob.pressed && !p.act) {
       var l = M.len2(input.mx, input.mz), tx2, tz2;
       if (l > 0.2) { tx2 = p.pos.x + input.mx / l * 3; tz2 = p.pos.z + input.mz / l * 3; }
@@ -12053,6 +12720,42 @@ window.CONFIG = {
     }
     m.teams[p.team].brain.humanPress = input.shoot && input.shoot.held ? m.t : 0;
     h.keeperRush = input.through && input.through.held ? m.t : 0;
+  }
+
+  function otherKeyPressed(input) {
+    var ks = ['shoot', 'through', 'lob', 'curve'];
+    for (var i = 0; i < ks.length; i++) { var k = input[ks[i]]; if (k && k.pressed) return true; }
+    return !!input.switchPressed;
+  }
+  function keepTap(m, h, p, press) { h.tapBuf = { pid: p.id, until: m.t + cfg('tackle_buffer_t', 0.3), press: !!press }; }
+  function tapKeys(m, p, h, input) {
+    var s = input.pass, b = m.ball, reach = cfg('tackle_assist_reach', 2.2), side = cfg('tackle_press_side_max', 120), L;
+    var buf = h.tapBuf;
+    if (buf && (buf.pid !== p.id || m.t > buf.until || otherKeyPressed(input))) h.tapBuf = null;
+    if (!s) return;
+    if (s.pressed) {
+      h.tapBuf = null;
+      h.tapPress = { pid: p.id, used: false };
+      L = tapLook(m, p);
+      if (cfg('tackle_press_start', 1) >= 0.5 && L.d <= reach && L.clear && L.bear <= side) {
+        h.tapPress.used = true;
+        if (tapFree(m, p)) startTackle(m, p, true); else keepTap(m, h, p, true);
+      }
+    }
+    if (s.released) {
+      var pr = h.tapPress; h.tapPress = null;
+      if (!(pr && pr.used && pr.pid === p.id) && s.heldFor < 0.25) {
+        L = tapLook(m, p);
+        if (L.d <= reach && tapFree(m, p)) startTackle(m, p, true);
+        else if (L.d <= reach) keepTap(m, h, p);
+        else if (!p.act && M.dist2(p.pos, b.pos) < 2.2 && L.d <= L.foot && tapLow(m)) startTackle(m, p, false);
+        else if (L.d <= cfg('tackle_buffer_reach', 3.2) || M.dist2(p.pos, b.pos) < 2.2) keepTap(m, h, p);
+      }
+    }
+    if (h.tapBuf && tapFree(m, p)) {
+      L = tapLook(m, p);
+      if (L.d <= reach && (!h.tapBuf.press || (L.clear && L.bear <= side))) { h.tapBuf = null; startTackle(m, p, true); }
+    }
   }
 
   function handsKeys(m, p, h, input, dt) {
@@ -12142,12 +12845,70 @@ window.CONFIG = {
     faceKick(p, p.intent);
   }
 
+  function earlyKeys(m, h, input) {
+    KEYS4.forEach(function (k) { if (input[k] && input[k].pressed && !h.charge) h.charge = { type: k, t0: m.t, power: 0, curve: false, ready: false, act: null }; });
+    var c = h.charge;
+    if (!c || c.ready) return;
+    var key = input[c.type];
+    if (!keySeen(m, h, c, key)) return;
+    c.power = M.clamp((m.t - c.t0) / CHARGE[c.type], 0, 1);
+    if (key.released || c.power >= 1) { c.ready = true; c.readyT = m.t; }
+  }
+
+  function throwHolding(p, r) { return p.throwHold === true || (p.throwHold === undefined && !!r.ready); }
+
+  function throwStick(input, r) {
+    var l = M.len2(input.mx, input.mz);
+    if (l <= 0.2) return null;
+    var inward = r.z > 0 ? -1 : 1;
+    if (input.mz * inward / l < -cfg('throwin_stick_out', 0.05)) return null;
+    return { x: input.mx / l, z: input.mz / l };
+  }
+
+  function throwPick(m, p, dir, long) {
+    var q = receiverFor(m, p, dir, long ? 30 : 20, false, undefined, false, cfg('throwin_pick_cone', 30));
+    var sd = long ? cfg('throwin_space_long', 16) : cfg('throwin_space', 10);
+    var pt = q ? { x: q.pos.x, z: q.pos.z } : { x: p.pos.x + dir.x * sd, z: p.pos.z + dir.z * sd };
+    P.clampIn(pt, 3);
+    return { q: q, x: pt.x, z: pt.z };
+  }
+
+  function throwAimStep(m, p, input, r) {
+    var dir = throwStick(input, r), a;
+    if (dir) {
+      a = throwPick(m, p, dir, false);
+      r.aim = { x: a.x, z: a.z, pid: a.q ? a.q.id : -1 };
+      return;
+    }
+    var q = r.aim && r.aim.pid >= 0 ? m.players[r.aim.pid] : null;
+    if (q && !q.off && q.team === p.team) { var pt = P.clampIn({ x: q.pos.x, z: q.pos.z }, 3); r.aim.x = pt.x; r.aim.z = pt.z; }
+  }
+
+  function throwFor(m, p, input, r, long) {
+    var dir = throwStick(input, r);
+    if (dir) return throwPick(m, p, dir, long);
+    var aim = r.aim;
+    if (aim) {
+      var q = aim.pid >= 0 ? m.players[aim.pid] : null;
+      if (q && !q.off && q.team === p.team && q.id !== p.id) { var pq = P.clampIn({ x: q.pos.x, z: q.pos.z }, 3); return { q: q, x: pq.x, z: pq.z }; }
+      var dx = aim.x - p.pos.x, dz = aim.z - p.pos.z, dl = Math.sqrt(dx * dx + dz * dz);
+      if (dl > 0.5) {
+        var sd = long ? cfg('throwin_space_long', 16) : cfg('throwin_space', 10);
+        var pa = P.clampIn({ x: p.pos.x + dx / dl * sd, z: p.pos.z + dz / dl * sd }, 3);
+        return { q: null, x: pa.x, z: pa.z };
+      }
+    }
+    var fd = { x: Math.cos(p.facing), z: Math.sin(p.facing) }, q0 = receiverFor(m, p, fd, long ? 30 : 20, false);
+    return q0 ? { q: q0, x: q0.pos.x, z: q0.pos.z } : { q: null, x: p.pos.x + fd.x * 10, z: p.pos.z + fd.z * 10 };
+  }
+
   function setPieceKeys(m, p, h, input, r) {
     var dir = aimDir(p, input), side = m.attackSide(p.team);
     if (r.type === 'kickoff' && M.len2(input.mx, input.mz) <= 0.2) dir = { x: -side, z: 0 };
     var press = null;
-    KEYS4.forEach(function (k) { if (input[k] && input[k].pressed && !h.charge) h.charge = { type: k, t0: m.t, power: 0, curve: false, ready: false, act: null }; });
-    if (h.charge) {
+    if (h.charge && h.charge.ready && r.type === 'throwin') { press = h.charge; h.charge = null; }
+    KEYS4.forEach(function (k) { if (input[k] && input[k].pressed && !h.charge && !press) h.charge = { type: k, t0: m.t, power: 0, curve: false, ready: false, act: null }; });
+    if (h.charge && !press) {
       var key = input[h.charge.type];
       if (keySeen(m, h, h.charge, key)) {
         if (input.curve && input.curve.held) h.charge.curve = true;
@@ -12159,9 +12920,9 @@ window.CONFIG = {
     var k = press.type, pw = press.power;
     if (p.isGK) { goalKickKeys(m, p, k, pw, dir, side); return; }
     if (r.type === 'throwin') {
-      var q = receiverFor(m, p, dir, k === 'lob' ? 30 : 20, false);
-      var tgt = q ? { x: q.pos.x, z: q.pos.z } : { x: p.pos.x + dir.x * 10, z: p.pos.z + dir.z * 10 };
-      PL.startAction(p, 'throwin', { target: tgt, receiver: q ? q.id : -1, long: k === 'lob' });
+      var a = throwFor(m, p, input, r, k === 'lob');
+      PL.startAction(p, 'throwin', { target: { x: a.x, z: a.z }, receiver: a.q ? a.q.id : -1, long: k === 'lob' });
+      r.aim = { x: a.x, z: a.z, pid: a.q ? a.q.id : -1 };
       return;
     }
     if (k === 'shoot') {
@@ -12293,6 +13054,7 @@ window.CONFIG = {
   function step(m, dt, input) {
     m.human.input = input || null;
     m.t += dt; m.phaseT += dt;
+    if (m.fall && m.fall.pid !== m.owner) m.fall = m.cushion = null;
     var ph = m.phase;
     if (ph === 'halftime' || ph === 'fulltime' || ph === 'done') { idleMove(m, dt); return; }
     var kickoffWait = m.restart && m.restart.type === 'kickoff';
@@ -12345,10 +13107,13 @@ window.CONFIG = {
       if (m.owner >= 0) {
         var own = m.players[m.owner];
         var inHands = m.gkHold && m.gkHold.pid === own.id && !m.gkHold.released;
-        if (!inHands && (!PL.canPlay(own) || !PL.dribble(own, b, dt, nearestOpp(m, own)))) loseOwner(m);
+        var cush = m.fall && m.fall.pid === own.id ? cfgM('cushion_ahead', 0.35) : 0;
+        if (!inHands && (!PL.canPlay(own) || !PL.dribble(own, b, dt, nearestOpp(m, own), cush))) loseOwner(m);
+        else if (!inHands && m.phase === 'play') pokeCheck(m, own, dt);
       }
       if (!keeperHolding(m)) B.step(b, dt);
       else { b.vel.x = b.vel.y = b.vel.z = 0; }
+      if (m.fall) cushionStep(m);
       if (m.owner < 0) {
         if (m.phase !== 'goal') { bodyBlocks(m); looseBall(m); }
       } else {
@@ -12383,12 +13148,44 @@ window.CONFIG = {
     if (ty === 'clear') { var s2 = m.attackSide(q.team), cx = d.dirX || s2, cz = d.dirZ || 0; return { x: q.pos.x + cx * 10, z: q.pos.z + cz * 10 }; }
     if (ty === 'tackle') { a.aim = a.aim || { x: 0, z: 0 }; return tackleAim(m, a, a.aim); }
     if (ty === 'slide') return d.dx !== undefined ? { x: q.pos.x + d.dx * 3, z: q.pos.z + (d.dz || 0) * 3 } : null;
+    if (ty === 'throwin' && d.target) return { x: d.target.x, z: M.clamp(d.target.z, -(P.HALF_W - 3), P.HALF_W - 3) };
     if ((PL.KICKS[ty] || GK_RELEASE[ty] || ty === 'throwin') && d.target) return d.target;
     return null;
   }
   function tackleAim(m, a, out) {
-    var b = m.ball, left = Math.max(0, a.hit - a.t);
-    out.x = b.pos.x + b.vel.x * left; out.z = b.pos.z + b.vel.z * left;
+    return ballSpotAt(m, Math.max(0, a.hit - a.t), out);
+  }
+
+  var spotOff = { x: 0, z: 0 };
+  function ballSpotAt(m, t, out) {
+    var b = m.ball;
+    out = out || { x: 0, z: 0 };
+    if (!(t > 0)) { out.x = b.pos.x; out.z = b.pos.z; return out; }
+    var own = m.owner >= 0 ? m.players[m.owner] : null;
+    if (own && keeperHolding(m)) { out.x = b.pos.x + own.vel.x * t; out.z = b.pos.z + own.vel.z * t; return out; }
+    if (own) {
+      if (m.fall && m.fall.pid === own.id) {
+        var run = own.speed > 0.5 ? Math.atan2(own.vel.z, own.vel.x) : own.facing, ca = cfgM('cushion_ahead', 0.35);
+        spotOff.x = Math.cos(run) * ca; spotOff.z = Math.sin(run) * ca;
+      } else {
+        var near = nearestOpp(m, own);
+        PL.touchOffset(own, near, PL.dribbleAhead(own, near), spotOff);
+      }
+      var w = 1 - Math.exp(-PL.dribbleSpring(own) * t);
+      var bx = b.pos.x + own.vel.x * t, bz = b.pos.z + own.vel.z * t;
+      out.x = bx + (own.pos.x + own.vel.x * t + spotOff.x - bx) * w;
+      out.z = bz + (own.pos.z + own.vel.z * t + spotOff.z - bz) * w;
+      return out;
+    }
+    if (m.sampleT === m.t && (m.sampleBX !== b.pos.x || m.sampleBZ !== b.pos.z || m.sampleBY !== b.pos.y)) m.sampleT = -1;
+    var n = samples(m), dtS = n > 0 ? m.samples[0].t : 1 / 30;
+    if (n <= 0) { out.x = b.pos.x + b.vel.x * t; out.z = b.pos.z + b.vel.z * t; return out; }
+    var last = m.samples[n - 1];
+    if (t >= last.t) { out.x = last.x + last.vx * (t - last.t); out.z = last.z + last.vz * (t - last.t); return out; }
+    var i = Math.floor(t / dtS) - 1;
+    var s0x = i >= 0 ? m.samples[i].x : b.pos.x, s0z = i >= 0 ? m.samples[i].z : b.pos.z, s0t = i >= 0 ? m.samples[i].t : 0;
+    var s1 = m.samples[i + 1], f = M.clamp((t - s0t) / Math.max(1e-6, s1.t - s0t), 0, 1);
+    out.x = s0x + (s1.x - s0x) * f; out.z = s0z + (s1.z - s0z) * f;
     return out;
   }
   function aimTackle(m, q, a) {
@@ -12404,6 +13201,13 @@ window.CONFIG = {
     if (ty !== 'tackle' && a.t === 0 && q._mf !== undefined && Math.abs(M.angDiff(q._mf, q.facing)) > 0.05) q.facing = q._mf;
     var fx = tg.x - q.pos.x, fz = tg.z - q.pos.z;
     if (fx * fx + fz * fz > 1e-4) a.face = Math.atan2(fz, fx);
+    if (ty === 'throwin') {
+      if (a.face !== undefined && !a.done) {
+        var tw = Math.abs(M.angDiff(q.facing, a.face)) - T.throwin_face_tol * Math.PI / 180;
+        if (tw > 0) a.delay = tw / T.throwin_turn_rate;
+      }
+      return;
+    }
     if (!PL.KICKS[ty] || a.done || a.hit > 5 || a.face === undefined) return;
     var runT = d.setPiece ? runUpFor(m, q, a, tg) : 0;
     var turn = Math.abs(M.angDiff(q.facing, a.face));
@@ -12428,6 +13232,7 @@ window.CONFIG = {
   function setOwner(m, p) {
     var b = m.ball;
     if (m.owner === p.id) return;
+    m.fall = m.cushion = null;
     var prevTeam = m.lastTeam;
     m.owner = p.id; b.owner = p.id;
     b.lastTouch = p.id; b.lastTeam = p.team;
@@ -12444,6 +13249,21 @@ window.CONFIG = {
   }
   function loseOwner(m) {
     if (m.owner >= 0) { m.ball.owner = -1; m.owner = -1; }
+    m.fall = m.cushion = null;
+  }
+
+  function startCushion(m, p, y0) {
+    var b = m.ball, h = Math.max(0, y0 - B.R), tMin = cfgM('cushion_min_t', 0.25), vy = 0;
+    if (h > 0 && Math.sqrt(2 * h / B.G) < tMin) vy = (B.G * tMin * tMin / 2 - h) / tMin;
+    b.vel.x = p.vel.x; b.vel.y = vy; b.vel.z = p.vel.z; b.spin.x = b.spin.y = b.spin.z = 0;
+    m.fall = { pid: p.id, t0: m.t, y0: y0 };
+    m.cushion = y0 > CTRL_FOOT_H ? m.fall : null;
+    if (m.cushion) event(m, 'cushion', { pid: p.id, y: Math.round(y0 * 100) / 100 });
+  }
+  function cushionStep(m) {
+    var b = m.ball;
+    if (m.fall.pid !== m.owner) { m.fall = m.cushion = null; return; }
+    if (b.bounced > 0 || b.pos.y <= B.R + 0.005) { b.pos.y = B.R; b.vel.y = 0; m.fall = m.cushion = null; }
   }
   function nearestOpp(m, p) {
     var best = null, bd = 99;
@@ -12453,6 +13273,14 @@ window.CONFIG = {
     }
     return best ? { p: best, d: bd } : null;
   }
+
+  function facesKick(p, lk) {
+    var o = lk && lk.from; if (!o) return false;
+    var dx = o.x - p.pos.x, dz = o.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz);
+    if (d < 0.05) return true;
+    return (dx * Math.cos(p.facing) + dz * Math.sin(p.facing)) / d >= Math.cos(T.kick_react_face_deg * D2R);
+  }
+  function reactTime(p, lk) { return !lk.shot && facesKick(p, lk) ? T.kick_react_facing : T.kick_react_time; }
 
   function looseBall(m) {
     var b = m.ball, best = null, bestScore = -1e9, rival = null;
@@ -12468,7 +13296,7 @@ window.CONFIG = {
       if (d > reach + 0.6) continue;
       var lks = b.lastKick;
       if (p.isGK && lks && lks.shot && !lks.saveDone && lks.team !== p.team && B.speed3(b) > T.keeper_hold_speed && R11.Keeper.mayHandle(m, p)) continue;
-      if (b.lastKick && b.lastKick.team !== p.team && m.t - b.lastKick.t < T.kick_react_time) {
+      if (b.lastKick && b.lastKick.team !== p.team && m.t - b.lastKick.t < reactTime(p, b.lastKick)) {
         var hs = Math.sqrt(b.vel.x * b.vel.x + b.vel.z * b.vel.z);
         if (hs > 5 && b.vel.x * (p.pos.x - b.pos.x) + b.vel.z * (p.pos.z - b.pos.z) < 0.5 * hs * d) continue;
       }
@@ -12507,8 +13335,10 @@ window.CONFIG = {
       event(m, 'heavy_touch', { pid: best.id });
       return;
     }
-    b.vel.y = 0; b.pos.y = B.R;
+    var soft = bh > cfgM('cushion_soft_h', 0.45) && !best.isGK;
+    if (!soft) { b.vel.y = 0; b.pos.y = B.R; }
     setOwner(m, best);
+    if (soft) startCushion(m, best, bh);
   }
 
   function firstTime(m, p, q) {
@@ -12576,6 +13406,76 @@ window.CONFIG = {
     if (pass) { m.stats[p.team].passes++; p.stats.passes++; }
     R11.Rules.onKick(m, p, t, d);
     event(m, 'kick', { pid: p.id, kind: t, speed: Math.round(B.speed3(b)), sweet: !!k.sweet });
+    if (t !== 'shoot' && t !== 'header' && m.phase === 'play') tapBlock(m, p);
+  }
+
+  function tapBlock(m, k) {
+    var b = m.ball, reach = cfgM('tackle_block_reach', 0.9), best = null, bd = reach, bfx = 0, bfz = 0;
+    if (b.pos.y > POKE_H) return false;
+    for (var i = 0; i < m.players.length; i++) {
+      var q = m.players[i], a = q.act;
+      if (q.team === k.team || q.off || !a || a.type !== 'tackle' || a.done || !a.data || !a.data.assist) continue;
+      var fx = q.pos.x + Math.cos(q.facing) * 0.75, fz = q.pos.z + Math.sin(q.facing) * 0.75;
+      var d = Math.sqrt((b.pos.x - fx) * (b.pos.x - fx) + (b.pos.z - fz) * (b.pos.z - fz));
+      if (d <= bd) { bd = d; best = q; bfx = fx; bfz = fz; }
+    }
+    if (!best) return false;
+    if (m.rng.next() >= Math.min(1, cfgM('tackle_block_chance', 0.6) * (best.who.ratings.defending || 50) / 70)) return false;
+    var nx = b.pos.x - bfx, nz = b.pos.z - bfz, nl = Math.sqrt(nx * nx + nz * nz);
+    if (nl < 1e-6) { nx = Math.cos(best.facing); nz = Math.sin(best.facing); nl = 1; }
+    nx /= nl; nz /= nl;
+    var vn = Math.min(0, b.vel.x * nx + b.vel.z * nz);
+    b.vel.x = (b.vel.x - 1.6 * vn * nx) * 0.35; b.vel.z = (b.vel.z - 1.6 * vn * nz) * 0.35; b.vel.y = Math.abs(b.vel.y) * 0.3 + 0.6;
+    b.spin.x = b.spin.y = b.spin.z = 0;
+    b.lastTouch = best.id; b.lastTeam = best.team; best.lastBall = m.t;
+    b.lastKick = null;
+    k.beatenUntil = Math.max(k.beatenUntil || 0, m.t + 0.35);
+    R11.Rules.onTouch(m, best, 'block');
+    best.blockT = m.t;
+    event(m, 'block', { pid: best.id, leg: true, tap: true });
+    return true;
+  }
+
+  function goalSide(m, p, c) {
+    var gx = -m.attackSide(p.team) * P.HALF_L - c.pos.x, gz = -c.pos.z, tx = p.pos.x - c.pos.x, tz = p.pos.z - c.pos.z;
+    var gl = Math.sqrt(gx * gx + gz * gz) || 1, tl = Math.sqrt(tx * tx + tz * tz) || 1;
+    return (gx * tx + gz * tz) / (gl * tl) > 0.3;
+  }
+
+  var duelOut = { win: 0, share: 0.5, side: 'front' }, LEVEL_PRE = ['easy_', 'normal_', 'hard_'], DUEL_LV = [0.9, 1, 1.05];
+  var segD = { t: 0, x: 0, z: 0, d: 0 };
+  function duelParts(m, p, c, bd, out, assist, through) {
+    out = out || { win: 0, share: 0.5, side: 'front' };
+    var tired = cfgM('duel_tired', 0.25), r = p.who.ratings, s = c.who.ratings;
+    var A = (0.6 * (r.defending || 50) + 0.2 * (r.reactions || 60) + 0.2 * (r.strength || 60)) / 99 * (1 - tired + tired * p.stamina);
+    var Bs = (0.6 * (s.dribbling || 60) + 0.2 * (s.accel || 60) + 0.2 * (s.strength || 60)) / 99 * (1 - tired + tired * c.stamina);
+    out.share = A + Bs > 1e-6 ? A / (A + Bs) : 0.5;
+    var head = c.speed > 1 ? Math.atan2(c.vel.z, c.vel.x) : c.facing;
+    var tx = p.pos.x - c.pos.x, tz = p.pos.z - c.pos.z;
+    var bear = tx * tx + tz * tz > 1e-8 ? Math.abs(M.angDiff(head, Math.atan2(tz, tx))) / D2R : 0;
+    out.side = bear < 60 ? 'front' : bear <= 120 ? 'side' : 'behind';
+    if (through && out.side !== 'behind' && c.speed >= 3) {
+      M.segDist(c.pos, p.pos, m.ball.pos, segD);
+      if (segD.t > 0.02 && segD.t < 0.98 && segD.d < cfgM('duel_through', 0.3)) out.side = 'behind';
+    }
+    var angle = out.side === 'front' ? cfgM('duel_front', 0.08) : out.side === 'side' ? cfgM('duel_side', 0.03) : cfgM('duel_behind', -0.2);
+    var cb = cfgM('duel_clean_bd', 0.35), bdT = assist ? Math.max(0, bd - cfgM('tackle_assist_extra', 0.25)) : bd;
+    var tq = M.clamp((bdT - cb) / Math.max(0.01, 0.55 - cb), 0, 1);
+    var timing = cfgM('duel_clean', 0.06) * (1 - 2 * tq);
+    if (assist && timing < 0) timing *= cfgM('duel_assist_late', 0.5);
+    var bl = PL.ballLocal(c, m.ball), exposed = bl.d > 1.05 || Math.abs(bl.s) > 0.7 ? cfgM('duel_exposed', 0.05) : 0;
+    var lv = R11.levelOf(m, p.team), level = cfgM(LEVEL_PRE[lv] + 'duel_win', DUEL_LV[lv]);
+    out.win = M.clamp((out.share + angle + timing + exposed) * level, cfgM('duel_min', 0.12), cfgM('duel_max', 0.82));
+    return out;
+  }
+  function duelOdds(m, p, c, bd, assist) { return duelParts(m, p, c, bd, { win: 0, share: 0.5, side: 'front' }, assist).win; }
+  function duelEv(e, pd, win, side, poke) {
+    e.duel = Math.round(win * 100) / 100; e.side = side; e.commit = !!pd.commit; e.person = !!pd.person;
+    if (poke) e.poke = true;
+    return e;
+  }
+  function missBeaten(m, p, pd) {
+    if (pd.commit || pd.assist) p.beatenUntil = Math.max(p.beatenUntil || 0, m.t + cfgM('tackle_miss_beaten', 0.4));
   }
 
   function tackle(m, p) {
@@ -12584,38 +13484,93 @@ window.CONFIG = {
     var bd = Math.sqrt(Math.pow(b.pos.x - footX, 2) + Math.pow(b.pos.z - footZ, 2));
     var carrier = m.owner >= 0 ? m.players[m.owner] : null;
     if (carrier && carrier.team === p.team) return;
+    var pd = (p.act && p.act.data) || {};
+    var poke = !!pd.poke;
     m.stats[p.team].tackles++; p.stats.tackles++;
     var def = (p.who.ratings.defending || 50) / 99, drb = carrier ? (carrier.who.ratings.dribbling || 60) / 99 : 0.4;
-    if (bd < T.tackle_radius && b.pos.y < 0.6) {
-      var win = T.tackle_win_base + def * T.tackle_win_def - drb * T.tackle_win_drb + (carrier ? 0 : T.tackle_win_loose);
+    var reach = T.tackle_radius + (pd.assist ? cfgM('tackle_assist_extra', 0.25) : 0);
+    if (bd < reach && b.pos.y < 0.6) {
+      var win, side = null;
+      if (carrier) {
+        var du = duelParts(m, p, carrier, bd, duelOut, !!pd.assist, !!pd.ai && !poke);
+        win = du.win * (poke ? cfgM('poke_win', 0.8) : 1); side = du.side;
+        if (pd.commit) win *= cfgM('tackle_commit_win', 1);
+        if (side === 'behind' && !poke && !pd.shield && m.rng.next() < cfgM('duel_behind_foul', 0.3) * (1 - du.share)) {
+          if (pd.person && M.dist2(p.pos, carrier.pos) < M.dist2(p.pos, b.pos) - 0.1) {
+            missBeaten(m, p, pd);
+            event(m, 'tackle_missed', duelEv({ pid: p.id, pulled: true }, pd, win, side, false));
+            return;
+          }
+          R11.Rules.foul(m, p, carrier, 'tackle');
+          return;
+        }
+      } else {
+        win = T.tackle_win_base + def * T.tackle_win_def - drb * T.tackle_win_drb + T.tackle_win_loose;
+      }
       if (m.rng.next() < win) {
         loseOwner(m);
         if (carrier) carrier.beatenUntil = m.t + T.tackle_beaten_time;
-        if (m.rng.next() < T.tackle_clean) {
+        if (m.rng.next() < (carrier && goalSide(m, p, carrier) ? T.tackle_clean_goalside : T.tackle_clean)) {
           b.pos.x = p.pos.x + Math.cos(p.facing) * 0.5; b.pos.z = p.pos.z + Math.sin(p.facing) * 0.5; b.vel.x = b.vel.z = 0;
           b.lastTouch = p.id; b.lastTeam = p.team; p.lastBall = m.t;
           setOwner(m, p);
         } else {
-          var away = carrier ? Math.atan2(b.pos.z - carrier.pos.z, b.pos.x - carrier.pos.x) : p.facing;
+          var away = carrier ? Math.atan2(p.pos.z - carrier.pos.z, p.pos.x - carrier.pos.x) : p.facing;
           var s = m.rng.range(2.5, 6.0) * (m.rng.next() < 0.3 ? 1.5 : 1), ang = away + m.rng.range(-1.3, 1.3);
           B.kick(b, Math.cos(ang) * s, 0, Math.sin(ang) * s);
           b.lastTouch = p.id; b.lastTeam = p.team; p.lastBall = m.t;
           R11.Rules.onTouch(m, p, 'tackle');
         }
-        event(m, 'tackle_won', { pid: p.id, from: carrier ? carrier.id : -1 });
+        event(m, 'tackle_won', duelEv({ pid: p.id, from: carrier ? carrier.id : -1 }, pd, win, side, poke));
         if (carrier && m.rng.next() < 0.25) PL.startAction(carrier, 'stumble');
         return;
       }
-      event(m, 'tackle_missed', { pid: p.id });
+      missBeaten(m, p, pd);
+      event(m, 'tackle_missed', duelEv({ pid: p.id }, pd, win, side, poke));
       return;
     }
+    if (poke) { event(m, 'tackle_missed', { pid: p.id, poke: true }); return; }
     if (carrier) {
       var md = Math.sqrt(Math.pow(carrier.pos.x - footX, 2) + Math.pow(carrier.pos.z - footZ, 2));
       if (md < 0.55) {
-        var pd = p.act && p.act.data;
-        if (pd && pd.person && M.dist2(p.pos, carrier.pos) < M.dist2(p.pos, b.pos) - 0.1) { event(m, 'tackle_missed', { pid: p.id, pulled: true }); return; }
+        if (pd.person && M.dist2(p.pos, carrier.pos) < M.dist2(p.pos, b.pos) - 0.1) {
+          missBeaten(m, p, pd);
+          event(m, 'tackle_missed', { pid: p.id, pulled: true, commit: !!pd.commit, person: true });
+          return;
+        }
         R11.Rules.foul(m, p, carrier, 'tackle');
+        return;
       }
+    }
+    missBeaten(m, p, pd);
+  }
+
+  var D2R = Math.PI / 180, POKE_H = 0.6;
+  function cfgM(k, d) {
+    var c = window.CONFIG && window.CONFIG[k];
+    if (c === undefined || c === null) return d;
+    return typeof c === 'object' ? c.value : c;
+  }
+  function pokeCheck(m, c, dt) {
+    var b = m.ball;
+    if (c.isGK || b.pos.y > POKE_H || T.poke_rate <= 0) return;
+    var cosF = Math.cos(T.poke_face_deg * D2R), drb = (c.who.ratings.dribbling || 60) / 99, reach = T.poke_reach;
+    for (var i = 0; i < m.players.length; i++) {
+      var q = m.players[i];
+      if (q.team === c.team || q.off || q.isGK || q.act || !PL.canPlay(q)) continue;
+      var dx = b.pos.x - q.pos.x, dz = b.pos.z - q.pos.z;
+      if (dx > reach || dx < -reach || dz > reach || dz < -reach) continue;
+      var d = Math.sqrt(dx * dx + dz * dz);
+      if (d > reach || d < 1e-6) continue;
+      if (q.beatenUntil && m.t < q.beatenUntil) continue;
+      if (m.t - (q.lastBall === undefined ? -99 : q.lastBall) < 0.35) continue;
+      if ((dx * Math.cos(q.facing) + dz * Math.sin(q.facing)) / d < cosF) continue;
+      var def = (q.who.ratings.defending || 50) / 99;
+      var rate = T.poke_rate * def / (def + drb) * R11.lv(m, q.team, 'press_rate') / T.normal_press_rate;
+      if (m.rng.next() >= rate * dt) continue;
+      var a = PL.startAction(q, 'tackle', { poke: true, moveScale: 0.3 });
+      a.hit = T.poke_hit; a.dur = Math.max(T.poke_dur, T.poke_hit + 0.05);
+      return;
     }
   }
 
@@ -12628,8 +13583,12 @@ window.CONFIG = {
     if (carrier && carrier.team === p.team) carrier = null;
     if (bd < T.slide_radius && b.pos.y < 0.55) {
       d.resolved = true; loseOwner(m);
-      var s = m.rng.range(4, 8.5) * (0.8 + 0.3 * (p.who.ratings.defending || 50) / 99);
-      B.kick(b, d.dx * s + m.rng.range(-1.5, 1.5), 0.3, d.dz * s + m.rng.range(-1.5, 1.5));
+      if (carrier) carrier.beatenUntil = m.t + T.tackle_beaten_time;
+      var f = T.slide_won_speed, s = m.rng.range(4, 8.5) * (0.8 + 0.3 * (p.who.ratings.defending || 50) / 99) * f;
+      var mine = m.human && m.human.team === p.team && m.human.pid === p.id;
+      var back = mine ? cfgM('slide_won_back_person', T.slide_won_back) : T.slide_won_back;
+      var kx = d.dx - m.attackSide(p.team) * back, kz = d.dz || 0, kl = Math.sqrt(kx * kx + kz * kz) || 1;
+      B.kick(b, kx / kl * s + m.rng.range(-1.5, 1.5) * f, 0.3, kz / kl * s + m.rng.range(-1.5, 1.5) * f);
       b.lastTouch = p.id; b.lastTeam = p.team; p.lastBall = m.t;
       m.stats[p.team].tackles++; p.stats.tackles++;
       R11.Rules.onTouch(m, p, 'slide');
@@ -12652,15 +13611,28 @@ window.CONFIG = {
   function bodyBlocks(m) {
     var b = m.ball, sp = B.speed3(b);
     if (sp < 7 || b.pos.y > 2.0) return;
+    var lk = b.lastKick, legReach = T.leg_block_reach;
     for (var i = 0; i < m.players.length; i++) {
       var p = m.players[i];
-      if (p.off || (b.lastKick && b.lastKick.by === p.id && m.t - b.lastKick.t < 0.4)) continue;
+      if (p.off || (lk && lk.by === p.id && m.t - lk.t < 0.4)) continue;
       if (p.isGK && R11.Keeper.mayHandle(m, p)) continue;
-      var dx = b.pos.x - p.pos.x, dz = b.pos.z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz);
-      if (d > 0.42) continue;
-      if (b.lastTeam === p.team && !(b.lastKick && b.lastKick.shot)) continue;
+      var dx = b.pos.x - p.pos.x, dz = b.pos.z - p.pos.z;
+      if (dx > legReach || dx < -legReach || dz > legReach || dz < -legReach) continue;
+      var d = Math.sqrt(dx * dx + dz * dz);
+      if (d > legReach) continue;
+      if (b.lastTeam === p.team && !(lk && lk.shot)) continue;
       var nx = dx / (d || 1), nz = dz / (d || 1), vn = b.vel.x * nx + b.vel.z * nz;
       if (vn > 0) continue;
+      var leg = false;
+      if (d > 0.42) {
+        if (!lk || lk.shot || lk.team === p.team || b.pos.y > POKE_H || !PL.canPlay(p) || (p.beatenUntil && m.t < p.beatenUntil) || !facesKick(p, lk)) continue;
+        var rolled = lk.legRolls || (lk.legRolls = []);
+        if (rolled.indexOf(p.id) >= 0) continue;
+        rolled.push(p.id);
+        var lvl = R11.lv(m, p.team, 'press_rate') / T.normal_press_rate;
+        if (m.rng.next() >= Math.min(1, T.leg_block_chance * (p.who.ratings.defending || 50) / 70 * lvl)) continue;
+        leg = true;
+      }
       var shotBlock = b.lastKick && b.lastKick.shot;
       if (shotBlock && m.rng.next() < 0.45) {
         var sp0 = Math.sqrt(b.vel.x * b.vel.x + b.vel.z * b.vel.z), ang = Math.atan2(b.vel.z, b.vel.x) + (m.rng.next() < 0.5 ? -1 : 1) * m.rng.range(0.5, 1.1);
@@ -12671,7 +13643,8 @@ window.CONFIG = {
       b.lastTouch = p.id; b.lastTeam = p.team; p.lastBall = m.t;
       var wasShot = b.lastKick && b.lastKick.shot;
       R11.Rules.onTouch(m, p, 'block');
-      event(m, wasShot ? 'shot_blocked' : 'block', { pid: p.id });
+      if (leg) p.blockT = m.t;
+      event(m, wasShot ? 'shot_blocked' : 'block', leg ? { pid: p.id, leg: true } : { pid: p.id });
       b.lastKick = null;
       return;
     }
@@ -12697,6 +13670,7 @@ window.CONFIG = {
   function samples(m) {
     if (m.sampleT === m.t) return m.sampleN;
     m.sampleT = m.t;
+    m.sampleBX = m.ball.pos.x; m.sampleBY = m.ball.pos.y; m.sampleBZ = m.ball.pos.z;
     m.sampleN = B.predict(m.ball, 4.0, 1 / 30, m.samples);
     return m.sampleN;
   }
@@ -12719,7 +13693,7 @@ window.CONFIG = {
   R11.Match = {
     create: create, step: step, event: event, timeScale: timeScale,
     setOwner: setOwner, loseOwner: loseOwner, intercept: intercept, samples: samples, nearestOpp: nearestOpp,
-    contact: contact,
+    contact: contact, ballSpotAt: ballSpotAt, duelOdds: duelOdds, duelParts: duelParts,
   };
 })(window.R11 = window.R11 || {});
 ;
@@ -17161,7 +18135,7 @@ window.CONFIG = {
     f.travel = 0; f.legYaw = 0; f.wBack = 0; f.wSide = 0;
   }
   function newLock() { return { on: false, w: 0, x: 0, z: 0, th: 0, anchor: 0, cx: 0, cz: 0, has: false, lift: 0, liftDur: 0.2 }; }
-  function newFoot() { return { up: false, t: 0, dur: 0.25, x: 0, z: 0, yaw: 0, sx: 0, sz: 0, syaw: 0, h: 0, init: false }; }
+  function newFoot() { return { up: false, t: 0, dur: 0.25, x: 0, z: 0, yaw: 0, sx: 0, sz: 0, syaw: 0, h: 0, init: false, land: false, lh: 0, lr: 0, dHas: false, dx: 0, dz: 0, dyaw: 0, dl: 0 }; }
 
   function fill(look) {
     var o = {}; for (var k in look) o[k] = look[k];
@@ -17340,7 +18314,7 @@ window.CONFIG = {
       K(0.42, { hp: [0, 0.14, 0.02], tor: [14, 0, 0], legL: leg([-10, 0, 4], 18, [30, 0, 0]), legR: leg([-12, 0, -4], 18, [30, 0, 0]), armL: arm([0.6, -0.5, 0.4], 40), armR: arm([-0.6, -0.5, 0.4], 40) }),
       K(0.62, { hp: [0, -0.08, 0], tor: [14, 0, 0], legL: leg([-28, 0, 4], 52, [-18, 0, 0]), legR: leg([-28, 0, -4], 52, [-18, 0, 0]), armL: arm([0.3, -0.9, 0.2], 25), armR: arm([-0.3, -0.9, 0.2], 25) }),
     ] },
-    tackle: { c: 1, keys: [
+    tackle: { c: 1, reach: [-0.04, 0.12, 0.64], keys: [
       K(0, { hp: [0, -0.05, 0], tor: [16, 0, 0], legL: leg([-15, 0, 0], 30), legR: leg([5, 0, 0], 25), armL: arm([0.5, -0.8, 0.2], 25), armR: arm([-0.5, -0.8, 0.2], 25) }),
       K(0.16, { hp: [0.02, -0.19, 0.05], hips: [0, -10, -4], tor: [30, 0, -4], head: [15, 0, 0], legL: leg([-12, 0, 0], 68, [-20, 0, 0]), legR: leg([-58, -50, 14], 14, [-10, 0, 0]), armL: arm([0.86, -0.4, 0.3], 30), armR: arm([-0.6, -0.62, -0.4], 30) }),
       K(0.28, { hp: [0.02, -0.17, 0.05], hips: [0, -8, -4], tor: [28, 0, -4], head: [12, 0, 0], legL: leg([-14, 0, 0], 62, [-18, 0, 0]), legR: leg([-50, -45, 12], 18, [-8, 0, 0]), armL: arm([0.82, -0.42, 0.3], 30), armR: arm([-0.6, -0.62, -0.4], 30) }),
@@ -17376,11 +18350,11 @@ window.CONFIG = {
       K(0.6, { tor: [10, 0, 0], legL: leg([-5, 0, 0], 15), legR: leg([-5, 0, 0], 15) }),
     ] },
     throwin: { c: 2, keys: [
-      K(0, { hp: [0, -0.02, 0], tor: [5, 0, 0], legL: leg([-15, 0, 2], 12), legR: leg([12, 0, -2], 10, [-5, 0, 0]), armL: arm([0.25, -0.2, 0.95], 95, [0, 1, 0]), armR: arm([-0.25, -0.2, 0.95], 95, [0, 1, 0]) }),
-      K(0.36, { hp: [0, -0.04, -0.03], tor: [-22, 0, 0], neck: [-8, 0, 0], legL: leg([-18, 0, 2], 18), legR: leg([18, 0, -2], 10, [-15, 0, 0], -20), armL: arm([0.25, 0.94, -0.2], 115, [0, 0, -1]), armR: arm([-0.25, 0.94, -0.2], 115, [0, 0, -1]) }),
-      K(0.62, { hp: [0, -0.03, 0.02], tor: [12, 0, 0], legL: leg([-18, 0, 2], 15), legR: leg([18, 0, -2], 8, [-15, 0, 0], -20), armL: arm([0.2, 0.72, 0.66], 22), armR: arm([-0.2, 0.72, 0.66], 22) }),
-      K(0.8, { hp: [0, -0.04, 0.03], tor: [26, 0, 0], legL: leg([-18, 0, 2], 18), legR: leg([18, 0, -2], 8, [-15, 0, 0], -20), armL: arm([0.22, 0.05, 0.97], 10), armR: arm([-0.22, 0.05, 0.97], 10) }),
-      K(1.0, { hp: [0, -0.02, 0], tor: [10, 0, 0], legL: leg([-10, 0, 0], 10), legR: leg([8, 0, 0], 10), armL: arm([0.25, -0.9, 0.2], 25), armR: arm([-0.25, -0.9, 0.2], 25) }),
+      K(0, { tor: [-6, 0, 0], head: [-4, 0, 0], clav: 14, armL: arm([0.42, 0.8, 0.42], 80, [-0.8, 0.2, -0.6]), armR: arm([-0.42, 0.8, 0.42], 80, [0.8, 0.2, -0.6]) }),
+      K(0.3, { tor: [-16, 0, 0], neck: [-6, 0, 0], head: [-4, 0, 0], clav: 18, armL: arm([0.4, 0.78, 0.48], 108, [-0.5, 0, -1]), armR: arm([-0.4, 0.78, 0.48], 108, [0.5, 0, -1]) }),
+      K(0.62, { tor: [9, 0, 0], clav: 22, armL: arm([0.15, 0.85, 0.5], 14), armR: arm([-0.15, 0.85, 0.5], 14) }),
+      K(0.8, { tor: [24, 0, 0], clav: 6, armL: arm([0.22, 0.1, 0.97], 12), armR: arm([-0.22, 0.1, 0.97], 12) }),
+      K(1.0, { tor: [10, 0, 0], armL: arm([0.25, -0.9, 0.2], 25), armR: arm([-0.25, -0.9, 0.2], 25) }),
     ] },
     gk_dive: { ground: false, rest: [0.72, 1.18], fadeIn: 0.05, fadeOut: 0.35, keys: [
       K(0, { hp: [0, -0.14, 0], tor: [22, 0, 0], legL: leg([-35, 0, 10], 50, [-15, 0, 0]), legR: leg([-35, 0, -10], 50, [-15, 0, 0]), armL: arm([0.6, -0.55, 0.55], 40), armR: arm([-0.6, -0.55, 0.55], 40) }),
@@ -17460,6 +18434,11 @@ window.CONFIG = {
     card: { armR: arm([-0.15, 0.98, 0.1], 6), head: [-8, 0, 0] },
     point: { armR: arm([-0.18, -0.32, 0.93], 4) },
     side: { hp: [0, -0.06, 0], tor: [12, 0, 0], head: [-8, 0, 0], legL: leg([-14, 0, 6], 26), legR: leg([-14, 0, -6], 26), armL: arm([0.5, -0.84, 0.2], 32), armR: arm([-0.5, -0.84, 0.2], 32) },
+    throwin_hold: { tor: [-6, 0, 0], head: [-4, 0, 0], clav: 14, armL: arm([0.42, 0.8, 0.42], 80, [-0.8, 0.2, -0.6]), armR: arm([-0.42, 0.8, 0.42], 80, [0.8, 0.2, -0.6]) },
+    throwin_pick: { hp: [0, -0.4, -0.09], tor: [62, 0, 0], neck: [-14, 0, 0], head: [-16, 0, 0], legL: leg([-78, 0, 8], 112, [-26, 0, 0]), legR: leg([-78, 0, -8], 112, [-26, 0, 0]), armL: arm([0.18, -0.5, 0.85], 12), armR: arm([-0.18, -0.5, 0.85], 12) },
+    cushion_chest: { tor: [-12, 0, 0], neck: [12, 0, 0], head: [22, 0, 0], armL: arm([0.86, -0.32, -0.38], 28), armR: arm([-0.86, -0.32, -0.38], 28) },
+    cushion_thigh: { tor: [-4, 0, 0], neck: [12, 0, 0], head: [24, 0, 0], armL: arm([0.72, -0.62, 0.12], 30), armR: arm([-0.72, -0.62, 0.12], 30) },
+    beaten: { tor: [-16, 12, 8], neck: [-6, 0, 0], head: [-8, 0, 0], armL: arm([0.8, 0.12, -0.32], 25), armR: arm([-0.72, -0.2, 0.42], 32) },
   };
   var S1A = { tor: [-10, 10, 0], head: [-14, 0, 0], armL: arm([0.25, 0.95, 0.12], 20), armR: arm([-0.32, -0.8, 0.5], 125, [0, 1, 0.2]) };
   var S1B = { tor: [-10, -10, 0], head: [-14, 0, 0], armL: arm([0.32, -0.8, 0.5], 125, [0, 1, 0.2]), armR: arm([-0.25, 0.95, 0.12], 20) };
@@ -17589,6 +18568,7 @@ window.CONFIG = {
     put('chest', eul([tor[0] * 0.3, tor[1] * 0.3, tor[2] * 0.3]));
     if (spec.neck) put('neck', eul(spec.neck));
     if (spec.head) put('head', eul(spec.head));
+    if (spec.clav) { put('clavicleL', eul([0, 0, spec.clav])); put('clavicleR', eul([0, 0, -spec.clav])); }
     ['L', 'R'].forEach(function (s) {
       var a = spec['arm' + s] || ARM0[s];
       put('upperArm' + s, aim(s, a.d, a.b, _q));
@@ -17643,7 +18623,10 @@ window.CONFIG = {
     MASK.armR = mask(['clavicleR', 'upperArmR', 'forearmR', 'handR']); MASK.armR[I.head] = 0.5;
     MASK.all = mask(SK.names);
     MASK.legs = mask(['thighL', 'shinL', 'footL', 'toesL', 'thighR', 'shinR', 'footR', 'toesR']);
-    KICK = { pass: 1, through: 1, lob: 1, cross: 1, shoot: 1, clear: 1, gk_kick: 1, gk_throw: 1, gk_roll: 1, gk_drive: 1, throwin: 1 };
+    MASK.throwHold = mask(['clavicleL', 'upperArmL', 'forearmL', 'handL', 'clavicleR', 'upperArmR', 'forearmR', 'handR']);
+    MASK.throwHold[I.spine] = 0.35; MASK.throwHold[I.spine1] = 0.45; MASK.throwHold[I.chest] = 0.55; MASK.throwHold[I.neck] = 0.5; MASK.throwHold[I.head] = 0.5;
+    MASK.throwBody = mask(upper);
+    KICK = { pass: 1, through: 1, lob: 1, cross: 1, shoot: 1, clear: 1, gk_kick: 1, gk_throw: 1, gk_roll: 1, gk_drive: 1 };
     var W = GAIT.walk, Jg = GAIT.jog, S = GAIT.sprint;
     GAITS = [{ clip: CLIPS.walk, speed: 1.7, cycle: W.stride / 1.7, stride: W.stride, phase0: W.phase0 }];
     if (Jg && CLIPS.jog) GAITS.push({ clip: CLIPS.jog, speed: Jg.speed, cycle: Jg.cycle, stride: Jg.stride, phase0: Jg.phase0 });
@@ -17751,6 +18734,8 @@ window.CONFIG = {
     f.t += dt;
     var speed = st.speed || 0;
     var r = f.root, rx = r.position.x, rz = r.position.z, th = r.rotation.y;
+    var dth = f.thHas && dt > 0 ? Math.atan2(Math.sin(th - f.thPrev), Math.cos(th - f.thPrev)) : 0;
+    f.thPrev = th; f.thHas = true;
     if (f.hasPrev && dt > 0) {
       var vx = (rx - f.px) / dt, vz = (rz - f.pz) / dt, k = 1 - Math.exp(-dt * 10);
       if (vx * vx + vz * vz > 400) {
@@ -17777,6 +18762,8 @@ window.CONFIG = {
     else if (moving && back) legYaw = clamp(f.travel - Math.PI * (f.travel > 0 ? 1 : -1), -0.95, 0.95);
     f.legYaw += (legYaw - f.legYaw) * e6;
     var out = f.pose;
+    if (st.throwHold && !(f.tw && f.tw.on)) { f.twFrom = f.twFrom || newPose(); copyPose(f.twFrom, out); f.twFromT = 0; }
+    f.throwPlant = !!(st.act && st.act.type === 'throwin' && st.act.t > 0);
     forward(f, speed, dt, out);
     if (f.wBack > 0.02) { backward(f, speed, dt, _pC); blendPose(out, out, _pC, f.wBack); }
     var e = 1 - Math.exp(-dt * 7);
@@ -17786,6 +18773,8 @@ window.CONFIG = {
     f.wFlag += ((st.flag ? 1 : 0) - f.wFlag) * (1 - Math.exp(-dt * 8));
     f.wCard += ((st.card ? 1 : 0) - f.wCard) * (1 - Math.exp(-dt * 8));
     f.wPoint += ((st.point ? 1 : 0) - f.wPoint) * (1 - Math.exp(-dt * 6));
+    var tw = throwStance(f, st, dt, dth);
+    f.stepHold = tw.wPick;
     if (f.wSide > 0.01) blendPose(out, out, CHOLD.side, f.wSide * 0.8, null);
     if (f.wGk > 0.01) stance(out, CHOLD.gk_ready, f.wGk, speed);
     if (f.wJock > 0.01) stance(out, CHOLD.jockey, f.wJock * 0.85, speed);
@@ -17793,6 +18782,17 @@ window.CONFIG = {
     if (f.wFlag > 0.01) blendPose(out, out, CHOLD.flag, f.wFlag, MASK.armR);
     if (f.wCard > 0.01) blendPose(out, out, CHOLD.card, f.wCard, MASK.armR);
     if (f.wPoint > 0.01) blendPose(out, out, CHOLD.point, f.wPoint, MASK.armRonly);
+    if (tw.wPick > 0.01) {
+      blendPose(out, out, CHOLD.throwin_pick, tw.wPick, null);
+      out.h[0] += tw.leanX; out.h[2] += tw.leanZ;
+    }
+    if (tw.twist) { yawBone(out, I.spine, tw.twist * 0.4); yawBone(out, I.spine1, tw.twist * 0.3); yawBone(out, I.chest, tw.twist * 0.3); }
+    if (tw.wHold > 0.01) blendPose(out, out, CHOLD.throwin_hold, tw.wHold, MASK.throwHold);
+    var cu = cushionStance(f, st, dt);
+    if (cu.w > 0.01) {
+      blendPose(out, out, cu.chest ? CHOLD.cushion_chest : CHOLD.cushion_thigh, cu.w, MASK.upper);
+      if (cu.chest) { addBend(out, 0, 14 * cu.w, 7 * cu.w); addBend(out, 1, 14 * cu.w, 7 * cu.w); out.h[1] -= 0.02 * cu.w; cushionChest(f, out); }
+    }
     if (st.holding && !f.wasHolding && !st.act) f.catchT = 0;
     f.wasHolding = !!st.holding;
     if (f.catchT >= 0) {
@@ -17806,7 +18806,7 @@ window.CONFIG = {
     keeperCatch(f, st, dt, out);
     if (f.card) { f.card.visible = f.wCard > 0.3; if (st.card === 'red' || st.card === 'yellow') { f.card.material.color.set(st.card === 'red' ? 0xd0121b : 0xf2d200); f.card.material.emissive.set(st.card === 'red' ? 0x400404 : 0x4a3c00); } }
     var mode = 'lift', yaw = 0, still = 1 - clamp(speed / 2, 0, 1), restW = 0;
-    var flat = Math.max(f.wGk, f.wJock) * still;
+    var flat = Math.max(f.wGk, f.wJock, cu.w) * still;
     if (flat > 0.5) mode = 'full';
     var a = st.act, inAct = false, legsOwn = false;
     f.actKind = ''; f.airLift = 0;
@@ -17831,7 +18831,10 @@ window.CONFIG = {
       }
       f.reachW = w.reachW * w.w; f.reachS = w.reachS;
     } else f.reachW = 0;
-    var alive = (st.celeb || st.holding) && speed < 0.3 && !inAct ? 1 : 0, ready = st.gkSet && speed < 0.5 && !inAct ? 1 : 0;
+    var bt = st.beaten;
+    f.wBeat = bt ? tv('beaten_lean', 0.3) * smoothstep(0, 0.08, bt.t) * (1 - smoothstep(bt.dur * 0.6, bt.dur, bt.t)) : 0;
+    if (f.wBeat > 0.01) blendPose(out, out, CHOLD.beaten, f.wBeat, MASK.upper);
+    var alive = (st.celeb || st.holding || (st.throwHold && !a)) && speed < 0.3 && !inAct ? 1 : 0, ready = st.gkSet && speed < 0.5 && !inAct ? 1 : 0;
     f.wAlive += (alive - f.wAlive) * (1 - Math.exp(-dt * 3));
     f.wReady += (ready - f.wReady) * (1 - Math.exp(-dt * 3));
     if (f.wAlive > 0.01 || f.wReady > 0.01) {
@@ -17843,6 +18846,7 @@ window.CONFIG = {
     var wantStep = !inAct && (f.stepOn ? (speed < 0.95 || f.wSide > 0.4) : (speed < 0.7 || f.wSide > 0.6));
     if (wantStep !== f.stepOn) switchFeet(f, wantStep, speed);
     if (!legsOwn) legsToward(out, f.legYaw);
+    legBlock(f, st, a);
     f.inAct = inAct;
     f.lockable = speed > 0.15 || inAct;
     apply(f, out, mode, flat, yaw, restW, dt, speed);
@@ -17888,6 +18892,7 @@ window.CONFIG = {
     if (dc > 0 && hit > 0.1 && hit < dur - 0.3) tc = t < hit ? t / hit * dc : dc + (t - hit) / Math.max(1e-3, dur - hit) * (mv.len - dc);
     else if (mv.c >= 0 && hit < dur) tc = t < hit ? t / hit * mv.c : mv.c + (t - hit) / Math.max(1e-3, dur - hit) * (mv.len - mv.c);
     else tc = t / dur * mv.len;
+    f.mvTc = tc; f.mvC = mv.c; f.mvName = name;
     if (ty === 'gk_catch') {
       var lag = f.ik && f.ik.act === a ? f.ik.lag : 0;
       if (lag > 0) tc = clamp((t - lag) / Math.max(0.1, dur - lag), 0, 1) * mv.len;
@@ -17903,6 +18908,7 @@ window.CONFIG = {
     }
     res.w = clamp(t / mv.fadeIn, 0, 1) * clamp((dur - t) / mv.fadeOut, 0, 1);
     res.ground = mv.ground;
+    if (ty === 'throwin') res.mask = MASK.throwBody;
     if (mv.rest) res.rest = smoothstep(mv.rest[0] - 0.1, mv.rest[0] + 0.05, tc) * (1 - smoothstep(mv.rest[1] - 0.05, mv.rest[1] + 0.1, tc));
     if (mv.reach && mv.c >= 0) { res.reachW = Math.max(0, 1 - Math.abs(tc - mv.c) / 0.1); res.reachS = side === 'R' ? 1 : -1; f.reachMv = mv; }
     var tg = a.data && a.data.target;
@@ -18274,6 +19280,189 @@ window.CONFIG = {
     }
     fk(p);
   }
+
+  var _twA = new Float32Array(3), _twB = new Float32Array(3), _twL = new THREE.Vector3();
+  function throwStance(f, st, dt, turn) {
+    var tw = f.tw || (f.tw = { on: false, w: 0, wPick: 0, wHold: 0, ikW: 0, x: 0, y: 0, z: 0, rel: false, ox: 0, oy: 0, oz: 0, offSet: false, gap: 0.24, pick: 1, twist: 0, twS: 0, leanX: 0, leanZ: 0, lift: -1, lx: 0, ly: 0, lz: 0, hy: 0, hz: 0 });
+    var on = !!st.throwHold, a = st.act && st.act.type === 'throwin' ? st.act : null, sc = f.root.scale.x || 1;
+    var tb = Math.max(0.01, tv('throwin_hold_blend', 0.12)), ek = dt > 0 ? 1 - Math.exp(-dt / tb) : 0;
+    tw.w += ((on ? 1 : 0) - tw.w) * ek;
+    if (!on && tw.w < 0.003) tw.w = 0;
+    tw.on = on; tw.leanX = 0; tw.leanZ = 0; tw.lift = -1;
+    tw.gap = tv('throwin_hand_gap', 0.24) / sc;
+    if (!on) {
+      tw.wPick *= 1 - ek; tw.wHold *= 1 - ek;
+      if (tw.wPick < 0.003) tw.wPick = 0;
+      if (tw.wHold < 0.003) tw.wHold = 0;
+      if (tw.ikW > 0) { tw.rel = true; tw.ikW = Math.max(0, tw.ikW - dt / 0.12); } else { tw.rel = false; tw.offSet = false; }
+      twistTo(tw, 0, dt);
+      return tw;
+    }
+    var hy = 1.8 + tv('throwin_hold_up', 0.15) / sc, hz = -tv('throwin_hold_back', 0.05) / sc;
+    tw.rel = false; tw.offSet = false;
+    var pick = st.throwPick !== undefined && st.throwPick !== null ? clamp(st.throwPick, 0, 1) : 1;
+    tw.pick = pick;
+    if (pick < 1) {
+      tw.wPick = smoothstep(0, 0.38, pick) * (1 - smoothstep(0.45, 1, pick));
+      tw.wHold = tw.w * smoothstep(0.5, 1, pick);
+      var lie = st.throwLie;
+      if (lie) toRoot(f, lie.x, lie.y, lie.z, _twL); else _twL.set(0, 0.11 / sc, 0.35 / sc);
+      var la = Math.atan2(_twL.x, _twL.z), ld = Math.sqrt(_twL.x * _twL.x + _twL.z * _twL.z), lw = pick < 0.4 ? 1 : 1 - smoothstep(0.4, 0.6, pick);
+      twistTo(tw, clamp(la, -1.1, 1.1) * tw.wPick, dt, turn);
+      var lean = clamp(ld - 0.42, 0, 0.3) * tw.wPick * lw;
+      tw.leanX = Math.sin(la) * lean; tw.leanZ = Math.cos(la) * lean;
+      if (pick < 0.4) { tw.ikW = smoothstep(0.02, 0.4, pick); tw.x = _twL.x; tw.y = _twL.y; tw.z = _twL.z; }
+      else {
+        var u = smoothstep(0.4, 1, pick), u1 = 1 - u, cy = 1.25, cz = 0.34;
+        tw.ikW = 1; tw.lift = u; tw.lx = _twL.x; tw.ly = _twL.y; tw.lz = _twL.z; tw.hy = hy; tw.hz = hz;
+        tw.x = u1 * u1 * _twL.x; tw.y = u1 * u1 * _twL.y + 2 * u * u1 * cy + u * u * hy; tw.z = u1 * u1 * _twL.z + 2 * u * u1 * cz + u * u * hz;
+      }
+      return tw;
+    }
+    tw.wPick = 0; tw.wHold = tw.w; tw.ikW = tw.w;
+    tw.x = 0; tw.y = hy; tw.z = hz;
+    twistTo(tw, 0, dt, turn);
+    if (a && a.t > 0) throwPath(a, hy, hz, sc, tw);
+    return tw;
+  }
+  function twistTo(tw, want, dt, turn) {
+    var mx = 2.5 * dt, lo = -mx, hi = mx;
+    if (turn) {
+      var cap = tv('throwin_twist_turn', 6.5) * dt;
+      lo = Math.max(-mx, -cap - turn); hi = Math.min(mx, cap - turn);
+      if (lo > hi) { lo = hi = turn > 0 ? -mx : mx; }
+    }
+    tw.twS += clamp(want - tw.twS, lo, hi);
+    if (Math.abs(tw.twS) < 1e-4 && !want) tw.twS = 0;
+    tw.twist = tw.twS;
+  }
+
+  var _bkL = new THREE.Vector3();
+  function legBlock(f, st, a) {
+    var B = f.blk || (f.blk = { w: 0, k: 1, x: 0, y: 0, z: 0 }), bk = st.block;
+    B.w = 0;
+    if (!bk || a) return B;
+    var T = Math.max(0.05, tv('block_poke_t', 0.3)), u = clamp(bk.t / T, 0, 1);
+    B.w = 0.9 * (u < 0.35 ? smoothstep(0, 0.35, u) : 1 - smoothstep(0.35, 1, u));
+    toRoot(f, bk.x, bk.y, bk.z, _bkL);
+    B.k = _bkL.x > 0 ? 0 : 1;
+    var lz = Math.max(-0.15, _bkL.z), l = Math.sqrt(_bkL.x * _bkL.x + lz * lz) || 1, r = Math.min(0.75, Math.max(0.2, l - 0.12)) / l;
+    B.x = _bkL.x * r; B.z = lz * r; B.y = clamp(_bkL.y - 0.04, 0.09, 0.45);
+    return B;
+  }
+
+  var CU_FRONT = 0.25, CU_THIGH = 0.075, CU_BALL = 0.11, _cuB = new THREE.Vector3(), _cuV = new Float32Array(3);
+  function cushionStance(f, st, dt) {
+    var C = f.cu || (f.cu = { w: 0, chest: false, k: 0, key: null, bx: 0, by: 0, bz: 0, th: -1, t: 0 });
+    var c = st.cushion, bl = Math.max(0.02, tv('cushion_blend', 0.08));
+    if (c && !st.act) {
+      toRoot(f, c.x, c.y, c.z, _cuB);
+      if (C.key !== c.key) { C.key = c.key; C.chest = c.y0 >= tv('cushion_chest_y', 1.05); C.k = _cuB.x > 0 ? 0 : 1; C.th = -1; }
+      var dur = Math.max(0.05, c.dur), out = clamp(tv('cushion_out', 0.3), 0.05, 1);
+      C.w = smoothstep(0, bl, c.t) * (1 - smoothstep(dur * (1 - out), dur, c.t));
+      C.bx = _cuB.x; C.by = _cuB.y; C.bz = _cuB.z; C.t = c.t;
+    } else {
+      C.w = dt > 0 ? Math.max(0, C.w - dt / bl) : C.w;
+      if (!c) C.key = null;
+    }
+    return C;
+  }
+  function cushionChest(f, p) {
+    var C = f.cu, w = C.w, R = CU_BALL / (f.root.scale.x || 1);
+    fk(p);
+    var yaw = clamp(Math.atan2(C.bx, Math.max(0.05, C.bz)), -0.6, 0.6) * w;
+    if (Math.abs(yaw) > 1e-3) { yawBone(p, I.spine, yaw * 0.4); yawBone(p, I.spine1, yaw * 0.3); yawBone(p, I.chest, yaw * 0.3); fk(p); }
+    var hi = I.hips * 3, ni = I.neck * 3, y0 = _fp[hi + 1] + 0.15, y1 = _fp[ni + 1] - 0.05;
+    var ty = y0 + (y1 - y0) * clamp((C.by - y0) / Math.max(0.05, y1 - y0), 0, 1), uu = (ty - _fp[hi + 1]) / Math.max(0.05, _fp[ni + 1] - _fp[hi + 1]);
+    qrot(_fq, I.chest * 4, 0, 0, 1, _cuV, 0);
+    var fl = Math.sqrt(_cuV[0] * _cuV[0] + _cuV[2] * _cuV[2]) || 1, fx = _cuV[0] / fl, fz = _cuV[2] / fl;
+    var px = _fp[hi] + (_fp[ni] - _fp[hi]) * uu + fx * CU_FRONT, pz = _fp[hi + 2] + (_fp[ni + 2] - _fp[hi + 2]) * uu + fz * CU_FRONT;
+    var gap = (C.bx - px) * fx + (C.bz - pz) * fz - Math.sqrt(Math.max(0, R * R - (C.by - ty) * (C.by - ty)));
+    var mv = clamp(gap, -0.1, 0.14) * w * (1 - smoothstep(R, R + 0.2, y0 - C.by));
+    p.h[0] += fx * mv; p.h[2] += fz * mv;
+  }
+  function cushionFit(f, p) {
+    var C = f.cu, w = C.w, R = CU_BALL / (f.root.scale.x || 1), i;
+    fk(p);
+    if (!C.chest) {
+      var k = C.k, ti = I.THIGH[k] * 3, ki = I.SHIN[k] * 3;
+      var dx = C.bx - _fp[ti], dy = C.by - _fp[ti + 1], dz = C.bz - _fp[ti + 2], dh = Math.sqrt(dx * dx + dz * dz) || 1e-3;
+      var rho = Math.sqrt(dh * dh + dy * dy), Kr = CU_THIGH + R, th = 0.8;
+      var tl = len3(_fp[ki] - _fp[ti], _fp[ki + 1] - _fp[ti + 1], _fp[ki + 2] - _fp[ti + 2]), phi = Math.atan2(dy, dh);
+      if (rho > Kr + 1e-3) {
+        th = Math.sqrt(rho * rho - Kr * Kr) <= tl ? phi + Math.acos(Kr / rho) : phi + Math.asin(Math.min(1, (rho * rho + tl * tl - Kr * Kr) / (2 * tl * rho)));
+        th = clamp(th, 0.3, 1.3);
+      }
+      C.th = th;
+      var side = clamp(dx / dh, -0.45, 0.45), fwd = Math.sqrt(1 - side * side);
+      RL[0] = Math.sin(th) * side; RL[1] = -Math.cos(th); RL[2] = Math.sin(th) * fwd;
+      for (i = 0; i < 3; i++) RL[3 + i] = _fp[ki + i] - _fp[ti + i];
+      unit(RL, 3);
+      for (i = 0; i < 3; i++) RL[6 + i] = RL[3 + i] + (RL[i] - RL[3 + i]) * w;
+      unit(RL, 6);
+      fromTo(RL, 3, RL, 6, RL, 12);
+      var hq = I.THIGH[k] * 4, par = SK.parent[I.THIGH[k]];
+      qmul(RL, 12, _fq, hq, RL, 16);
+      conj(_fq, par * 4, RL, 20); qmul(RL, 20, RL, 16, p.q, hq);
+      var sq = I.SHIN[k] * 4, kb = 70 * D2R * 0.5, fb = 20 * D2R * 0.5;
+      RL[24] = Math.sin(kb); RL[25] = 0; RL[26] = 0; RL[27] = Math.cos(kb);
+      nlerpQ(p.q, sq, RL, 24, w);
+      RL[28] = Math.sin(fb); RL[29] = 0; RL[30] = 0; RL[31] = Math.cos(fb);
+      nlerpQ(p.q, I.FOOT[k] * 4, RL, 28, w * 0.6);
+      fk(p);
+    }
+    var hd = I.head * 3;
+    qrot(_fq, I.head * 4, 0, 0, 1, _cuV, 0);
+    var hx = C.bx - _fp[hd], hy = C.by - (_fp[hd + 1] + 0.09), hz = C.bz - _fp[hd + 2];
+    var want = Math.atan2(-hy, Math.sqrt(hx * hx + hz * hz)), now = Math.atan2(-_cuV[1], Math.sqrt(_cuV[0] * _cuV[0] + _cuV[2] * _cuV[2]));
+    var dp = clamp(want - now, -0.4, 0.9) * w;
+    if (Math.abs(dp) > 1e-3) { pitchBone(p, I.neck, dp * 0.4); pitchBone(p, I.head, dp * 0.6); }
+    fk(p);
+  }
+  function nlerpQ(q, qi, r, ri, w) {
+    var bx = r[ri], by = r[ri + 1], bz = r[ri + 2], bw = r[ri + 3];
+    if (q[qi] * bx + q[qi + 1] * by + q[qi + 2] * bz + q[qi + 3] * bw < 0) { bx = -bx; by = -by; bz = -bz; bw = -bw; }
+    var x = q[qi] + (bx - q[qi]) * w, y = q[qi + 1] + (by - q[qi + 1]) * w, z = q[qi + 2] + (bz - q[qi + 2]) * w, ww = q[qi + 3] + (bw - q[qi + 3]) * w;
+    var l = Math.sqrt(x * x + y * y + z * z + ww * ww) || 1;
+    q[qi] = x / l; q[qi + 1] = y / l; q[qi + 2] = z / l; q[qi + 3] = ww / l;
+  }
+  function throwPath(a, hy, hz, sc, tw) {
+    var mv = CMOVES.throwin, t = a.t, dur = a.dur || 1, hit = a.hit;
+    var tc = mv.c >= 0 && hit < dur ? (t < hit ? t / hit * mv.c : mv.c) : t / dur * mv.len, tb = 0.3, by = 1.79, bz = -0.24;
+    var ry = 1.8 + tv('throwin_release_up', 0.25) / sc, rz = tv('throwin_release_fwd', 0.4) / sc;
+    tw.x = 0;
+    if (tc <= tb) { var u = smoothstep(0, tb, tc); tw.y = hy + (by - hy) * u; tw.z = hz + (bz - hz) * u; return; }
+    var v = clamp((tc - tb) / Math.max(0.01, mv.c - tb), 0, 1), w = v * v, w1 = 1 - w, cy = ry - 0.04, cz = rz - 0.32;
+    tw.y = w1 * w1 * by + 2 * w * w1 * cy + w * w * ry; tw.z = w1 * w1 * bz + 2 * w * w1 * cz + w * w * rz;
+  }
+  var HEAD_C = [0, 0.079, 0.058];
+  function liftPath(tw) {
+    var hi = I.head, A = tv('throwin_lift_ahead', 0.5);
+    qrot(_fq, hi * 4, HEAD_C[0], HEAD_C[1], HEAD_C[2], _tmp3, 0);
+    var cy = _fp[hi * 3 + 1] + _tmp3[1], cz = _fp[hi * 3 + 2] + _tmp3[2];
+    var u = tw.lift, u1 = 1 - u, a = u1 * u1 * u1, b = 3 * u1 * u1 * u, c = 3 * u1 * u * u, d = u * u * u;
+    tw.x = a * tw.lx;
+    tw.y = a * tw.ly + b * (cy - 0.25) + c * (cy + 0.55) + d * tw.hy;
+    tw.z = a * tw.lz + b * (cz + A + 0.05) + c * (cz + A - 0.08) + d * tw.hz;
+  }
+  function throwArms(f, p) {
+    var tw = f.tw;
+    fk(p);
+    if (tw.lift >= 0) liftPath(tw);
+    palmPoint(0, _twA); palmPoint(1, _twB);
+    if (tw.rel) {
+      var mx = (_twA[0] + _twB[0]) / 2, my = (_twA[1] + _twB[1]) / 2, mz = (_twA[2] + _twB[2]) / 2;
+      if (!tw.offSet) { tw.ox = tw.x - mx; tw.oy = tw.y - my; tw.oz = tw.z - mz; tw.offSet = true; }
+      tw.x = mx + tw.ox; tw.y = my + tw.oy; tw.z = mz + tw.oz;
+    }
+    var half = tw.gap / 2, w = tw.ikW;
+    for (var k = 0; k < 2; k++) {
+      var P0 = k === 0 ? _twA : _twB, tx = tw.x + (k === 0 ? half : -half);
+      _T.set(P0[0] + (tx - P0[0]) * w, P0[1] + (tw.y - P0[1]) * w, P0[2] + (tw.z - P0[2]) * w);
+      reachArm(p, k, _T);
+    }
+    fk(p);
+  }
   function len3(x, y, z) { return Math.sqrt(x * x + y * y + z * z); }
   function unit(v, i) { var l = Math.sqrt(v[i] * v[i] + v[i + 1] * v[i + 1] + v[i + 2] * v[i + 2]) || 1; v[i] /= l; v[i + 1] /= l; v[i + 2] /= l; }
   function conj(q, qi, o, oi) { o[oi] = -q[qi]; o[oi + 1] = -q[qi + 1]; o[oi + 2] = -q[qi + 2]; o[oi + 3] = q[qi + 3]; }
@@ -18312,7 +19501,7 @@ window.CONFIG = {
       var fy = th + Math.atan2(_tmp3[0], _tmp3[2]), low = _lo[k];
       if (on) {
         F.x = wx; F.z = wz; F.yaw = fy; F.init = true;
-        F.up = low > 0.03; F.t = 0; F.dur = 0.2; F.sx = wx; F.sz = wz; F.syaw = fy;
+        F.up = low > 0.03; F.land = false; F.dHas = false; F.t = 0; F.dur = 0.2; F.sx = wx; F.sz = wz; F.syaw = fy;
         L.on = false; L.w = 0; L.has = false; L.lift = 0;
       } else {
         F.up = false;
@@ -18348,20 +19537,20 @@ window.CONFIG = {
       qrot(_fq, ai * 4, 0, 0, 1, _tmp3, 0);
       _home[k * 3 + 2] = th + Math.atan2(_tmp3[0], _tmp3[2]);
       var F = f.feet[k];
-      if (!F.init) { F.x = _home[k * 3] - f.vx * lead; F.z = _home[k * 3 + 1] - f.vz * lead; F.yaw = _home[k * 3 + 2]; F.init = true; F.up = false; }
+      if (!F.init) { F.x = _home[k * 3] - f.vx * lead; F.z = _home[k * 3 + 1] - f.vz * lead; F.yaw = _home[k * 3 + 2]; F.init = true; F.up = false; F.dHas = false; }
     }
     f.stepGap -= dt;
-    var D = v < 0.3 ? 0.1 : clamp(0.12 + 0.13 * v, 0.12, 0.5), Y = 0.45;
+    var sh = 1 + 3 * (f.stepHold || 0), D = (v < 0.3 ? 0.1 : clamp(0.12 + 0.13 * v, 0.12, 0.5)) * sh, Y = 0.45 * sh;
     for (var k2 = 0; k2 < 2; k2++) {
       var G = f.feet[k2];
       if (G.up) { _err[k2] = -1; continue; }
       var ex = G.x - _home[k2 * 3], ez = G.z - _home[k2 * 3 + 1], ey = Math.atan2(Math.sin(G.yaw - _home[k2 * 3 + 2]), Math.cos(G.yaw - _home[k2 * 3 + 2]));
       _err[k2] = Math.sqrt(ex * ex + ez * ez) / D + Math.abs(ey) / Y;
     }
-    var pick = _err[0] > _err[1] ? 0 : 1, O = f.feet[1 - pick];
-    if (_err[pick] > 1 && f.stepGap <= 0 && (!O.up || O.t / O.dur > 0.72)) {
+    var pick = _err[0] > _err[1] ? 0 : 1, O = f.feet[1 - pick], plant = !!f.throwPlant;
+    if (_err[pick] > 1 && f.stepGap <= 0 && !plant && (!O.up || O.t / O.dur > 0.72)) {
       var S = f.feet[pick];
-      S.up = true; S.t = 0; S.dur = dur; S.sx = S.x; S.sz = S.z; S.syaw = S.yaw; S.h = clamp(0.035 + 0.02 * v, 0.035, 0.09);
+      S.up = true; S.land = false; S.t = 0; S.dur = dur; S.sx = S.x; S.sz = S.z; S.syaw = S.yaw; S.h = clamp(0.035 + 0.02 * v, 0.035, 0.09);
       f.stepGap = dur * 0.35;
     }
     var drop = 0;
@@ -18377,14 +19566,30 @@ window.CONFIG = {
     if (f.stepDrop > 0.0005) { p.h[1] -= f.stepDrop; fk(p); }
     for (var k5 = 0; k5 < 2; k5++) {
       var Fe = f.feet[k5], tx, tz, tyaw, lift = 0;
-      if (Fe.up) {
+      if (Fe.up && plant && !Fe.land) {
+        if (Fe.dHas) { Fe.sx = Fe.dx; Fe.sz = Fe.dz; Fe.syaw = Fe.dyaw; Fe.lh = Fe.dl; }
+        else {
+          var u0 = clamp(Fe.t / Fe.dur, 0, 1), s0 = u0 * u0 * (3 - 2 * u0);
+          Fe.sx += (_home[k5 * 3] - Fe.sx) * s0; Fe.sz += (_home[k5 * 3 + 1] - Fe.sz) * s0;
+          Fe.syaw += Math.atan2(Math.sin(_home[k5 * 3 + 2] - Fe.syaw), Math.cos(_home[k5 * 3 + 2] - Fe.syaw)) * s0;
+          Fe.lh = Fe.h * Math.sin(Math.PI * u0);
+        }
+        Fe.land = true;
+        Fe.lr = Fe.lh / Math.max(0.01, tv('throwin_foot_down', 0.06));
+      }
+      if (Fe.up && Fe.land) {
+        Fe.lh = Math.max(0, Fe.lh - Fe.lr * dt);
+        tx = Fe.sx; tz = Fe.sz; tyaw = Fe.syaw; lift = Fe.lh;
+        if (Fe.lh <= 0) { Fe.up = false; Fe.land = false; Fe.x = tx; Fe.z = tz; Fe.yaw = tyaw; f.lastStep = k5; }
+      } else if (Fe.up) {
         Fe.t += dt;
         var u = clamp(Fe.t / Fe.dur, 0, 1), s = u * u * (3 - 2 * u);
         tx = Fe.sx + (_home[k5 * 3] - Fe.sx) * s; tz = Fe.sz + (_home[k5 * 3 + 1] - Fe.sz) * s;
         tyaw = Fe.syaw + Math.atan2(Math.sin(_home[k5 * 3 + 2] - Fe.syaw), Math.cos(_home[k5 * 3 + 2] - Fe.syaw)) * s;
         lift = Fe.h * Math.sin(Math.PI * u);
         if (u >= 1) { Fe.up = false; Fe.x = tx; Fe.z = tz; Fe.yaw = tyaw; f.lastStep = k5; }
-      } else { tx = Fe.x; tz = Fe.z; tyaw = Fe.yaw; }
+      } else { tx = Fe.x; tz = Fe.z; tyaw = Fe.yaw; Fe.land = false; }
+      Fe.dx = tx; Fe.dz = tz; Fe.dyaw = tyaw; Fe.dl = lift; Fe.dHas = true;
       var dxe = tx - rx, dze = tz - rz;
       _T.set((dxe * c - dze * sn) / sc, ANKLE_Y + lift / sc, (dxe * sn + dze * c) / sc);
       reachLeg(p, k5, _T); fk(p);
@@ -18467,7 +19672,20 @@ window.CONFIG = {
         f.feet[0].init = f.feet[1].init = false;
       }
     }
+    if (f.blk && f.blk.w > 0.01 && mode !== 'none') {
+      fk(p);
+      var bk = f.blk, fi = I.FOOT[bk.k] * 3;
+      _T.set(_fp[fi] + (bk.x - _fp[fi]) * bk.w, _fp[fi + 1] + (bk.y - _fp[fi + 1]) * bk.w, _fp[fi + 2] + (bk.z - _fp[fi + 2]) * bk.w);
+      reachLeg(p, bk.k, _T);
+    }
+    if (f.cu && f.cu.w > 0.01 && mode !== 'none') cushionFit(f, p);
+    if (f.twFromT >= 0) {
+      var xf = 1 - smoothstep(0, Math.max(0.02, tv('throwin_hold_blend', 0.12)), f.twFromT);
+      if (xf > 0.001) blendPose(p, p, f.twFrom, xf, null);
+      f.twFromT = xf > 0.001 ? f.twFromT + dt : -1;
+    }
     if (f.ik && f.ik.w > 0.005) armsIK(f, p);
+    if (f.tw && f.tw.ikW > 0.005) throwArms(f, p);
     var b = f.skel;
     for (var i = 0; i < SK.n; i++) b[i].quaternion.set(p.q[i * 4], p.q[i * 4 + 1], p.q[i * 4 + 2], p.q[i * 4 + 3]);
     b[1].position.set(p.h[0], p.h[1], p.h[2]);
@@ -18511,6 +19729,11 @@ window.CONFIG = {
   P.heldBall = function (f, a, foot, out) {
     if (!f || f.fallback || !f.mounts || !I) return false;
     f.root.updateMatrixWorld(true);
+    if (f.tw && f.tw.on) {
+      palm(f, 0, _hb0); palm(f, 1, _hb1);
+      out.x = (_hb0.x + _hb1.x) / 2; out.y = (_hb0.y + _hb1.y) / 2; out.z = (_hb0.z + _hb1.z) / 2;
+      return true;
+    }
     var ty = a ? a.type : '', hit = a ? a.hit : 0, pre = !!a && a.t < hit, k = foot === 'L' ? 0 : 1;
     if (pre && (ty === 'gk_throw' || ty === 'gk_roll')) { palm(f, k, _hb0); out.x = _hb0.x; out.y = _hb0.y; out.z = _hb0.z; return true; }
     var th = f.root.rotation.y, fx = Math.sin(th), fz = Math.cos(th);
@@ -19395,6 +20618,21 @@ window.CONFIG = {
     if (d > 0.2) { of.x += dx / d * sp * dt; of.z += dz / d * sp * dt; of.facing = lerpAng(of.facing, Math.atan2(dz, dx), Math.min(1, dt * 5)); }
     of.speed = d > 0.2 ? sp : 0;
   }
+  var asst = { m: null, pid: -1, until: -1 };
+  function throwTakerAtLine(m) {
+    var r = m.restart;
+    if (asst.m !== m) { asst.m = m; asst.pid = -1; asst.until = -1; }
+    if (r && r.type === 'throwin' && r.taker >= 0) { asst.pid = r.taker; asst.until = m.t + 3; }
+    var p = asst.pid >= 0 && m.t <= asst.until ? m.players[asst.pid] : null;
+    return p && !p.off && Math.abs(p.pos.z) > P.HALF_W - 2.5 ? p : null;
+  }
+  function clearOfTaker(from, x, tx, vx) {
+    var gap = tune('view_assist_gap', 4);
+    if (!(gap > 0)) return x;
+    var s = from >= tx ? 1 : -1;
+    if ((x - tx) * s >= gap) return x;
+    return Math.max(-P.HALF_L, Math.min(P.HALF_L, tx + s * (gap + Math.max(0, (vx || 0) * s) / 1.4)));
+  }
   function officialsUpdate(m, dt, snap) {
     var b = m.ball.pos, goal = m.phase === 'goal';
     var ref = officials[0], rx = b.x - 9 * Math.sign(b.x || 1) * 0.6 - 4, rz = b.z - 11;
@@ -19404,11 +20642,13 @@ window.CONFIG = {
     moveOfficial(ref, rx, rz, dt, goal ? 1.8 : 6.5);
     ref.point = goal && m.phaseT > 0.3 && ref.speed > 0.4;
     var faceBall = Math.atan2(b.z - ref.z, b.x - ref.x); if (ref.speed < 1 && !goal) ref.facing = lerpAng(ref.facing, faceBall, Math.min(1, dt * 3));
+    var tk = throwTakerAtLine(m);
     for (var a = 1; a <= 2; a++) {
       var of = officials[a], half = a === 1 ? -1 : 1;
       var defTeam = m.attackSide(0) === -half ? 0 : 1;
       var line = R11.Rules.secondLastX(m, defTeam, half);
       var x = half * Math.max(0, Math.min(P.HALF_L, Math.max(line, half * b.x)));
+      if (tk && (tk.pos.z > 0 ? 1 : -1) === (a === 1 ? 1 : -1)) x = clearOfTaker(snap ? x : of.x, x, tk.pos.x, tk.vel.x);
       if (snap) { of.x = x; of.z = (a === 1 ? 1 : -1) * (P.HALF_W + 1.2); }
       moveOfficial(of, x, (a === 1 ? 1 : -1) * (P.HALF_W + 1.2), dt, 7);
       of.facing = lerpAng(of.facing, a === 1 ? -Math.PI / 2 : Math.PI / 2, Math.min(1, dt * 4));
@@ -19469,7 +20709,7 @@ window.CONFIG = {
       return;
     }
     if (was !== 'tv') for (var cv in camVel) camVel[cv] = 0;
-    var cut = was === 'pen' || was === 'goal' || was === 'replay' || was === 'skip';
+    var cut = was === 'pen' || was === 'goal' || was === 'replay' || was === 'skip' || was === 'cut';
     lastShot = 'tv'; focus.strength = 0;
     var vx = b.vel.x, vz = b.vel.z;
     var tx = M.clamp(bx + vx * lead, -P.HALF_L + 6, P.HALF_L - 6), tz = M.clamp(bz + vz * lead, -P.HALF_W, P.HALF_W);
@@ -19564,12 +20804,75 @@ window.CONFIG = {
     }
     return hit >= 0 ? reachOut : null;
   }
-  var stPose = { speed: 0, act: null, jockey: false, gkSet: false, holding: false, foot: 'R', flag: false, card: false, point: false, celeb: null, replay: false, reach: null };
+  var thr = { on: false, pid: -1, r: null, pick: 1, has: false, lie: { x: 0, y: 0, z: 0 } };
+  function throwHeld(m, p) {
+    if (p.throwHold) return true;
+    if (p.throwHold !== undefined || tune('throwin_pickup_t', -1) >= 0) return false;
+    var r = m.restart;
+    return !!r && r.type === 'throwin' && r.taker === p.id && m.phase === 'stopped' && !(p.act && p.act.type === 'throwin' && p.act.t >= p.act.hit);
+  }
+  function throwUpdate(m, p) {
+    var r = m.restart, pt = tune('throwin_pickup_t', 0.4);
+    if (thr.pid !== p.id || thr.r !== r) {
+      thr.pid = p.id; thr.r = r; thr.has = ballFx.has;
+      if (ballFx.has) { thr.lie.x = ballFx.x; thr.lie.y = ballFx.y; thr.lie.z = ballFx.z; }
+    }
+    thr.on = true;
+    thr.pick = r && r.holdT !== undefined && r.holdT !== null && pt > 0 ? M.clamp((m.t - r.holdT) / pt, 0, 1) : 1;
+    if (thr.has && thr.pick < 1 && (thr.lie.y > 0.5 || M.dist2(p.pos, thr.lie) > 2.5)) thr.has = false;
+  }
+  var blockAt = { t: 0, x: 0, y: 0, z: 0 };
+  function legBlockAt(m, p, f) {
+    var T = tune('block_poke_t', 0.3);
+    if (!(T > 0) || p.blockT === undefined || p.blockT === null || p.act) return null;
+    var t = m.t - p.blockT;
+    if (t < 0 || t >= T) return null;
+    if (f.blkT !== p.blockT) { f.blkT = p.blockT; f.blkX = m.ball.pos.x; f.blkY = m.ball.pos.y; f.blkZ = m.ball.pos.z; }
+    blockAt.t = t; blockAt.x = f.blkX; blockAt.y = f.blkY; blockAt.z = f.blkZ;
+    return blockAt;
+  }
+  var cuSt = { t: 0, y0: 0, dur: 0.4, key: 0, x: 0, y: 0, z: 0 };
+  var cuView = { on: false, pid: -1, t0: 0, y0: 0, x0: 0, z0: 0, x: 0, y: 0, z: 0, key: 0 }, cuSimKey = null;
+  function cushionFall(y0) { return Math.max(tune('cushion_min_t', 0.25), Math.sqrt(Math.max(0, 2 * (y0 - R11.Ball.R) / R11.Ball.G))); }
+  function cushionView(m, bx, by, bz) {
+    var C = cuView, F = ballFx;
+    if (tune('cushion_ahead', -1) >= 0 || m.phase !== 'play') { C.on = false; return; }
+    if (!C.on && m.owner >= 0 && F.has && F.mode === 0 && F.y > 0.75 && F.y - by > 0.5) {
+      var o = m.players[m.owner];
+      if (o && !o.isGK && o.gotBallAt !== undefined && m.t - o.gotBallAt < 1.5 / 60 && !(m.gkHold && m.gkHold.pid === o.id)) {
+        C.on = true; C.pid = o.id; C.t0 = o.gotBallAt; C.y0 = F.y; C.x0 = F.x; C.z0 = F.z; C.key++;
+      }
+    }
+    if (!C.on) return;
+    var p = m.players[C.pid], t = m.t - C.t0, y = C.y0 - 0.5 * R11.Ball.G * t * t;
+    if (m.owner !== C.pid || !p || y <= by) { C.on = false; return; }
+    var ah = 0.35, tx = p.pos.x + Math.cos(p.facing) * ah, tz = p.pos.z + Math.sin(p.facing) * ah, k = Math.exp(-t / 0.06);
+    C.x = tx + (C.x0 - tx) * k; C.y = y; C.z = tz + (C.z0 - tz) * k;
+  }
+  function cushionAt(m, p, bx, by, bz) {
+    var c = m.cushion;
+    if (c && c.pid === p.id) { cuSt.t = Math.max(0, m.t - c.t0); cuSt.y0 = c.y0; cuSt.dur = cushionFall(c.y0); cuSt.key = c.t0; cuSt.x = bx; cuSt.y = by; cuSt.z = bz; return cuSt; }
+    if (cuView.on && cuView.pid === p.id) { cuSt.t = Math.max(0, m.t - cuView.t0); cuSt.y0 = cuView.y0; cuSt.dur = cushionFall(cuView.y0); cuSt.key = -cuView.key; cuSt.x = cuView.x; cuSt.y = cuView.y; cuSt.z = cuView.z; return cuSt; }
+    return null;
+  }
+  var beatSt = { t: 0, dur: 0.4 };
+  function beatenAt(m, p, f) {
+    var bu = p.beatenUntil;
+    if (bu && bu !== f.btU && bu > m.t) { f.btU = bu; f.btT0 = p.act && p.act.type === 'tackle' && p.act.done && !(p.act.data && p.act.data.poke) ? m.t : -1; }
+    if (!(f.btT0 >= 0) || !(bu > m.t) || bu !== f.btU) return null;
+    beatSt.t = m.t - f.btT0; beatSt.dur = Math.max(0.05, bu - f.btT0);
+    return beatSt;
+  }
+  var stPose = { speed: 0, act: null, jockey: false, gkSet: false, holding: false, foot: 'R', flag: false, card: false, point: false, celeb: null, replay: false, reach: null, throwHold: false, throwPick: 1, throwLie: null, block: null, cushion: null, beaten: null };
   V.frame = function (m, alpha, dt, now) {
     if (!renderer || V.lost || !built) return;
     var fromReplay = lastShot === 'replay', turnMax = tune('people_turn_max', 14);
     var g = m.phase === 'goal' && m.lastGoal ? m.lastGoal : null, sc = g && g.pid >= 0 ? m.players[g.pid] : null, pick = g ? goalPick(m, g) : 0;
     if (g) for (var di = 0; di < m.players.length && di < celebD.length; di++) celebD[di] = sc ? M.dist2(m.players[di].pos, sc.pos) : 99;
+    var thrWas = thr.on; thr.on = false;
+    var b0 = m.ball, cbx = lerp(b0._px !== undefined ? b0._px : b0.pos.x, b0.pos.x, alpha), cby = lerp(b0._py !== undefined ? b0._py : b0.pos.y, b0.pos.y, alpha), cbz = lerp(b0._pz !== undefined ? b0._pz : b0.pos.z, b0.pos.z, alpha);
+    if (fromReplay) cuView.on = false;
+    cushionView(m, cbx, cby, cbz);
     for (var i = 0; i < m.players.length; i++) {
       var p = m.players[i], f = figs[i];
       if (!f) continue;
@@ -19597,13 +20900,22 @@ window.CONFIG = {
       stPose.celeb = g ? celebFor(m, p, f, g, sc, pick) : null;
       stPose.reach = p.isGK ? keeperReach(m, p) : null;
       if (p.isGK && p.act && p.act.type === 'gk_catch' && p.act.t < 0.05 && ballFx.has) { reachAt.x = ballFx.x; reachAt.y = ballFx.y; reachAt.z = ballFx.z; stPose.reach = reachAt; }
+      stPose.throwHold = false; stPose.throwPick = 1; stPose.throwLie = null;
+      if (!g && throwHeld(m, p)) {
+        if (!thrWas) thr.pid = -1;
+        throwUpdate(m, p);
+        stPose.throwHold = true; stPose.throwPick = thr.pick; stPose.throwLie = thr.has ? thr.lie : null;
+      }
+      stPose.block = !g ? legBlockAt(m, p, f) : null;
+      stPose.cushion = !g ? cushionAt(m, p, cbx, cby, cbz) : null;
+      stPose.beaten = !g ? beatenAt(m, p, f) : null;
       if (p.act && p.act.type === 'gk_dive') {
         var dv = p.act.data; var rel = Math.sin(M.angDiff(dfa, Math.atan2(dv.vz || 0.001, dv.vx || 0.0001)));
         dv.sideSign = rel >= 0 ? 1 : -1;
       }
       FIG().pose(f, stPose, dt, now);
     }
-    stPose.celeb = null; stPose.reach = null;
+    stPose.celeb = null; stPose.reach = null; stPose.throwHold = false; stPose.throwPick = 1; stPose.throwLie = null; stPose.block = null; stPose.cushion = null; stPose.beaten = null;
     var snapOfficials = fromReplay || (lastPhase === 'goal' && m.phase === 'kickoff');
     lastPhase = m.phase;
     if (!V.freezeOfficials) officialsUpdate(m, dt, snapOfficials);
@@ -19619,6 +20931,9 @@ window.CONFIG = {
     var b = m.ball;
     var bx = lerp(b._px !== undefined ? b._px : b.pos.x, b.pos.x, alpha), by = lerp(b._py !== undefined ? b._py : b.pos.y, b.pos.y, alpha), bz = lerp(b._pz !== undefined ? b._pz : b.pos.z, b.pos.z, alpha);
     if (b._px !== undefined && (b.pos.x - b._px) * (b.pos.x - b._px) + (b.pos.z - b._pz) * (b.pos.z - b._pz) > 25) { bx = b.pos.x; by = b.pos.y; bz = b.pos.z; }
+    var rcut = tune('view_restart_cut', 5);
+    if ((m.phase === 'stopped' || m.phase === 'kickoff') && !fromReplay && ballFx.has && rcut > 0 && !thr.on &&
+        (b.pos.x - ballFx.x) * (b.pos.x - ballFx.x) + (b.pos.z - ballFx.z) * (b.pos.z - ballFx.z) > rcut * rcut) lastShot = 'cut';
     placeBall(m, bx, by, bz, dt, fromReplay);
     var w = b.spin, wl = Math.sqrt(w.x * w.x + w.y * w.y + w.z * w.z);
     if (wl > 0.01) { spinAxis.set(w.x / wl, w.y / wl, w.z / wl); ballQ.setFromAxisAngle(spinAxis, wl * dt); ballMesh.quaternion.premultiply(ballQ); }
@@ -19645,9 +20960,21 @@ window.CONFIG = {
     draw(dt);
   };
 
-  var ballFx = { mode: 0, t: 0, fx: 0, fy: 0, fz: 0, ox: 0, oy: 0, oz: 0, x: 0, y: 0, z: 0, has: false, vx: 0, vy: 0, vz: 0, cvx: 0, cvy: 0, cvz: 0, tc: 0 }, handPt = { x: 0, y: 0, z: 0 };
+  var ballFx = { mode: 0, t: 0, fx: 0, fy: 0, fz: 0, ox: 0, oy: 0, oz: 0, x: 0, y: 0, z: 0, has: false, vx: 0, vy: 0, vz: 0, cvx: 0, cvy: 0, cvz: 0, tc: 0, tcK: -1, cuWas: false }, handPt = { x: 0, y: 0, z: 0 };
   var lastPhase = '';
   function heldBallAt(m) {
+    if (thr.on) {
+      var tp = m.players[thr.pid], tf = figs[thr.pid], TP = FIG();
+      if (thr.has && thr.pick < 0.4) { handPt.x = thr.lie.x; handPt.y = thr.lie.y; handPt.z = thr.lie.z; return true; }
+      if (tp && tf && !tp.off && tf.root.visible && TP.heldBall && TP.heldBall(tf, tp.act, tp.who.foot === 'L' ? 'L' : 'R', handPt)) {
+        if (thr.has && thr.pick < 0.5) {
+          var u = M.smooth((thr.pick - 0.4) / 0.1);
+          handPt.x = thr.lie.x + (handPt.x - thr.lie.x) * u; handPt.y = thr.lie.y + (handPt.y - thr.lie.y) * u; handPt.z = thr.lie.z + (handPt.z - thr.lie.z) * u;
+        }
+        return true;
+      }
+      return false;
+    }
     var h = m.gkHold;
     if (!h || h.released || m.owner < 0 || m.owner !== h.pid) return false;
     var p = m.players[h.pid], f = figs[h.pid], PP = FIG();
@@ -19672,10 +20999,19 @@ window.CONFIG = {
     } else {
       if (F.mode === 1) {
         F.ox = F.x - bx; F.oy = F.y - by; F.oz = F.z - bz;
-        F.mode = F.ox * F.ox + F.oy * F.oy + F.oz * F.oz < 2.25 ? 2 : 0;
+        F.mode = F.ox * F.ox + F.oy * F.oy + F.oz * F.oz < 2.25 ? 2 : 0; F.tcK = -1;
+      }
+      var cs = m.cushion, cuStart = !!cs && cs.t0 !== cuSimKey;
+      cuSimKey = cs ? cs.t0 : null;
+      if (cuView.on) { x = cuView.x; y = cuView.y; z = cuView.z; F.cuWas = true; }
+      else if (cuStart || F.cuWas) {
+        var wasView = F.cuWas;
+        F.cuWas = false;
+        var ox = F.x - bx, oy = F.y - by, oz = F.z - bz, o2 = ox * ox + oy * oy + oz * oz;
+        if (F.has && !cut && o2 < 2.25 && (wasView ? o2 > 1e-6 : o2 > 0.0625)) { F.ox = ox; F.oy = oy; F.oz = oz; F.mode = 2; F.tcK = tune('cushion_ball_ease', 0.05); }
       }
       if (F.mode === 2) {
-        var tc = tune('ball_from_hands', 0.06), k = tc > 0 ? Math.exp(-dt / tc) : 0;
+        var tc = F.tcK >= 0 ? F.tcK : tune('ball_from_hands', 0.06), k = tc > 0 ? Math.exp(-dt / tc) : 0;
         F.ox *= k; F.oy *= k; F.oz *= k;
         x = bx + F.ox; y = Math.max(R11.Ball.R, by + F.oy); z = bz + F.oz;
         if (F.ox * F.ox + F.oy * F.oy + F.oz * F.oz < 1e-6) F.mode = 0;
@@ -19703,7 +21039,7 @@ window.CONFIG = {
       f.root.position.set(q.x, 0, q.z);
       var rfa = drawnFacing(f, q.a, q.f, q.x, q.z, pdt, cutR, turnMax);
       f.root.rotation.y = Math.PI / 2 - rfa; f.fa = rfa;
-      rpPose.speed = q.s; rpPose.jockey = q.j; rpPose.gkSet = false; rpPose.holding = false;
+      rpPose.speed = q.s; rpPose.jockey = q.j; rpPose.gkSet = false; rpPose.holding = false; rpPose.throwHold = false;
       rpPose.foot = m.players[i] && m.players[i].who.foot === 'L' ? 'L' : 'R';
       if (q.a) { rpAct.type = q.a.type; rpAct.t = q.at; rpAct.dur = q.a.dur; rpAct.hit = q.a.hit; rpAct.data = q.a.data; rpPose.act = rpAct; } else rpPose.act = null;
       FIG().pose(f, rpPose, pdt, now);

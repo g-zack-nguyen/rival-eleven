@@ -45,7 +45,7 @@ new version is out, the game says **New version ready** with an **Update now** b
 ## These files
 
 The finished game for GitHub Pages: 16 files in one folder, no sub-folders. A new version replaces all of them
-in one commit. Version 1.2.0 (build 1.2.0-832f83c78f7b709a).
+in one commit. Version 1.2.1 (build 1.2.1-e048722fb73acf4c).
 
 Rival Eleven itself: all rights reserved, see LICENSE.txt. The 3D world is drawn with three.js, under the MIT License:
 see three.LICENSE.txt. The free art the footballers are made from: see CREDITS.txt.
