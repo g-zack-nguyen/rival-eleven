@@ -33,6 +33,35 @@ Quaternius - CC0 1.0 (public domain)
   - the clips retargeted to the R11 skeleton: Idle_Loop, Walk_Loop, Sprint_Loop (and the jog, made from it), Death01 (the backward fall), Hit_Chest (the stumble's jolt), Dance_Loop and Idle_Talking_Loop (the officials standing)
   - the clips' data (with the glTF)
 
+The match sound (sound-pack.js in this folder) is cut from free recordings, every one under CC0 1.0
+(public domain): https://creativecommons.org/publicdomain/zero/1.0/
+Thank you to:
+
+Romainbehar - CC0 1.0 (public domain)
+  Romainbehar (Wikimedia Commons user, own work)
+  https://commons.wikimedia.org/wiki/File:Match_amical_France-USA_-_58241_spectateurs_-_Action_rat%C3%A9e_sur_faute_21h38.ogg
+  - the stadium crowd: the bed of the match (its calm and low parts) and every crowd reaction (its rise, its excited part and its real "aww")
+
+eguobyte - CC0 1.0 (public domain)
+  eguobyte (Freesound user; the Commons copy of Freesound sound 360703)
+  https://commons.wikimedia.org/wiki/File:360703_eguobyte_large-crowd-medium-distance-stereo.wav
+  - the murmur of about a thousand people: under the roar in open play, and the main layer before the match, at half time, at full time and on the menus
+
+Amada44 - CC0 1.0 (public domain)
+  Amada44 (Wikimedia Commons user, own work)
+  https://commons.wikimedia.org/wiki/File:Sound_Effects_-_Applause_after_a_concert.ogg
+  - dense applause: goals, saves, half time and full time, substitutions, and the claps of the terrace rhythm
+
+Sandermotions - CC0 1.0 (public domain)
+  Sandermotions (Freesound user; the Commons copy of Freesound sound 277021)
+  https://commons.wikimedia.org/wiki/File:277021_sandermotions_applause-2.wav
+  - one short round of applause: the start of any applause, and short rounds
+
+SpliceSound - CC0 1.0 (public domain)
+  SpliceSound (Freesound user; the Commons copy of Freesound sound 218318)
+  https://commons.wikimedia.org/wiki/File:218318_splicesound_referee-whistle-blow-gymnasium.wav
+  - the referee's pea whistle: one blast with its own trill, made into a short, a normal and a long whistle (its gym tail cut)
+
 three.js (r158), by the three.js authors - https://threejs.org/ - MIT License, see three.LICENSE.txt
   the 3D drawing of the game
 
