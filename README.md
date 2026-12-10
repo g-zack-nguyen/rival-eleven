@@ -12,8 +12,8 @@ version.
 
 - **Move**: Arrow keys · gamepad: Left stick
 - **Sprint**: E (hold) · gamepad: RT
-- **Pass · Tackle**: S pass to the man you aim at · defending: tap S to tackle, hold to close down · gamepad: A
-- **Shoot · Team press**: D shoot, hold for power · defending: hold D and a teammate presses too · gamepad: B
+- **Pass · Tackle**: S pass to the man you aim at · defending: tap S to tackle, hold to close down and win it · gamepad: A
+- **Shoot · Close down**: D shoot, hold for power · defending: hold D to close down and go for the ball, a teammate presses too · gamepad: B
 - **Curve shot**: hold Z and shoot with D: a placed shot that curls into the corner · gamepad: RB + B
 - **Lofted pass, cross · Slide**: A lofted pass or cross · defending: A slide tackle · gamepad: X
 - **Through ball · Keeper out**: W through ball · defending: tap or hold W and your keeper comes out · gamepad: Y
@@ -45,7 +45,7 @@ new version is out, the game says **New version ready** with an **Update now** b
 ## These files
 
 The finished game for GitHub Pages: 17 files in one folder, no sub-folders. A new version replaces all of them
-in one commit. Version 1.3.0 (build 1.3.0-6005ac581cbea405).
+in one commit. Version 1.4.0 (build 1.4.0-012b15760b84b66e).
 
 Rival Eleven itself: all rights reserved, see LICENSE.txt. The 3D world is drawn with three.js, under the MIT License:
 see three.LICENSE.txt. The free art and recordings the footballers and the match sound are made from: see CREDITS.txt.

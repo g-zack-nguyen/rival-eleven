@@ -1,4 +1,4 @@
-/* Rival Eleven 1.3.0: the 1 stylesheet(s) of the game in their order, then the offline part of this folder. */
+/* Rival Eleven 1.4.0: the 1 stylesheet(s) of the game in their order, then the offline part of this folder. */
 html, body { margin: 0; height: 100%; background: #05070d; overflow: hidden; color: #eef2f8;
   font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }
 #view, #hud { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }

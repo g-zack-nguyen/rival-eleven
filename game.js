@@ -1,6 +1,6 @@
-/* Rival Eleven 1.3.0: the 55 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
+/* Rival Eleven 1.4.0: the 55 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
 window.R11 = window.R11 || {};
-window.R11.BUILD = "1.3.0-6005ac581cbea405";
+window.R11.BUILD = "1.4.0-012b15760b84b66e";
 void 0,
 /**
  * @license
@@ -133,8 +133,8 @@ window.CONFIG = {
   normal_double_press: { value: 0, min: 0, max: 1, step: 1 },
   hard_double_press: { value: 1, min: 0, max: 1, step: 1 },
 
-  camera_height: { value: 21, min: 8, max: 40, step: 0.5 },
-  camera_back: { value: 40, min: 25, max: 80, step: 1 },
+  camera_height: { value: 24, min: 8, max: 40, step: 0.5 },
+  camera_back: { value: 34, min: 25, max: 80, step: 1 },
   camera_fov: { value: 19, min: 14, max: 55, step: 1 },
   camera_lead: { value: 0.32, min: 0, max: 1, step: 0.02 },
   camera_smooth: { value: 2.6, min: 0.5, max: 8, step: 0.1 },
@@ -169,7 +169,7 @@ window.CONFIG = {
   view_dof_size: { value: 1.1, min: 0.2, max: 3, step: 0.05 },
   view_cam_zoom: { value: 1.5, min: 0.7, max: 2, step: 0.05 },
   view_cam_min_len: { value: 26, min: 10, max: 60, step: 1 },
-  view_cam_track_z: { value: 0.72, min: 0.3, max: 1, step: 0.01 },
+  view_cam_track_z: { value: 0.8, min: 0.3, max: 1, step: 0.01 },
   view_cam_wide: { value: 0.12, min: 0, max: 0.5, step: 0.01 },
   view_cam_wide_speed: { value: 14, min: 4, max: 30, step: 0.5 },
   view_guard: { value: 1, min: 0, max: 1, step: 1 },
@@ -506,9 +506,9 @@ window.CONFIG = {
   cushion_chest_y: { value: 1.05, min: 0.8, max: 1.4, step: 0.05 },
   cushion_ball_ease: { value: 0.05, min: 0, max: 0.2, step: 0.01 },
   beaten_lean: { value: 0.3, min: 0, max: 1, step: 0.05 },
-  p_easy_strength: { value: 0.56, min: 0, max: 1, step: 0.01 },
-  p_normal_strength: { value: 0.575, min: 0, max: 1, step: 0.005 },
-  p_hard_strength: { value: 0.69, min: 0, max: 1, step: 0.01 },
+  p_easy_strength: { value: 0.8, min: 0, max: 1, step: 0.01 },
+  p_normal_strength: { value: 0.85, min: 0, max: 1, step: 0.005 },
+  p_hard_strength: { value: 1, min: 0, max: 1, step: 0.01 },
   p_floor_press_rate: { value: 0.25, min: 0.1, max: 3, step: 0.05 },
   p_floor_slide_rate: { value: 0.05, min: 0, max: 2, step: 0.05 },
   p_floor_think: { value: 1.1, min: 0.1, max: 2, step: 0.01 },
@@ -520,10 +520,10 @@ window.CONFIG = {
   p_floor_keeper_stop: { value: -0.405, min: -0.5, max: 0.5, step: 0.01 },
   p_floor_keeper_pen_read: { value: 0.25, min: 0, max: 1, step: 0.01 },
   p_floor_line_drop: { value: 16, min: 0, max: 20, step: 0.5 },
-  p_floor_double_press: { value: -0.12, min: -1, max: 1, step: 0.01 },
+  p_floor_double_press: { value: -0.9, min: -1, max: 1, step: 0.01 },
   p_floor_duel_win: { value: 0.8, min: 0.5, max: 1.5, step: 0.05 },
   p_floor_intercept_pace: { value: 0.1, min: 0, max: 1, step: 0.05 },
-  p_floor_commit_person: { value: 2.5, min: 1, max: 4, step: 0.1 },
+  p_floor_commit_person: { value: 4, min: 1, max: 4, step: 0.1 },
   ai_chase_cut_person: { value: 1, min: 0, max: 1, step: 1 },
   p_cap_press_rate: { value: 1, min: 0, max: 1, step: 1 },
   p_cap_double_press: { value: 0, min: 0, max: 1, step: 1 },
@@ -639,21 +639,21 @@ window.CONFIG = {
   people_run_arm_gain: { value: 1.65, min: 1, max: 2.5, step: 0.05 },
   people_idle_glance: { value: 22, min: 0, max: 45, step: 1 },
   people_idle_sway: { value: 3, min: 0, max: 8, step: 0.5 },
-  sound_bed_lufs: { value: -19.5, min: -32, max: -16, step: 0.5 },
+  sound_bed_lufs: { value: -20.25, min: -32, max: -16, step: 0.25 },
   sound_vol_low_db: { value: -10, min: -20, max: -3, step: 0.5 },
   sound_vol_loud_db: { value: 5, min: 0, max: 10, step: 0.5 },
-  sound_attack_lu: { value: 4.5, min: 2, max: 10, step: 0.5 },
-  sound_goal_lu: { value: 9, min: 6, max: 18, step: 0.5 },
+  sound_attack_lu: { value: 4, min: 2, max: 10, step: 0.5 },
+  sound_goal_lu: { value: 8.5, min: 6, max: 18, step: 0.25 },
   sound_react_knee_lu: { value: 3, min: 0, max: 13, step: 0.5 },
-  sound_goal_burst_db: { value: 3.5, min: 0, max: 6, step: 0.5 },
-  sound_ooh_lu: { value: 9.5, min: 4, max: 14, step: 0.5 },
-  sound_ooh_over_lu: { value: 2, min: 0, max: 6, step: 0.5 },
-  sound_ooh_top_lu: { value: 7.2, min: 4, max: 12, step: 0.5 },
-  sound_ooh_floor_top_lu: { value: 8.5, min: 6, max: 10, step: 0.5 },
+  sound_goal_burst_db: { value: 1, min: 0, max: 6, step: 0.25 },
+  sound_ooh_lu: { value: 11, min: 4, max: 14, step: 0.5 },
+  sound_ooh_over_lu: { value: 3.25, min: 0, max: 6, step: 0.25 },
+  sound_ooh_top_lu: { value: 7.8, min: 4, max: 12, step: 0.1 },
+  sound_ooh_floor_top_lu: { value: 8.1, min: 6, max: 10, step: 0.05 },
   sound_ooh_renew_s: { value: 0.9, min: 0, max: 2, step: 0.1 },
   sound_ooh_renew_db: { value: 1, min: 0, max: 4, step: 0.5 },
-  sound_build_top_lu: { value: 5.5, min: 2, max: 10, step: 0.5 },
-  sound_whistle_lu: { value: 9, min: 3, max: 14, step: 0.5 },
+  sound_build_top_lu: { value: 7, min: 2, max: 10, step: 0.1 },
+  sound_whistle_lu: { value: 8.25, min: 3, max: 14, step: 0.25 },
   sound_cheer_lu: { value: 2.5, min: 0, max: 8, step: 0.5 },
   sound_disapproval_lu: { value: 4, min: 0, max: 10, step: 0.5 },
   sound_home_support: { value: 0.85, min: 0.5, max: 1, step: 0.05 },
@@ -664,12 +664,12 @@ window.CONFIG = {
   sound_pace_add: { value: 0.25, min: 0, max: 0.6, step: 0.05 },
   sound_pace_mps: { value: 8, min: 2, max: 20, step: 0.5 },
   sound_excite_rise_s: { value: 0.35, min: 0.1, max: 3, step: 0.05 },
-  sound_excite_fall_s: { value: 2.5, min: 0.5, max: 8, step: 0.1 },
+  sound_excite_fall_s: { value: 1.8, min: 0.5, max: 8, step: 0.1 },
   sound_kick_min_db: { value: -16, min: -40, max: -10, step: 0.5 },
   sound_kick_range_db: { value: 11, min: 6, max: 30, step: 0.5 },
   sound_kick_speed0: { value: 4, min: 0, max: 10, step: 0.5 },
   sound_kick_speed1: { value: 30, min: 15, max: 40, step: 0.5 },
-  sound_kick_curve: { value: 0.55, min: 0.3, max: 1.5, step: 0.05 },
+  sound_kick_curve: { value: 0.65, min: 0.3, max: 1.5, step: 0.05 },
   sound_kick_dip: { value: 0.75, min: 0, max: 1, step: 0.05 },
   sound_whistle_duck_db: { value: -2.5, min: -12, max: 0, step: 0.5 },
   sound_goal_duck_db: { value: -6, min: -15, max: 0, step: 0.5 },
@@ -683,16 +683,16 @@ window.CONFIG = {
   sound_pass_max_s: { value: 8, min: 3, max: 20, step: 0.5 },
   sound_xfade_s: { value: 1.25, min: 0.5, max: 3, step: 0.05 },
   sound_lookahead_s: { value: 3, min: 1, max: 6, step: 0.5 },
-  sound_swell_db: { value: 5.5, min: 0, max: 8, step: 0.5 },
-  sound_swell_excited: { value: 0, min: 0, max: 1, step: 0.1 },
-  sound_dip_excited: { value: 0.5, min: 0, max: 1, step: 0.1 },
-  sound_excite_shelf_db: { value: 3, min: 0, max: 8, step: 0.5 },
+  sound_swell_db: { value: 0, min: 0, max: 8, step: 0.5 },
+  sound_swell_excited: { value: 0.25, min: 0, max: 1, step: 0.05 },
+  sound_dip_excited: { value: 0.35, min: 0, max: 1, step: 0.05 },
+  sound_excite_shelf_db: { value: 3.5, min: 0, max: 8, step: 0.5 },
   sound_swell_min_s: { value: 10, min: 3, max: 60, step: 1 },
   sound_swell_max_s: { value: 30, min: 5, max: 120, step: 1 },
   sound_reverb_wet: { value: 0.12, min: 0, max: 0.5, step: 0.01 },
   sound_sfx_db: { value: 3.5, min: -6, max: 8, step: 0.5 },
   sound_sfx_top_db: { value: -2.5, min: -6, max: -1, step: 0.5 },
-  sound_whistle_top_lu: { value: 9.5, min: 6, max: 14, step: 0.5 },
+  sound_whistle_top_lu: { value: 10.5, min: 6, max: 14, step: 0.5 },
   sound_bounce_min: { value: 1.5, min: 0.5, max: 5, step: 0.1 },
   sound_touch_dv: { value: 1.2, min: 0.3, max: 5, step: 0.1 },
   sound_rhythm: { value: 1, min: 0, max: 1, step: 1 },
@@ -705,14 +705,204 @@ window.CONFIG = {
   p_easy_pass_react: { value: 0.7, min: 0, max: 1, step: 0.01 },
   p_easy_pass_reach: { value: 0.4, min: 0.4, max: 0.82, step: 0.01 },
   p_easy_pass_chase: { value: 0.2, min: 0, max: 1, step: 0.05 },
-  p_easy_pass_press2: { value: 1, min: 0, max: 1, step: 1 },
+  p_easy_pass_press2: { value: 0, min: 0, max: 1, step: 1 },
+  p_def_easy_strength: { value: 0.71, min: 0, max: 1, step: 0.01 },
+  p_def_normal_strength: { value: 0.77, min: 0, max: 1, step: 0.005 },
+  p_def_hard_strength: { value: 0.77, min: 0, max: 1, step: 0.01 },
+  p_easy_press_hold: { value: 1, min: 0, max: 1, step: 0.05 },
+  p_normal_press_hold: { value: 1, min: 0, max: 1, step: 0.05 },
+  p_hard_press_hold: { value: 0, min: 0, max: 1, step: 0.05 },
+  p_easy_press_noise: { value: 0, min: 0, max: 1, step: 0.05 },
+  p_normal_press_noise: { value: 0, min: 0, max: 1, step: 0.05 },
+  p_hard_press_noise: { value: 0, min: 0, max: 1, step: 0.05 },
+  p_easy_press_error: { value: 1, min: 1, max: 4, step: 0.05 },
+  p_normal_press_error: { value: 1, min: 1, max: 4, step: 0.05 },
+  p_hard_press_error: { value: 1, min: 1, max: 4, step: 0.05 },
+  p_easy_mates_press: { value: 1, min: 0.5, max: 3, step: 0.05 },
+  p_normal_mates_press: { value: 1, min: 0.5, max: 3, step: 0.05 },
+  p_hard_mates_press: { value: 1, min: 0.5, max: 3, step: 0.05 },
+  p_easy_mates_commit: { value: 1, min: 0.3, max: 2, step: 0.05 },
+  p_normal_mates_commit: { value: 1, min: 0.3, max: 2, step: 0.05 },
+  p_hard_mates_commit: { value: 1, min: 0.3, max: 2, step: 0.05 },
+  p_easy_mates_double: { value: 0, min: 0, max: 1, step: 1 },
+  p_normal_mates_double: { value: 0, min: 0, max: 1, step: 1 },
+  p_hard_mates_double: { value: 0, min: 0, max: 1, step: 1 },
+  p_easy_mates_counter: { value: 0, min: 0, max: 5, step: 0.25 },
+  p_normal_mates_counter: { value: 0, min: 0, max: 5, step: 0.25 },
+  p_hard_mates_counter: { value: 0, min: 0, max: 5, step: 0.25 },
+  p_easy_cpu_chase: { value: 1, min: 0.3, max: 1, step: 0.05 },
+  p_normal_cpu_chase: { value: 1, min: 0.3, max: 1, step: 0.05 },
+  p_hard_cpu_chase: { value: 1, min: 0.3, max: 1, step: 0.05 },
+  p_easy_cpu_carry: { value: 1, min: 0.3, max: 1, step: 0.05 },
+  p_normal_cpu_carry: { value: 1, min: 0.3, max: 1, step: 0.05 },
+  p_hard_cpu_carry: { value: 1, min: 0.3, max: 1, step: 0.05 },
+  p_easy_cpu_slide: { value: 1, min: 0, max: 1, step: 0.05 },
+  p_normal_cpu_slide: { value: 0.75, min: 0, max: 1, step: 0.05 },
+  p_hard_cpu_slide: { value: 0.85, min: 0, max: 1, step: 0.05 },
+  p_easy_shot_xg: { value: 0.02, min: 0.01, max: 0.1, step: 0.005 },
+  p_normal_shot_xg: { value: 0.018, min: 0.01, max: 0.1, step: 0.001 },
+  p_hard_shot_xg: { value: 0.02, min: 0.01, max: 0.1, step: 0.005 },
+  p_easy_shot_bonus: { value: 0.3, min: 0, max: 0.5, step: 0.01 },
+  p_normal_shot_bonus: { value: 0.4, min: 0, max: 0.5, step: 0.01 },
+  p_hard_shot_bonus: { value: 0.3, min: 0, max: 0.5, step: 0.01 },
+  p_box_runs: { value: 1, min: 0, max: 1, step: 1 },
+  p_box_run_men: { value: 3, min: 1, max: 3, step: 1 },
+  p_box_run_time: { value: 3.2, min: 1, max: 8, step: 0.1 },
+  p_normal_pass_chase: { value: 0.45, min: 0, max: 1, step: 0.05 },
+  p_hard_pass_chase: { value: 0.6, min: 0, max: 1, step: 0.05 },
+  p_easy_press_wait: { value: 0.7, min: 0, max: 2, step: 0.05 },
+  p_normal_press_wait: { value: 0.3, min: 0, max: 2, step: 0.05 },
+  p_hard_press_wait: { value: 0, min: 0, max: 2, step: 0.05 },
+  p_press_wait_from: { value: 4, min: 0.5, max: 10, step: 0.25 },
+  p_press_wait_goal: { value: 35, min: 0, max: 60, step: 1 },
+  p_easy_press_slow: { value: 0.8, min: 0.3, max: 1, step: 0.05 },
+  p_normal_press_slow: { value: 0.9, min: 0.3, max: 1, step: 0.05 },
+  p_hard_press_slow: { value: 1, min: 0.3, max: 1, step: 0.05 },
+  p_easy_shot_floor_d: { value: 99, min: 10, max: 99, step: 1 },
+  p_normal_shot_floor_d: { value: 27, min: 10, max: 99, step: 1 },
+  p_hard_shot_floor_d: { value: 27, min: 10, max: 99, step: 1 },
+  p_easy_shot_floor_far: { value: 99, min: 10, max: 99, step: 1 },
+  p_normal_shot_floor_far: { value: 34, min: 10, max: 99, step: 1 },
+  p_hard_shot_floor_far: { value: 34, min: 10, max: 99, step: 1 },
+  defend_assist_on: { value: 1, min: 0, max: 1, step: 1 },
+  defend_assist_range: { value: 25, min: 5, max: 60, step: 1 },
+  defend_assist_cone: { value: 70, min: 20, max: 180, step: 2.5 },
+  defend_assist_lead: { value: 0.2, min: 0, max: 1, step: 0.05 },
+  defend_assist_close: { value: 7.5, min: 1, max: 12, step: 0.25 },
+  defend_assist_gap: { value: 0.95, min: 0.35, max: 2, step: 0.05 },
+  defend_assist_sprint_from: { value: 2.5, min: 0, max: 10, step: 0.25 },
+  defend_assist_boost: { value: 1.5, min: 1, max: 3, step: 0.1 },
+  defend_assist_boost_from: { value: 3, min: 0, max: 10, step: 0.25 },
+  defend_assist_boost_speed: { value: 5, min: 0, max: 9, step: 0.25 },
+  defend_assist_wait: { value: 0.1, min: 0, max: 1, step: 0.02 },
+  defend_assist_box_side: { value: 120, min: 30, max: 180, step: 5 },
+  defend_assist_loose: { value: 1, min: 0, max: 1, step: 1 },
+  defend_assist_loose_margin: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  defend_switch_on: { value: 1, min: 0, max: 1, step: 1 },
+  defend_switch_wait: { value: 0.6, min: 0.2, max: 3, step: 0.1 },
+  defend_switch_far: { value: 8, min: 4, max: 30, step: 1 },
+  defend_switch_gain: { value: 3, min: 1, max: 20, step: 0.5 },
+  defend_regain_guard: { value: 0.4, min: 0, max: 1.5, step: 0.05 },
+  defend_regain_look: { value: 0.5, min: 0, max: 1.5, step: 0.05 },
+  defend_regain_any: { value: 1, min: 0, max: 1, step: 1 },
+  pass_pick_any: { value: 180, min: 0, max: 180, step: 5 },
+  cross_out_is_cross: { value: 1, min: 0, max: 1, step: 1 },
+  cross_runner_any_reach: { value: 20, min: 0, max: 40, step: 1 },
+  shot_hold_free: { value: 2.5, min: -1, max: 6, step: 0.1 },
+  shot_hold_max: { value: 0.45, min: 0, max: 99, step: 0.05 },
+  defend_regain_guard_d: { value: 0.7, min: 0, max: 1.5, step: 0.05 },
+  p_normal_pass_on: { value: 1, min: 0, max: 1, step: 1 },
+  p_normal_pass_near: { value: 2.0, min: 0, max: 6, step: 0.1 },
+  p_normal_pass_body: { value: 0.35, min: 0.2, max: 0.42, step: 0.01 },
+  p_normal_pass_react: { value: 0.5, min: 0, max: 1, step: 0.01 },
+  p_normal_pass_reach: { value: 0.6, min: 0.4, max: 0.82, step: 0.01 },
+  p_hard_pass_on: { value: 1, min: 0, max: 1, step: 1 },
+  p_hard_pass_near: { value: 1.2, min: 0, max: 6, step: 0.1 },
+  p_hard_pass_body: { value: 0.38, min: 0.2, max: 0.42, step: 0.01 },
+  p_hard_pass_react: { value: 0.3, min: 0, max: 1, step: 0.01 },
+  p_hard_pass_reach: { value: 0.7, min: 0.4, max: 0.82, step: 0.01 },
+  p_easy_shot_react: { value: 0.4, min: 0, max: 1, step: 0.05 },
+  p_normal_shot_react: { value: 0.4, min: 0, max: 1, step: 0.05 },
+  p_hard_shot_react: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  p_easy_shot_body: { value: 0.2, min: 0, max: 0.42, step: 0.01 },
+  p_normal_shot_body: { value: 0.2, min: 0, max: 0.42, step: 0.01 },
+  p_hard_shot_body: { value: 0.3, min: 0, max: 0.42, step: 0.01 },
+  p_shot_body_torso: { value: 0.3, min: 0.2, max: 0.42, step: 0.01 },
+  p_easy_person_duel: { value: 1.5, min: 0.5, max: 2, step: 0.01 },
+  p_normal_person_duel: { value: 1.3, min: 0.5, max: 2, step: 0.01 },
+  p_hard_person_duel: { value: 1, min: 0.5, max: 2, step: 0.01 },
+  p_easy_person_poke: { value: 1.5, min: 0, max: 4, step: 0.05 },
+  p_normal_person_poke: { value: 1.25, min: 0, max: 4, step: 0.05 },
+  p_hard_person_poke: { value: 1, min: 0, max: 4, step: 0.05 },
+  p_easy_person_reach: { value: 0.3, min: 0, max: 0.6, step: 0.05 },
+  p_normal_person_reach: { value: 0.25, min: 0, max: 0.6, step: 0.05 },
+  p_hard_person_reach: { value: 0, min: 0, max: 0.6, step: 0.05 },
+  p_easy_person_clean: { value: 0.85, min: -1, max: 1, step: 0.05 },
+  p_normal_person_clean: { value: 0.8, min: -1, max: 1, step: 0.05 },
+  p_hard_person_clean: { value: -1, min: -1, max: 1, step: 0.05 },
+  p_easy_through_help: { value: 1, min: 0, max: 1, step: 1 },
+  p_normal_through_help: { value: 1, min: 0, max: 1, step: 1 },
+  p_hard_through_help: { value: 1, min: 0, max: 1, step: 1 },
+  p_easy_throw_help: { value: 1, min: 0, max: 1, step: 1 },
+  p_normal_throw_help: { value: 1, min: 0, max: 1, step: 1 },
+  p_hard_throw_help: { value: 1, min: 0, max: 1, step: 1 },
+  p_easy_loft_near: { value: 2.5, min: 0, max: 5, step: 0.1 },
+  p_normal_loft_near: { value: 2.2, min: 0, max: 5, step: 0.1 },
+  p_hard_loft_near: { value: 0, min: 0, max: 5, step: 0.1 },
+  p_easy_loft_react: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  p_normal_loft_react: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  p_hard_loft_react: { value: 0.25, min: 0, max: 1, step: 0.05 },
+  view_cam_lens_m: { value: 17, min: 0, max: 40, step: 0.25 },
+  view_cam_box_wide: { value: 0.2, min: -0.3, max: 0.4, step: 0.01 },
+  view_cam_goal_lead: { value: 9, min: 0, max: 15, step: 0.5 },
+  view_cam_floor_zoom: { value: 1, min: 0, max: 1, step: 1 },
+  view_cam_keep_his: { value: 1, min: 0, max: 1, step: 1 },
+  view_cam_keep_max: { value: 1.15, min: 1, max: 2, step: 0.05 },
+  view_cam_keep_margin: { value: 0.06, min: 0, max: 0.3, step: 0.01 },
+  view_cam_far_keep: { value: 1.08, min: 0, max: 1.5, step: 0.01 },
+  view_cam_set_on: { value: 1, min: 0, max: 1, step: 1 },
+  view_cam_set_reach: { value: 16, min: 0, max: 30, step: 1 },
+  view_cam_set_zone: { value: 6, min: 0, max: 12, step: 0.5 },
+  view_cam_set_top: { value: 0.1, min: 0, max: 0.4, step: 0.01 },
+  view_cam_set_hud_px: { value: 185, min: 0, max: 300, step: 5 },
+  view_cam_set_max: { value: 1.4, min: 1, max: 2, step: 0.05 },
+  view_cam_set_after: { value: 2.5, min: 0, max: 5, step: 0.25 },
+  view_cam_high_k: { value: 0.5, min: 0, max: 1, step: 0.05 },
+  view_replay_high_max: { value: 34, min: 0, max: 80, step: 1 },
+  celeb_hug_run: { value: 1, min: 0, max: 1, step: 1 },
+  view_cam_stand_on: { value: 1, min: 0, max: 1, step: 1 },
+  view_cam_stand_room: { value: 0.14, min: 0, max: 0.4, step: 0.01 },
+  view_cam_stand_ball: { value: 0.64, min: 0.5, max: 0.8, step: 0.01 },
+  view_cam_stand_max: { value: 0.1, min: 0, max: 0.25, step: 0.01 },
+  sound_ooh_takes_over: { value: 1, min: 0, max: 1, step: 1 },
+  sound_ooh_takeover_s: { value: 0.9, min: 0.2, max: 2, step: 0.1 },
+  sound_rise_takes_over: { value: 1, min: 0, max: 1, step: 1 },
+  sound_roar_takes_over: { value: 1, min: 0, max: 1, step: 1 },
+  sound_excited_out_s: { value: 0.06, min: 0.02, max: 0.5, step: 0.01 },
+  sound_bed_model: { value: 1, min: 0, max: 1, step: 1 },
+  sound_shelf_lu_db: { value: 0.18, min: 0, max: 0.5, step: 0.01 },
+  sound_ooh_quick_db: { value: 0.15, min: 0, max: 2, step: 0.05 },
+  sound_strike_top_db: { value: -1.1, min: -3, max: -1, step: 0.1 },
+  sound_kick_top_from: { value: 24, min: 0, max: 30, step: 1 },
+  sound_kick_lift_share: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  sound_excited_pan: { value: 0.62, min: 0.3, max: 0.9, step: 0.01 },
+  sound_home_pan: { value: 0.15, min: 0, max: 0.9, step: 0.05 },
+  sound_goal_lead_db: { value: 0.5, min: 0, max: 3, step: 0.25 },
+  sound_goal_lead_max_db: { value: 1, min: 0, max: 6, step: 0.5 },
+  sound_goal_hold_s: { value: 3.2, min: 1.5, max: 4, step: 0.1 },
+  sound_goal_applause_db: { value: -12, min: -20, max: -6, step: 1 },
+  sound_lead_db: { value: 0, min: 0, max: 2, step: 0.25 },
+  sound_ring_db: { value: -2.5, min: -6, max: 0, step: 0.5 },
+  sound_swell_turns: { value: 1, min: 0, max: 1, step: 1 },
+  sound_swell_least: { value: 0.4, min: 0, max: 1, step: 0.05 },
+  sound_bed_even: { value: 1, min: 0, max: 1, step: 1 },
+  sound_react_even: { value: 1, min: 0, max: 1, step: 1 },
+  sound_react_even_db: { value: 3, min: 0, max: 6, step: 0.5 },
+  sound_roar_even_s: { value: 2, min: 0.5, max: 4, step: 0.1 },
+  sound_roar_even_onset_s: { value: 0.5, min: 0, max: 1, step: 0.1 },
+  sound_roar_onset_db: { value: 2.5, min: 0, max: 10, step: 0.5 },
+  sound_roar_fall: { value: 1, min: 0, max: 1, step: 1 },
+  sound_goal_vary_db: { value: 0.25, min: 0, max: 1, step: 0.05 },
+  sound_excited_from: { value: 0.15, min: 0, max: 0.5, step: 0.05 },
+  sound_build_lift_lu: { value: 2.5, min: 0, max: 5, step: 0.25 },
+  sound_shelf_bed_only: { value: 1, min: 0, max: 1, step: 1 },
+  sound_excited_out_rise_s: { value: 0.2, min: 0.02, max: 0.5, step: 0.01 },
+  hud_clear_on: { value: 1, min: 0, max: 1, step: 1 },
+  hud_clear_pad: { value: 6, min: 0, max: 30, step: 1 },
+  hud_clear_head_m: { value: 0.35, min: 0, max: 1, step: 0.05 },
+  hud_clear_wide: { value: 0.25, min: 0.1, max: 0.6, step: 0.01 },
+  hud_tag_clear_alpha: { value: 0.25, min: 0, max: 1, step: 0.05 },
+  hud_tag_fade_s: { value: 0.25, min: 0.05, max: 2, step: 0.05 },
+  hud_hint_gap: { value: 8, min: 0, max: 40, step: 1 },
+  hud_hint_top: { value: 180, min: 60, max: 400, step: 10 },
+  hud_hint_settle_s: { value: 0.5, min: 0, max: 3, step: 0.1 },
 };
 ;
 (function (R11) {
   'use strict';
 
   R11.CODE_ID = 'rivaleleven';
-  R11.VERSION = '1.3.0';
+  R11.VERSION = '1.4.0';
 
   R11.tune = new Proxy({}, {
     get: function (_, k) {
@@ -730,20 +920,24 @@ window.CONFIG = {
   };
   var LEVEL_PREFIX = ['easy_', 'normal_', 'hard_'];
   var STRENGTH_KEY = ['p_easy_strength', 'p_normal_strength', 'p_hard_strength'];
+  var DEF_STRENGTH_KEY = ['p_def_easy_strength', 'p_def_normal_strength', 'p_def_hard_strength'];
+  var DEF_NAMES = { press_rate: 1, slide_rate: 1, duel_win: 1, commit_person: 1, double_press: 1, intercept_pace: 1, line_drop: 1,
+    keeper_react: 1, keeper_catch: 1, keeper_stop: 1, keeper_pen_read: 1 };
   var keyCache = {};
   function keysOf(name) {
     var k = keyCache[name];
-    if (!k) k = keyCache[name] = { lv: [LEVEL_PREFIX[0] + name, LEVEL_PREFIX[1] + name, LEVEL_PREFIX[2] + name], floor: 'p_floor_' + name, hard: 'hard_' + name, cap: 'p_cap_' + name };
+    if (!k) k = keyCache[name] = { lv: [LEVEL_PREFIX[0] + name, LEVEL_PREFIX[1] + name, LEVEL_PREFIX[2] + name], floor: 'p_floor_' + name, hard: 'hard_' + name, cap: 'p_cap_' + name, def: DEF_NAMES[name] === 1 };
     return k;
   }
   function numOf(c) {
     var v = c !== null && typeof c === 'object' ? c.value : c;
     return typeof v === 'number' ? v : undefined;
   }
-  function strengthOf(C, m, team) {
+  function strengthOf(C, m, team, def) {
     var h = m && m.human;
     if (!C || !h || !(h.team >= 0) || team === h.team || (m.o && m.o.levels)) return -1;
-    var s = numOf(C[STRENGTH_KEY[R11.levelOf(m, team)]]);
+    var lv = R11.levelOf(m, team), s = def ? numOf(C[DEF_STRENGTH_KEY[lv]]) : undefined;
+    if (s === undefined) s = numOf(C[STRENGTH_KEY[lv]]);
     return s === undefined ? -1 : s;
   }
   function dialOf(C, s, k, top) {
@@ -753,13 +947,13 @@ window.CONFIG = {
     if (typeof hi !== 'number') return undefined;
     return lo + (hi - lo) * s;
   }
-  R11.dialS = function (m, team) { return strengthOf(window.CONFIG, m, team); };
+  R11.dialS = function (m, team, name) { return strengthOf(window.CONFIG, m, team, name !== undefined && keysOf(name).def); };
   R11.dialV = function (m, team, name, top) {
-    var C = window.CONFIG, s = strengthOf(C, m, team);
-    return s < 0 ? undefined : dialOf(C, s, keysOf(name), top);
+    var C = window.CONFIG, k = keysOf(name), s = strengthOf(C, m, team, k.def);
+    return s < 0 ? undefined : dialOf(C, s, k, top);
   };
   R11.lv = function (m, team, name) {
-    var C = window.CONFIG, k = keysOf(name), s = strengthOf(C, m, team);
+    var C = window.CONFIG, k = keysOf(name), s = strengthOf(C, m, team, k.def);
     if (s >= 0) { var d = dialOf(C, s, k, undefined); if (d !== undefined) return d; }
     var key = k.lv[R11.levelOf(m, team)], c = C && C[key];
     if (c === undefined) throw new Error('config.js has no value ' + key);
@@ -768,7 +962,7 @@ window.CONFIG = {
 
   R11.lvCapped = function (m, team, name) {
     var v = R11.lv(m, team, name), C = window.CONFIG, k = keysOf(name);
-    if (numOf(C[k.cap]) >= 0.5 && strengthOf(C, m, team) >= 0 && R11.levelOf(m, team) < 2) {
+    if (numOf(C[k.cap]) >= 0.5 && strengthOf(C, m, team, k.def) >= 0 && R11.levelOf(m, team) < 2) {
       var n = numOf(C[k.lv[1]]);
       if (n !== undefined && v > n) v = n;
     }
@@ -951,8 +1145,8 @@ window.CONFIG = {
   var LABELS = {
     up: 'Move up', down: 'Move down', left: 'Move left', right: 'Move right',
     sprint: 'Sprint',
-    pass: 'Pass · tackle (hold: close down) · keeper: throw',
-    shoot: 'Shoot · hold: a teammate presses · keeper: driven kick',
+    pass: 'Pass · defending: tap to tackle, hold to close down and win it · keeper: throw',
+    shoot: 'Shoot · defending: hold to close down and go for the ball, a teammate presses too · keeper: driven kick',
     curve: 'Curve shot (hold with Shoot)',
     lob: 'Lofted pass, cross · slide tackle · keeper: long kick',
     through: 'Through ball · defending: keeper comes out (tap or hold) · keeper: throw into space',
@@ -967,8 +1161,8 @@ window.CONFIG = {
     return [
       ['Move', move, 'Left stick'],
       ['Sprint', k('sprint') + ' (hold)', 'RT'],
-      ['Pass · Tackle', k('pass') + ' pass to the man you aim at · defending: tap ' + k('pass') + ' to tackle, hold to close down', 'A'],
-      ['Shoot · Team press', k('shoot') + ' shoot, hold for power · defending: hold ' + k('shoot') + ' and a teammate presses too', 'B'],
+      ['Pass · Tackle', k('pass') + ' pass to the man you aim at · defending: tap ' + k('pass') + ' to tackle, hold to close down and win it', 'A'],
+      ['Shoot · Close down', k('shoot') + ' shoot, hold for power · defending: hold ' + k('shoot') + ' to close down and go for the ball, a teammate presses too', 'B'],
       ['Curve shot', 'hold ' + k('curve') + ' and shoot with ' + k('shoot') + ': a placed shot that curls into the corner', 'RB + B'],
       ['Lofted pass, cross · Slide', k('lob') + ' lofted pass or cross · defending: ' + k('lob') + ' slide tackle', 'X'],
       ['Through ball · Keeper out', k('through') + ' through ball · defending: tap or hold ' + k('through') + ' and your keeper comes out', 'Y'],
@@ -1750,13 +1944,19 @@ window.CONFIG = {
     return s;
   }
 
+  var PRESS_ERROR = ['p_easy_press_error', 'p_normal_press_error', 'p_hard_press_error'];
   function conditions(m, p, dirX, dirZ, first) {
     var f = Math.atan2(p.vel.z, p.vel.x);
     var face = p.speed > 1 ? f : p.facing;
     var kickA = Math.atan2(dirZ, dirX);
     var bl = R11.Player.ballLocal(p, m.ball);
     var sweet = bl.f > 0.25 && bl.f < 0.95 && Math.abs(bl.s) < 0.45 && m.ball.pos.y < 0.4;
-    return { pressure: pressure(m, p), bodyAngle: Math.abs(M.angDiff(face, kickA)), speed: p.speed, first: !!first, sweet: sweet, level: R11.lv(m, p.team, 'kick_error') };
+    var pr = pressure(m, p), level = R11.lv(m, p.team, 'kick_error');
+    if (R11.dialS && R11.dialS(m, p.team) >= 0) {
+      var pe = cfg(PRESS_ERROR[R11.levelOf(m, p.team)], 1);
+      if (pe !== 1) level *= 1 + pr * (pe - 1);
+    }
+    return { pressure: pr, bodyAngle: Math.abs(M.angDiff(face, kickA)), speed: p.speed, first: !!first, sweet: sweet, level: level };
   }
 
   function finish(vx, vy, vz, yawErr, pitchErr) {
@@ -10238,6 +10438,14 @@ window.CONFIG = {
     return cfg('p_easy_pass_on', 0) >= 0.5 && cfg('p_easy_pass_press2', 0) >= 0.5 && R11.dialS(m, team) >= 0 && R11.levelOf(m, team) === 0;
   }
 
+  var MATES_KEY = {};
+  function matesCfg(m, team, name, d) {
+    var h = m.human;
+    if (!h || !(h.team >= 0) || team !== h.team || (m.o && m.o.levels)) return d;
+    var ks = MATES_KEY[name] || (MATES_KEY[name] = ['p_easy_' + name, 'p_normal_' + name, 'p_hard_' + name]);
+    return cfg(ks[R11.levelOf(m, 1 - h.team)], d);
+  }
+
   function busyFor(m, p) {
     var t = 0, a = p.act;
     if (a && (a.type === 'fall' || a.type === 'stumble' || a.type === 'slide')) t = Math.max(0, a.dur - a.t);
@@ -10335,9 +10543,10 @@ window.CONFIG = {
     br.chaser2 = second && secondT < bestT + 0.6 ? second.id : -1;
     var inHands = owner && m.gkHold && m.gkHold.pid === owner.id && !m.gkHold.released;
     br.presser = closestToCarrier && !inHands ? closestToCarrier.id : -1;
-    var trap = owner && owner.team !== team && (Math.abs(owner.pos.z) > P.HALF_W - 9 || R11.lvCapped(m, team, 'double_press') > 0.5 || br.mood > 0.25 || easyPress2(m, team));
+    var trap = owner && owner.team !== team && (Math.abs(owner.pos.z) > P.HALF_W - 9 || R11.lvCapped(m, team, 'double_press') > 0.5 || br.mood > 0.25 || easyPress2(m, team) ||
+      matesCfg(m, team, 'mates_double', 0) >= 0.5);
     br.cover = cover ? cover.id : -1;
-    br.counter = !!(owner && owner.team !== team && cover && !inHands && br.switchT !== undefined && m.t - br.switchT < cfg('ai_counter_time', 0) &&
+    br.counter = !!(owner && owner.team !== team && cover && !inHands && br.switchT !== undefined && m.t - br.switchT < matesCfg(m, team, 'mates_counter', cfg('ai_counter_time', 0)) &&
       M.dist2(cover.pos, owner.pos) < cfg('ai_counter_range', 12) && -side * (cover.pos.x - b.pos.x) > -1);
     br.press2 = (trap && cover && !inHands && cvd < 14) || br.counter ? cover.id : -1;
     br.second = false;
@@ -10358,10 +10567,10 @@ window.CONFIG = {
     }
     br.humanPresser = -1;
     if (br.humanPress && m.t - br.humanPress < 0.25 && owner && owner.team !== team && !inHands) {
-      var hd = 1e9;
+      var hd = 1e9, skip2 = br.press2 >= 0 && matesCfg(m, team, 'mates_double', 0) >= 0.5;
       for (i = 0; i < players.length; i++) {
         var q2 = players[i];
-        if (q2.team !== team || q2.off || q2.isGK || q2.id === m.human.pid || q2.id === br.presser) continue;
+        if (q2.team !== team || q2.off || q2.isGK || q2.id === m.human.pid || q2.id === br.presser || (skip2 && q2.id === br.press2)) continue;
         var dq = M.dist2(q2.pos, owner.pos); if (dq < hd) { hd = dq; br.humanPresser = q2.id; }
       }
     }
@@ -10428,12 +10637,14 @@ window.CONFIG = {
       }
       br.supports[sup.id] = { x: bx, z: bz };
     }
+    boxRuns(m, team, br, side, owner);
     var rx = side * owner.pos.x;
     for (i = 0; i < ps.length; i++) {
       var q = ps[i]; if (q.team !== team || q.off || q.isGK) continue;
       var slot = m.teams[team].slots[q.slot];
       if (slot.line !== 3 && !(slot.tags.indexOf('overlap') >= 0 && rx > 5)) continue;
       var run = br.runs[q.id];
+      if (run && run.box) continue;
       if (run && m.t - run.t0 > 3.2) { delete br.runs[q.id]; continue; }
       if (run) continue;
       var nearLine = Math.abs(side * q.pos.x - br.offLine) < 3;
@@ -10442,6 +10653,45 @@ window.CONFIG = {
         br.runs[q.id] = { x: side * Math.min(br.offLine + 14, P.HALF_L - 8), z: tz, t0: m.t };
       }
     }
+  }
+
+  var BOX_SPOTS = [{ d: 7, z: 2.5 }, { d: 8, z: -5 }, { d: 11, z: -0.5 }];
+  var boxCand = [];
+  function boxRuns(m, team, br, side, owner) {
+    var h = m.human, k;
+    if (!h || !(h.team >= 0) || team !== h.team || (m.o && m.o.levels) || cfg('p_box_runs', 0) < 0.5) return false;
+    var wide = owner.id === h.pid && Math.abs(owner.pos.z) > 13 && side * owner.pos.x > 22;
+    if (wide && (!(br.boxT0 >= 0) || br.boxSpell !== owner.gotBallAt)) { br.boxT0 = m.t; br.boxSpell = owner.gotBallAt; }
+    if (!wide || m.t - br.boxT0 > cfg('p_box_run_time', 3.2)) {
+      for (k in br.runs) if (br.runs[k].box) delete br.runs[k];
+      if (!wide) br.boxT0 = -1;
+      return false;
+    }
+    var n = Math.min(BOX_SPOTS.length, Math.max(0, Math.round(cfg('p_box_run_men', 3)))), sz = owner.pos.z > 0 ? 1 : -1, ps = m.players;
+    boxCand.length = 0;
+    for (var i = 0; i < ps.length; i++) {
+      var q = ps[i]; if (q.team !== team || q.off || q.isGK || q.id === owner.id) continue;
+      if (m.teams[team].slots[q.slot].line < 2) continue;
+      boxCand.push(q);
+    }
+    var held = [-1, -1, -1];
+    for (k in br.runs) { var r0 = br.runs[k]; if (r0.box && r0.spot < n && held[r0.spot] < 0) held[r0.spot] = +k; else if (r0.box) delete br.runs[k]; }
+    for (var s = 0; s < n; s++) {
+      var sp = BOX_SPOTS[s], tx = Math.min(P.HALF_L - sp.d, br.offLine - 0.5), wx = side * tx, wz = sz * sp.z;
+      var id = held[s];
+      if (id < 0) {
+        var best = null, bd = 1e9;
+        for (i = 0; i < boxCand.length; i++) {
+          var c = boxCand[i]; if (br.runs[c.id] && br.runs[c.id].box) continue;
+          var d = Math.sqrt((c.pos.x - wx) * (c.pos.x - wx) + (c.pos.z - wz) * (c.pos.z - wz));
+          if (d < bd) { bd = d; best = c; }
+        }
+        if (!best) continue;
+        id = best.id;
+      }
+      br.runs[id] = { x: wx, z: wz, t0: br.boxT0, box: true, spot: s };
+    }
+    return true;
   }
 
   function laneOpen(m, a, b, team, v0) {
@@ -10482,6 +10732,19 @@ window.CONFIG = {
     return typeof c === 'object' ? c.value : c;
   }
 
+  var pkCache = {};
+  function pKey(lv, name) {
+    var c = pkCache[name] || (pkCache[name] = ['p_easy_' + name, 'p_normal_' + name, 'p_hard_' + name]);
+    return c[lv];
+  }
+  function personLv(m) {
+    var h = m.human;
+    if (!h || !(h.team >= 0) || (m.o && m.o.levels)) return -1;
+    return R11.levelOf(m, 1 - h.team);
+  }
+  function matesLv(m, p) { var lv = personLv(m); return lv >= 0 && p.team === m.human.team ? lv : -1; }
+  function cpuLv(m, p) { return R11.dialS(m, p.team) >= 0 ? R11.levelOf(m, p.team) : -1; }
+
   function goTo(p, x, z, urgency, stopDist) {
     var dx = x - p.pos.x, dz = z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz), it = p.intent;
     var sd = stopDist === undefined ? 0.6 : stopDist;
@@ -10507,8 +10770,10 @@ window.CONFIG = {
       var dIp = R11.dialV ? R11.dialV(m, p.team, 'intercept_pace', 1) : undefined;
       if (typeof dIp === 'number') { soft = dIp < 0.999; pace = dIp; }
       else { soft = R11.levelOf(m, p.team) < 2; pace = cfg('ai_intercept_person_pace', 1); }
-      if (lk.easy && b.lastTouch === lk.by) { var ec = cfg('p_easy_pass_chase', 1); if (ec < pace) { pace = ec; soft = true; } }
+      if ((lk.easy || lk.helpOn) && b.lastTouch === lk.by) { var ec = cfg(pKey(lk.helpLv >= 0 ? lk.helpLv : 0, 'pass_chase'), 1); if (ec < pace) { pace = ec; soft = true; } }
     }
+    var ccl = cpuLv(m, p);
+    if (ccl >= 0 && !(person && lk.team === h.team)) { var cch = cfg(pKey(ccl, 'cpu_chase'), 1); if (cch < pace) { pace = cch; soft = true; } }
     var cut = person && lk.team !== h.team && p.team === h.team && cfg('ai_chase_cut_person', 1) >= 0.5;
     if (coming > cfg('ai_chase_ease_coming', 2) && !cut) {
       goTo(p, icpt.x, icpt.z, soft ? Math.min(urgency, pace) : urgency, 0.05);
@@ -10783,6 +11048,8 @@ window.CONFIG = {
     var bl = PL.ballLocal(c, b), share = first ? 1 : T.ai_press2_tackle, faceMax = T.ai_action_face_max * D2R;
     var exposed = bl.d > 1.05 || Math.abs(bl.s) > 0.7;
     var rate = R11.lvCapped(m, p.team, 'press_rate') * (0.6 + 0.8 * (p.who.ratings.defending || 50) / 99) * share;
+    var ml = matesLv(m, p);
+    if (ml >= 0) { var mpr = cfg(pKey(ml, 'mates_press'), 1); if (mpr !== 1) rate *= mpr; }
     var stand = M.dist2(c.pos, { x: gx, z: 0 }) < T.ai_engage_dist ? T.ai_engage_tackle : T.ai_mid_tackle;
     if (dawdle) stand = Math.max(stand, T.ai_engage_tackle * 1.5);
     if (shielding) stand = 1.5;
@@ -10797,6 +11064,8 @@ window.CONFIG = {
     }
     var behind = goalSide ? 0 : (-side * (p.pos.x - c.pos.x) < -0.8 ? 1 : 0);
     var slideRate = R11.lvCapped(m, p.team, 'slide_rate') * ((p.who.ratings.defending || 50) / 70) * (behind ? 0.35 : 1) * (p.cards > 0 ? T.ai_booked_slide : 1) * share;
+    var csl = cpuLv(m, p);
+    if (csl >= 0) { var cs = cfg(pKey(csl, 'cpu_slide'), 1); if (cs !== 1) slideRate *= cs; }
     if (bd > 1.5 && bd < 3.4 && c.speed > 4.5 && m.rng.next() < slideRate * dt) {
       var sx = b.pos.x + b.vel.x * 0.3, sz = b.pos.z + b.vel.z * 0.3;
       if (Math.abs(M.angDiff(p.facing, Math.atan2(sz - p.pos.z, sx - p.pos.x))) < T.ai_slide_face_max * D2R) startSlide(m, p, sx, sz);
@@ -10855,7 +11124,10 @@ window.CONFIG = {
       var dCp = R11.dialV ? R11.dialV(m, p.team, 'commit_person', cfg('ai_commit_person', 1)) : undefined;
       his = typeof dCp === 'number' ? dCp : cfg('ai_commit_person', 1);
     }
-    return cfg('ai_commit_after', 0.5) * T.normal_press_rate / rate * (first ? 1 : 2) * his;
+    var w = cfg('ai_commit_after', 0.5) * T.normal_press_rate / rate * (first ? 1 : 2) * his;
+    var ml = matesLv(m, p);
+    if (ml >= 0) { var mc = cfg(pKey(ml, 'mates_commit'), 1); if (mc !== 1) w *= mc; }
+    return w;
   }
 
   var meetOut = { a: 0, d: 0, px: 0, pz: 0, bx: 0, bz: 0, h: 0 };
@@ -11032,6 +11304,22 @@ window.CONFIG = {
     return base * Math.max(0.15, 1 - block);
   }
 
+  function hisWait(m, p, cl, it) {
+    var w = cfg(pKey(cl, 'press_wait'), 0);
+    if (!(w > 0)) return false;
+    var h = m.human, q = h && h.pid >= 0 ? m.players[h.pid] : null, b = m.ball;
+    if (!q || q.off || q.isGK || q.team === p.team || (q.beatenUntil && m.t < q.beatenUntil)) return false;
+    var r = cfg('p_press_wait_from', 2.5), dx = q.pos.x - b.pos.x, dz = q.pos.z - b.pos.z;
+    if (dx * dx + dz * dz > r * r) return false;
+    var wg = cfg('p_press_wait_goal', 0), gx = m.attackSide(p.team) * P.HALF_L - p.pos.x;
+    if (wg > 0 && gx * gx + p.pos.z * p.pos.z < wg * wg) return false;
+    if (p.hisWaitOn !== p.gotBallAt) { p.hisWaitOn = p.gotBallAt; p.hisWaitT = m.t; }
+    if (m.t - p.hisWaitT >= w - 1e-9) return false;
+    var sl = cfg(pKey(cl, 'press_slow'), 1);
+    if (sl < 1) { it.want = Math.min(it.want, sl); it.sprint = false; }
+    return true;
+  }
+
   function carrier(m, p, dt) {
     var it = p.intent, side = m.attackSide(p.team), lvl = sharp(m, p);
     var think = R11.lv(m, p.team, 'think');
@@ -11040,16 +11328,36 @@ window.CONFIG = {
     var gx = side * P.HALF_L;
     var dir = dribbleDir(m, p, side);
     it.mx = dir.x; it.mz = dir.z; it.want = 1; it.sprint = dir.space > 8 && p.stamina > 0.3;
+    var cl = cpuLv(m, p);
+    if (cl >= 0) { var cc = cfg(pKey(cl, 'cpu_carry'), 1); if (cc < 1) { it.want = cc; it.sprint = false; } }
     if (p.act) { faceKick(m, p); return; }
     if (m.t - (p.gotBallAt || 0) < 0.22) return;
+    if (cl >= 0 && hisWait(m, p, cl, it)) return;
     if (m.t < p.nextThink && press < 0.75) return;
+    if (cl >= 0 && m.t < p.nextThink && p.thinkFrom !== undefined) {
+      var ph = cfg(pKey(cl, 'press_hold'), 0);
+      if (ph > 0 && m.t < p.thinkFrom + ph * (p.nextThink - p.thinkFrom)) return;
+    }
     p.nextThink = m.t + think * (0.8 + m.rng.next() * 0.5);
+    if (cl >= 0) p.thinkFrom = m.t;
 
     var rx = side * p.pos.x, opts = [];
     var chance = xg(m, p, side);
     var longOk = chance > 0.025 && (p.who.ratings.shooting || 50) > 72;
     var shotPress = chance > cfg('ai_shot_press_xg', 0.06) ? press * cfg('ai_shot_press', 0) : 0;
-    if (rx > 10 && (chance > 0.045 || longOk)) opts.push({ k: 'shoot', u: chance * 4.6 * ((p.who.ratings.shooting || 50) / 80) + (rx > 36 ? 0.12 : 0) + shotPress });
+    var xgMin = cl >= 0 ? cfg(pKey(cl, 'shot_xg'), 0.045) : 0.045, shotBonus = cl >= 0 ? cfg(pKey(cl, 'shot_bonus'), 0) : 0;
+    if (cl >= 0 && (xgMin !== 0.045 || shotBonus !== 0)) {
+      var fd0 = cfg(pKey(cl, 'shot_floor_d'), 99), fd1 = Math.max(fd0, cfg(pKey(cl, 'shot_floor_far'), fd0));
+      if (fd0 < 99) {
+        var fgx = gx - p.pos.x, fdd = Math.sqrt(fgx * fgx + p.pos.z * p.pos.z);
+        var ff = fdd <= fd0 ? 1 : fdd >= fd1 ? 0 : (fd1 - fdd) / (fd1 - fd0);
+        if (ff < 1) { xgMin = 0.045 + (xgMin - 0.045) * ff; shotBonus *= ff; }
+      }
+    }
+    if (rx > 10 && (chance > xgMin || longOk)) {
+      var su = chance * 4.6 * ((p.who.ratings.shooting || 50) / 80) + (rx > 36 ? 0.12 : 0) + shotPress;
+      opts.push({ k: 'shoot', u: shotBonus !== 0 ? su + shotBonus : su });
+    }
     var here = value(rx, p.pos.z);
     for (var i = 0; i < m.players.length; i++) {
       var q = m.players[i]; if (q.team !== p.team || q.off || q.id === p.id) continue;
@@ -11088,6 +11396,7 @@ window.CONFIG = {
     if (rx < -26 && press > 0.35) opts.push({ k: 'clear', u: 0.3 + press * 0.55 + (rx < -38 ? 0.15 : 0) + (m.teams[p.team].slots[p.slot].line === 1 ? 0.1 : 0) });
 
     var noise = R11.lv(m, p.team, 'choice_noise'), best = null, bu = -1e9;
+    if (cl >= 0 && press > 0.3) { var pn = cfg(pKey(cl, 'press_noise'), 0); if (pn > 0) noise += pn * M.clamp((press - 0.3) / 0.45, 0, 1); }
     for (i = 0; i < opts.length; i++) { var o = opts[i], uu = o.u + m.rng.gauss() * noise; if (uu > bu) { bu = uu; best = o; } }
     if (!best || best.k === 'dribble') return;
     execute(m, p, best, side);
@@ -12424,6 +12733,7 @@ window.CONFIG = {
     var vh = Math.min(dist / flight, d.long ? 17 : 13), vy = (0.4 - h0) / flight + 0.5 * B.G * flight;
     B.kick(b, dx / dist * vh, vy, dz / dist * vh);
     b.lastTouch = p.id; b.lastTeam = p.team; b.lastKick = { by: p.id, team: p.team, type: 'throw', t: m.t, pass: true, receiver: d.receiver };
+    if (R11.Match.throwHelp) R11.Match.throwHelp(m, p);
     m.lastTeam = p.team;
     restartTaken(m, p);
     m.stats[p.team].passes++;
@@ -12737,6 +13047,8 @@ window.CONFIG = {
     return typeof c === 'object' ? c.value : c;
   }
 
+  function personOn(m) { return !!(m.human && m.human.team >= 0 && !(m.o && m.o.levels)); }
+
   var CHARGE = { pass: 0.55, through: 0.6, lob: 0.75, shoot: 0.95 };
   var KICK_ACTS = { pass: 1, through: 1, lob: 1, cross: 1, shoot: 1, clear: 1 };
   var GK_RELEASE = { gk_throw: 1, gk_roll: 1, gk_kick: 1, gk_drive: 1 };
@@ -12754,6 +13066,7 @@ window.CONFIG = {
       if (kp && kp.act === ka.act && !ka.act.done) kp.act = null;
       h.kickAct = null; h.tapBuf = null; h.slideBuf = null; h.live = null; h.reaim = null;
     }
+    if (cfg('defend_regain_guard', 0) > 0 && personOn(m)) noteRegain(m, h, input);
     choose(m, h, input);
     var r = m.restart;
     if (r && r.type === 'penalty' && r.team !== h.team && input) {
@@ -12770,6 +13083,26 @@ window.CONFIG = {
     p.human = true;
     if (!input) { p.intent.want = 0; return; }
     drive(m, p, h, input, dt);
+  }
+
+  var GUARD_KEYS = ['pass', 'lob', 'shoot'];
+  function noteRegain(m, h, input) {
+    if (m.phase !== 'play') { h.ours = undefined; return; }
+    var o = m.owner >= 0 ? m.players[m.owner] : null;
+    var ours = o ? o.team === h.team : m.ball.lastTeam === h.team;
+    if (ours && h.ours === false) h.regainT = m.t;
+    h.ours = ours;
+    if (ours || !input) return;
+    var g = h.defKeyT || (h.defKeyT = { pass: -99, lob: -99, shoot: -99 });
+    for (var i = 0; i < GUARD_KEYS.length; i++) { var k = input[GUARD_KEYS[i]]; if (k && (k.held || k.pressed)) g[GUARD_KEYS[i]] = m.t; }
+  }
+  function regainGuarded(m, h, k) {
+    var g = cfg('defend_regain_guard', 0), d = h.defKeyT;
+    if (g > 0 && k === 'shoot' && d && h.regainT !== undefined && d.shoot > -99 && h.regainT - d.shoot <= cfg('defend_regain_look', 0.5) + 1e-9) g = Math.max(g, cfg('defend_regain_guard_d', 0));
+    if (!(g > 0) || h.regainT === undefined || m.t - h.regainT >= g - 1e-9 || !d || d[k] === undefined) return false;
+    if (cfg('defend_regain_any', 0) < 0.5 && !(d[k] > -99 && m.t - d[k] <= cfg('defend_regain_look', 0.5) + 1e-9)) return false;
+    h.guardT = m.t;
+    return true;
   }
 
   function switchTarget(m, h, input) {
@@ -12815,10 +13148,12 @@ window.CONFIG = {
     if (input && input.switchPressed) { var s = switchTarget(m, h, input); if (s) setPid(m, h, s.id); return; }
     var cur = h.pid >= 0 ? m.players[h.pid] : null;
     if (!cur || cur.off || cur.team !== h.team || (cur.isGK && keeperInHands(m, h) !== cur)) { var s2 = switchTarget(m, h, null); if (s2) setPid(m, h, s2.id); return; }
-    if (h.autoSwitch !== false && m.phase === 'play' && (!owner || owner.team !== h.team) && m.t - (h.switchT || 0) > 1.2) {
+    var dsw = !!(owner && owner.team !== h.team && input && defendHeld(input) && cfg('defend_switch_on', 0) >= 0.5 && personOn(m));
+    var swWait = dsw ? cfg('defend_switch_wait', 1.2) : 1.2, swFar = dsw ? cfg('defend_switch_far', 16) : 16, swGain = dsw ? cfg('defend_switch_gain', 9) : 9;
+    if (h.autoSwitch !== false && m.phase === 'play' && (!owner || owner.team !== h.team) && m.t - (h.switchT || 0) > swWait) {
       var dc = M.dist2(cur.pos, m.ball.pos);
       var alt = switchTarget(m, h, null);
-      if (alt && dc > 16 && M.dist2(alt.pos, m.ball.pos) < dc - 9) setPid(m, h, alt.id);
+      if (alt && dc > swFar && M.dist2(alt.pos, m.ball.pos) < dc - swGain) setPid(m, h, alt.id);
     }
   }
 
@@ -13051,6 +13386,8 @@ window.CONFIG = {
     var b = m.ball, lead = T.camera_lead, L = P.HALF_L - 6;
     var tx = M.clamp(b.pos.x + b.vel.x * lead, -L, L), tz = M.clamp(b.pos.z + b.vel.z * lead, -P.HALF_W, P.HALF_W);
     if (m.owner >= 0) { var o = m.players[m.owner]; tx = M.clamp(o.pos.x + o.vel.x * lead * 1.5, -L, L); }
+    var gLead = cfg('view_cam_goal_lead', 0);
+    if (gLead) tx = M.clamp(tx + gLead * M.clamp((Math.abs(tx) - 15) / 20, 0, 1) * (tx > 0 ? 1 : tx < 0 ? -1 : 0), -L, L);
     var hs = R11.View && R11.View.camHeight ? +R11.View.camHeight() : 1;
     if (!(hs > 0)) hs = 1;
     cam.cx = tx * T.camera_follow_x; cam.cy = T.camera_height * hs; cam.cz = P.HALF_W + T.camera_back;
@@ -13206,6 +13543,7 @@ window.CONFIG = {
       var k = KEYS4[i], key = input[k];
       if (!key) continue;
       if (k === 'through' && noThrough) continue;
+      if (key.pressed && !h.charge && regainGuarded(m, h, k)) continue;
       if (key.pressed && !h.charge) h.charge = { type: k, t0: m.t, power: 0, curve: false, ready: false, act: null, up: false };
       c = h.charge;
       if (!c || c.type !== k) continue;
@@ -13288,7 +13626,7 @@ window.CONFIG = {
     var L = h.live || (h.live = { space: { x: 0, z: 0, ux: 0, uz: 0, min: 0, max: 0, inset: 1 } });
     L.pid = p.id; L.key = k; L.t0 = t0; L.act = mine ? p.act : null; L.q = mine ? null : p.queued;
     L.kind = mine && p.act ? p.act.type : (p.queued ? p.queued.type : k); L.cock = !!mine && (k === 'lob' || k === 'shoot');
-    L.up = false; L.hold = M.clamp((m.t - t0) / CHARGE[k], 0, 1); L.data = data; L.ms0 = L.act ? L.act.moveScale : undefined; L.seen = m.t;
+    L.up = false; L.free = false; L.hold = M.clamp((m.t - t0) / CHARGE[k], 0, 1); L.data = data; L.ms0 = L.act ? L.act.moveScale : undefined; L.seen = m.t;
     L.space.on = kSpace.on; L.space.x = kSpace.x; L.space.z = kSpace.z; L.space.ux = kSpace.ux; L.space.uz = kSpace.uz;
     L.space.min = kSpace.min; L.space.max = kSpace.max; L.space.inset = kSpace.inset;
     if (!L.act && !L.q) h.live = null;
@@ -13312,11 +13650,21 @@ window.CONFIG = {
       liveData(m, p, L, onAct ? a.data : L.q, input, onAct ? a : null);
     }
     if (!onAct || !L.cock) return;
-    if (!L.up && m.owner === p.id && (a.cocked || a.t >= cfg('kick_cock_share', 0.6) * a.hit)) {
+    if (!L.free && L.kind === 'shoot' && personOn(m) && (m.t - L.t0 >= cfg('shot_hold_max', 99) - 1e-9 || oppNear(m, p, m.ball.pos, cfg('shot_hold_free', -1)))) L.free = true;
+    if (!L.up && !L.free && m.owner === p.id && (a.cocked || a.t >= cfg('kick_cock_share', 0.6) * a.hit)) {
       a.delay = dt; a.moveScale = cfg('kick_cock_move', 0.9);
       if (!a.cocked) { a.cocked = true; L.cockT = m.t; }
       if (m.t - L.cockT > cfg('kick_cock_relax_after', 0.12)) a.t = Math.max(cfg('kick_cock_low', 0.1) * a.hit, a.t - cfg('kick_cock_relax_rate', 1) * dt);
     } else if (a.cocked) { a.cocked = false; a.moveScale = L.ms0; }
+  }
+  function oppNear(m, p, pt, r) {
+    if (!(r >= 0)) return false;
+    for (var i = 0; i < m.players.length; i++) {
+      var o = m.players[i]; if (o.team === p.team || o.off) continue;
+      var dx = o.pos.x - pt.x, dz = o.pos.z - pt.z;
+      if (dx * dx + dz * dz <= r * r) return true;
+    }
+    return false;
   }
   function liveData(m, p, L, d, input, a) {
     var hp = L.hold;
@@ -13399,6 +13747,7 @@ window.CONFIG = {
     } else if (k === 'pass') {
       dir.firm = true;
       q = receiverFor(m, p, dir, 40, false);
+      if (!q && cfg('pass_pick_any', 0) > 0) q = receiverFor(m, p, dir, 40, false, undefined, false, cfg('pass_pick_any', 0));
       if (q) data = { receiver: q.id, target: meet(m, q, 'pass', power), assist: true, hold: power };
       else {
         var sd = M.lerp(T.pass_space_min, T.pass_space_max, power);
@@ -13423,18 +13772,21 @@ window.CONFIG = {
       }
     } else if (k === 'lob') {
       var rx = side * p.pos.x, wide = Math.abs(p.pos.z) > 13 && rx > 22, al = M.len2(input.mx, input.mz);
-      if (wide && al > 0.25 && (side * input.mx / al < -T.cross_arrow_back || input.mz / al * (p.pos.z > 0 ? 1 : -1) > T.cross_arrow_out)) wide = false;
+      var outCross = cfg('cross_out_is_cross', 0) >= 0.5;
+      if (wide && al > 0.25 && (side * input.mx / al < -T.cross_arrow_back || (!outCross && input.mz / al * (p.pos.z > 0 ? 1 : -1) > T.cross_arrow_out))) wide = false;
       if (wide) {
         var far2 = M.len2(input.mx, input.mz) > 0.25 ? (input.mz * (p.pos.z > 0 ? -1 : 1) > 0 ? 1 : 0) : 0.5;
         var tz = (p.pos.z > 0 ? 1 : -1) * M.lerp(3, -5, far2);
         data = { target: { x: side * (P.HALF_L - M.lerp(T.cross_depth_min, T.cross_depth_max, power)), z: tz }, curl: (p.pos.z > 0 ? 1 : -1) * side * 3, cross: true, receiver: -1, assist: true, hold: power };
-        var rq = cfg('cross_to_runner', 1) >= 0.5 ? crossRunner(m, p, side, data.target) : null;
+        var toRunner = cfg('cross_to_runner', 1) >= 0.5, rq = toRunner ? crossRunner(m, p, side, data.target) : null;
+        if (!rq && toRunner && cfg('cross_runner_any_reach', 0) > 0) rq = crossRunner(m, p, side, data.target, cfg('cross_runner_any_reach', 0));
         if (rq) { data.receiver = rq.id; var mp = meet(m, rq, 'cross', power); data.target = { x: mp.x, z: mp.z }; }
         else if (far2 === 0.5 && cfg('cross_rest_far', 0) >= 0.5) data.target.z = (p.pos.z > 0 ? 1 : -1) * M.lerp(3, -5, 1);
         k = 'cross';
       } else {
         dir.off = true;
         q = receiverFor(m, p, dir, 60, false, T.loft_pick_min, true);
+        if (!q && cfg('pass_pick_any', 0) > 0) q = receiverFor(m, p, dir, 60, false, T.loft_pick_min, true, cfg('pass_pick_any', 0));
         if (q) data = { receiver: q.id, target: meet(m, q, 'lob', power), assist: true, hold: power };
         else {
           var ld = M.lerp(18, 45, power);
@@ -13448,8 +13800,9 @@ window.CONFIG = {
   }
 
   var crossPt = { x: 0, z: 0 };
-  function crossRunner(m, p, side, zone) {
-    var b = m.ball, d0 = M.dist2(b.pos, zone), fl = M.clamp(0.95 + d0 * 0.026, 1.05, 1.75), best = null, bd = cfg('cross_runner_reach', 10);
+  function crossRunner(m, p, side, zone, reach) {
+    var lim = reach === undefined ? cfg('cross_runner_reach', 10) : reach;
+    var b = m.ball, d0 = M.dist2(b.pos, zone), fl = M.clamp(0.95 + d0 * 0.026, 1.05, 1.75), best = null, bd = lim;
     var line = R11.Rules.secondLastX(m, 1 - p.team, side), bxr = side * b.pos.x, offOn = m.o.offside !== false;
     var pref = cfg('cross_runner_ahead', 1) >= 0.5, margin = cfg('cross_runner_margin', 0.1), bestA = false;
     for (var i = 0; i < m.players.length; i++) {
@@ -13458,7 +13811,7 @@ window.CONFIG = {
       if (!P.inBox(side, q.pos) && !P.inBox(side, crossPt)) continue;
       if (offOn && offsideNow(m, q, side, line, bxr)) continue;
       var d = M.dist2(crossPt, zone);
-      if (d >= cfg('cross_runner_reach', 10)) continue;
+      if (d >= lim) continue;
       var ah = pref && aheadTo(m, q, side, crossPt, margin);
       if ((ah && !bestA) || (ah === bestA && d < bd)) { bd = d; best = q; bestA = ah; }
     }
@@ -13568,7 +13921,8 @@ window.CONFIG = {
     var it = p.intent, b = m.ball, c = m.owner >= 0 ? m.players[m.owner] : null;
     var gkh = oppKeeperHolding(m, p);
     var busy = !!gkh || p.act && (p.act.type === 'tackle' || p.act.type === 'slide');
-    if (!busy && input.pass && input.pass.held && c && c.team !== p.team) {
+    var assistOn = cfg('defend_assist_on', 0) >= 0.5 && personOn(m);
+    if (!assistOn && !busy && input.pass && input.pass.held && c && c.team !== p.team) {
       var side = m.attackSide(p.team), gx = -side * P.HALF_L, dist = M.dist2(p.pos, c.pos);
       if (-side * (p.pos.x - c.pos.x) > 0.4) {
         if (rest) {
@@ -13591,10 +13945,59 @@ window.CONFIG = {
       else slideKept(m, p, h, input);
     }
     m.teams[p.team].brain.humanPress = input.shoot && input.shoot.held ? m.t : 0;
+    if (assistOn && !defendAssist(m, p, h, input, dt, rest, c, gkh) && cfg('defend_assist_loose', 0) >= 0.5) defendLoose(m, p, h, input, rest);
     var w = input.through;
     if (w && w.pressed) { h.keeperCallT = m.t; h.wKeep = p.id; }
     h.keeperRush = w && w.held ? m.t : 0;
     if (!(w && w.held)) h.wKeep = -1;
+  }
+
+  var asSpot = { x: 0, z: 0 };
+  function defendHeld(input) { return !!((input.shoot && input.shoot.held) || (input.pass && input.pass.held)); }
+  function assistArrows(input, rest, dx, dz) {
+    if (rest) return true;
+    var ml = M.len2(input.mx, input.mz), d = Math.sqrt(dx * dx + dz * dz);
+    if (ml <= 0.2 || d < 0.3) return true;
+    return (input.mx * dx + input.mz * dz) / (ml * d) >= Math.cos(cfg('defend_assist_cone', 70) * D2R);
+  }
+  function defendAssist(m, p, h, input, dt, rest, c, gkh) {
+    if (!defendHeld(input) || !c || c.team === p.team || gkh || p.act || m.phase !== 'play') { h.asWin = 0; return false; }
+    var cx = c.pos.x - p.pos.x, cz = c.pos.z - p.pos.z;
+    if (cx * cx + cz * cz > Math.pow(cfg('defend_assist_range', 25), 2) || !assistArrows(input, rest, cx, cz)) { h.asWin = 0; return false; }
+    var it = p.intent, b = m.ball;
+    ballSpot(m, cfg('defend_assist_lead', 0.2), asSpot);
+    var gx = asSpot.x - p.pos.x, gz = asSpot.z - p.pos.z, gl = Math.sqrt(gx * gx + gz * gz) || 1;
+    var close = cfg('defend_assist_close', 7.5) * M.clamp((gl - cfg('defend_assist_gap', 0.95)) / 0.8, 0, 1);
+    steerV(p, c.vel.x + gx / gl * close, c.vel.z + gz / gl * close, gl > cfg('defend_assist_sprint_from', 2.5) && p.stamina > 0.12);
+    it.jockey = false; it.face = true; it.faceX = b.pos.x - p.pos.x; it.faceZ = b.pos.z - p.pos.z;
+    if (gl > cfg('defend_assist_boost_from', 3) && p.speed < cfg('defend_assist_boost_speed', 5)) p.boostK = cfg('defend_assist_boost', 1.5);
+    if (h.asC !== c.id || h.asG !== c.gotBallAt) { h.asC = c.id; h.asG = c.gotBallAt; h.asWin = 0; }
+    var L = tapLook(m, p), own = -m.attackSide(p.team);
+    var sideMax = P.inBox(own, b.pos) ? cfg('defend_assist_box_side', cfg('tackle_press_side_max', 120)) : cfg('tackle_press_side_max', 120);
+    if (L.d <= cfg('tackle_assist_reach', 2.2) && L.clear && L.bear <= sideMax) {
+      h.asWin = (h.asWin || 0) + dt;
+      if (h.asWin >= cfg('defend_assist_wait', 0.1) - 1e-9 && tapFree(m, p)) { h.asWin = 0; startTackle(m, p, true); }
+    } else h.asWin = 0;
+    return true;
+  }
+  function defendLoose(m, p, h, input, rest) {
+    var b = m.ball;
+    if (!defendHeld(input) || m.owner >= 0 || b.lastTeam === p.team || p.act || m.phase !== 'play' || b.pos.y > 2.5) return false;
+    if (!assistArrows(input, rest, b.pos.x - p.pos.x, b.pos.z - p.pos.z)) return false;
+    R11.Match.intercept(m, p, 0.9, icpt);
+    var best = 1e9, bx = 0, bz = 0, lk = b.lastKick;
+    for (var i = 0; i < m.players.length; i++) {
+      var o = m.players[i]; if (o.team === p.team || o.off) continue;
+      if (lk && lk.by === o.id && m.t - lk.t < 0.6) continue;
+      R11.Match.intercept(m, o, o.isGK ? 2.4 : 0.9, icpt2);
+      if (icpt2.t < best) { best = icpt2.t; bx = icpt2.x; bz = icpt2.z; }
+    }
+    var it = p.intent;
+    if (icpt.t <= best + cfg('defend_assist_loose_margin', 0.3)) { looseRun(m, p, it); return true; }
+    var ex = bx - p.pos.x, ez = bz - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
+    if (el > 0.3) { it.mx = ex / el; it.mz = ez / el; it.want = M.clamp(el / 3, 0.3, 1); it.sprint = el > 3 && p.stamina > 0.12; } else it.want = 0;
+    it.jockey = false; it.face = true; it.faceX = b.pos.x - p.pos.x; it.faceZ = b.pos.z - p.pos.z;
+    return true;
   }
 
   var slO = { x: 0, z: 0, d: 0, t: 0, ok: false };
@@ -13712,6 +14115,7 @@ window.CONFIG = {
     else if (it.want < 0.01) { it.face = true; it.faceX = dir.x; it.faceZ = dir.z; }
     for (var i = 0; i < KEYS4.length; i++) {
       var k = KEYS4[i], key = input[k]; if (!key) continue;
+      if (key.pressed && !h.charge && regainGuarded(m, h, k)) continue;
       if (key.pressed && !h.charge) h.charge = { type: k, t0: m.t, power: 0, curve: false, ready: false, act: null };
       var c = h.charge;
       if (!c || c.type !== k) continue;
@@ -14051,7 +14455,7 @@ window.CONFIG = {
       else { b.vel.x = b.vel.y = b.vel.z = 0; }
       if (m.fall) cushionStep(m);
       if (m.owner < 0) {
-        if (m.phase !== 'goal') { bodyBlocks(m); looseBall(m); }
+        if (m.phase !== 'goal') { bodyBlocks(m, dt); looseBall(m); }
       } else {
         m.players[m.owner].lastBall = m.t;
       }
@@ -14218,18 +14622,84 @@ window.CONFIG = {
   }
   function reactTime(p, lk) { return !lk.shot && facesKick(p, lk) ? T.kick_react_facing : T.kick_react_time; }
 
-  function easyHelp(m, p, t) {
-    var h = m.human, other = 1 - p.team;
-    if (t !== 'pass' || !h || !(h.team >= 0) || p.team !== h.team || !p.human || cfgM('p_easy_pass_on', 0) < 0.5) return false;
-    return R11.dialS(m, other) >= 0 && R11.levelOf(m, other) === 0;
+  var LV_KEYS = {};
+  function lvKey(lv, name) {
+    var k = LV_KEYS[name] || (LV_KEYS[name] = ['p_easy_' + name, 'p_normal_' + name, 'p_hard_' + name]);
+    return k[lv] || k[0];
   }
-  function easyFor(m, p, lk) { return !!(lk && lk.easy && p.team !== lk.team && !p.isGK && m.ball.lastTouch === lk.by); }
-  function easyNear(m, p, lk) {
-    if (!easyFor(m, p, lk) || m.t - lk.t >= cfgM('p_easy_pass_react', 0.16)) return false;
-    var r = cfgM('p_easy_pass_near', 0), dx = p.pos.x - lk.from.x, dz = p.pos.z - lk.from.z;
+  function personLv(m) {
+    var h = m.human;
+    if (!h || !(h.team >= 0)) return -1;
+    var other = 1 - h.team;
+    return R11.dialS(m, other) >= 0 ? R11.levelOf(m, other) : -1;
+  }
+  function helpLvOf(v) { return v === 1 || v === 2 ? v : 0; }
+  function passHelpLv(m, p, t) {
+    var h = m.human;
+    if ((t !== 'pass' && t !== 'through') || !h || !(h.team >= 0) || p.team !== h.team || !p.human) return -1;
+    var lv = personLv(m);
+    if (lv < 0 || cfgM(lvKey(lv, 'pass_on'), 0) < 0.5) return -1;
+    return t === 'pass' || cfgM(lvKey(lv, 'through_help'), 0) >= 0.5 ? lv : -1;
+  }
+  function throwHelp(m, p) {
+    var h = m.human, lk = m.ball.lastKick;
+    if (!lk || !h || !(h.team >= 0) || p.team !== h.team || !p.human) return;
+    var lv = personLv(m);
+    if (lv < 0 || cfgM(lvKey(lv, 'pass_on'), 0) < 0.5 || cfgM(lvKey(lv, 'throw_help'), 0) < 0.5) return;
+    lk.helpOn = true; lk.helpLv = lv; lk.helpFrom = { x: m.ball.pos.x, z: m.ball.pos.z };
+  }
+  function loftHelpLv(m, p, t) {
+    var h = m.human;
+    if ((t !== 'lob' && t !== 'cross') || !h || !(h.team >= 0) || p.team !== h.team || !p.human) return -1;
+    var lv = personLv(m);
+    return lv >= 0 && cfgM(lvKey(lv, 'loft_near'), 0) > 0 ? lv : -1;
+  }
+  function loftOver(m, p, lk) {
+    if (!lk || !(lk.loftHelp >= 0) || p.team === lk.team || p.isGK || m.ball.lastTouch !== lk.by) return false;
+    if (m.t - lk.t >= cfgM(lvKey(lk.loftHelp, 'loft_react'), 0)) return false;
+    var r = cfgM(lvKey(lk.loftHelp, 'loft_near'), 0), dx = p.pos.x - lk.from.x, dz = p.pos.z - lk.from.z;
     return dx * dx + dz * dz < r * r;
   }
-  function easySlow(m, p, lk) { return easyFor(m, p, lk) && m.t - lk.t < cfgM('p_easy_pass_react', 0.16); }
+  function passCfg(lk, name, d) { return cfgM(lvKey(helpLvOf(lk.helpLv), name), d); }
+  function easyFor(m, p, lk) { return !!(lk && (lk.easy || lk.helpOn) && p.team !== lk.team && !p.isGK && m.ball.lastTouch === lk.by); }
+  function easyNear(m, p, lk) {
+    if (!easyFor(m, p, lk) || m.t - lk.t >= passCfg(lk, 'pass_react', 0.16)) return false;
+    var o = lk.helpFrom || lk.from;
+    var r = passCfg(lk, 'pass_near', 0), dx = p.pos.x - o.x, dz = p.pos.z - o.z;
+    return dx * dx + dz * dz < r * r;
+  }
+  function easySlow(m, p, lk) { return easyFor(m, p, lk) && m.t - lk.t < passCfg(lk, 'pass_react', 0.16); }
+
+  function shotHelpLv(m, p, t, d) {
+    var h = m.human;
+    if (!h || !(h.team >= 0) || p.team !== h.team || !(t === 'shoot' || (t === 'header' && d.shot)) || d.setPiece) return -1;
+    return personLv(m);
+  }
+  function shotFor(m, p, lk) { return !!(lk && lk.shotHelp >= 0 && p.team !== lk.team && !p.isGK && m.ball.lastTouch === lk.by); }
+  function shotCfg(lk, name, d) { return cfgM(lvKey(helpLvOf(lk.shotHelp), name), d); }
+  function shotBodyR(lk, y) {
+    var r = shotCfg(lk, 'shot_body', 0.42);
+    if (y >= POKE_H) r = Math.max(r, cfgM('p_shot_body_torso', 0.42));
+    return Math.min(r, 0.42);
+  }
+  var segA = { x: 0, z: 0 }, segO = { t: 0, x: 0, z: 0, d: 0 };
+  function shotPast(b, p, dt, r) {
+    if (!(r < 0.42)) return false;
+    var s = dt > 0 ? dt : 1 / 60;
+    segA.x = b.pos.x - b.vel.x * s; segA.z = b.pos.z - b.vel.z * s;
+    M.segDist(p.pos, segA, b.pos, segO);
+    return segO.d > r;
+  }
+  function personFactor(m, team, name) {
+    if (!m.human || team !== m.human.team) return 1;
+    var lv = personLv(m);
+    return lv >= 0 ? cfgM(lvKey(lv, name), 1) : 1;
+  }
+  function personVal(m, team, name, d) {
+    if (!m.human || team !== m.human.team) return d;
+    var lv = personLv(m);
+    return lv >= 0 ? cfgM(lvKey(lv, name), d) : d;
+  }
 
   function takeReach(m, p, dx, dz, d) {
     var h = m.human;
@@ -14264,7 +14734,9 @@ window.CONFIG = {
         var hs = Math.sqrt(b.vel.x * b.vel.x + b.vel.z * b.vel.z);
         if (hs > 5 && b.vel.x * (p.pos.x - b.pos.x) + b.vel.z * (p.pos.z - b.pos.z) < 0.5 * hs * d) continue;
       }
-      if (easyFor(m, p, b.lastKick) && (easySlow(m, p, b.lastKick) || d > cfgM('p_easy_pass_reach', 0.82))) continue;
+      if (easyFor(m, p, b.lastKick) && (easySlow(m, p, b.lastKick) || d > passCfg(b.lastKick, 'pass_reach', 0.82))) continue;
+      if (shotFor(m, p, b.lastKick) && m.t - b.lastKick.t < shotCfg(b.lastKick, 'shot_react', 0)) continue;
+      if (loftOver(m, p, b.lastKick)) continue;
       var hOK = bh < CTRL_FOOT_H || (bh < CTRL_CHEST_H && B.speed3(b) < 16) || (p.isGK && R11.Keeper.mayHandle(m, p) && bh < 2.55);
       if (!hOK) continue;
       if (d > reach) continue;
@@ -14373,7 +14845,12 @@ window.CONFIG = {
     b.lastTouch = p.id; b.lastTeam = p.team; p.lastBall = m.t;
     var pass = t === 'pass' || t === 'through' || t === 'lob' || t === 'cross' || (t === 'header' && !d.shot);
     b.lastKick = { by: p.id, team: p.team, type: t, t: m.t, from: { x: b.pos.x, z: b.pos.z }, pass: pass, shot: t === 'shoot' || !!d.shot, receiver: d.receiver, sweet: !!k.sweet };
-    if (easyHelp(m, p, t)) b.lastKick.easy = true;
+    var hl = passHelpLv(m, p, t);
+    if (hl >= 0) { if (t === 'pass') b.lastKick.easy = true; else b.lastKick.helpOn = true; b.lastKick.helpLv = hl; }
+    var sl = shotHelpLv(m, p, t, d);
+    if (sl >= 0) b.lastKick.shotHelp = sl;
+    var fl = loftHelpLv(m, p, t);
+    if (fl >= 0) b.lastKick.loftHelp = fl;
     m.lastTeam = p.team; m.possession = p.team;
     if (pass) { m.stats[p.team].passes++; p.stats.passes++; }
     R11.Rules.onKick(m, p, t, d);
@@ -14438,6 +14915,8 @@ window.CONFIG = {
     var bl = PL.ballLocal(c, m.ball), exposed = bl.d > 1.05 || Math.abs(bl.s) > 0.7 ? cfgM('duel_exposed', 0.05) : 0;
     var lv = R11.levelOf(m, p.team), dl = R11.dialV ? R11.dialV(m, p.team, 'duel_win', cfgM('hard_duel_win', 1.05)) : undefined;
     var level = typeof dl === 'number' ? dl : cfgM(LEVEL_PRE[lv] + 'duel_win', DUEL_LV[lv]);
+    var pf = personFactor(m, p.team, 'person_duel');
+    if (pf !== 1) level *= pf;
     out.win = M.clamp((out.share + angle + timing + exposed) * level, cfgM('duel_min', 0.12), cfgM('duel_max', 0.82));
     return out;
   }
@@ -14462,6 +14941,8 @@ window.CONFIG = {
     m.stats[p.team].tackles++; p.stats.tackles++;
     var def = (p.who.ratings.defending || 50) / 99, drb = carrier ? (carrier.who.ratings.dribbling || 60) / 99 : 0.4;
     var reach = T.tackle_radius + (pd.assist ? cfgM('tackle_assist_extra', 0.25) : 0);
+    var hisCh = !!(pd.person && pd.assist), pr = hisCh ? personVal(m, p.team, 'person_reach', 0) : 0;
+    if (pr > 0) reach += pr;
     if (bd < reach && b.pos.y < 0.6) {
       var win, side = null;
       if (carrier) {
@@ -14484,7 +14965,9 @@ window.CONFIG = {
       if (m.rng.next() < win) {
         loseOwner(m);
         if (carrier) carrier.beatenUntil = m.t + T.tackle_beaten_time;
-        if (m.rng.next() < (carrier && goalSide(m, p, carrier) ? T.tackle_clean_goalside : T.tackle_clean)) {
+        var clean = carrier && goalSide(m, p, carrier) ? T.tackle_clean_goalside : T.tackle_clean;
+        if (pd.person && carrier) { var pcl = personVal(m, p.team, 'person_clean', -1); if (pcl >= 0) clean = pcl; }
+        if (m.rng.next() < clean) {
           b.pos.x = p.pos.x + Math.cos(p.facing) * 0.5; b.pos.z = p.pos.z + Math.sin(p.facing) * 0.5; b.vel.x = b.vel.z = 0;
           b.lastTouch = p.id; b.lastTeam = p.team; p.lastBall = m.t;
           setOwner(m, p);
@@ -14541,6 +15024,8 @@ window.CONFIG = {
       if ((dx * Math.cos(q.facing) + dz * Math.sin(q.facing)) / d < cosF) continue;
       var def = (q.who.ratings.defending || 50) / 99;
       var rate = T.poke_rate * def / (def + drb) * R11.lvCapped(m, q.team, 'press_rate') / T.normal_press_rate;
+      var pp = personFactor(m, q.team, 'person_poke');
+      if (pp !== 1) rate *= pp;
       if (m.rng.next() >= rate * dt) continue;
       var a = PL.startAction(q, 'tackle', { poke: true, moveScale: 0.3 });
       a.hit = T.poke_hit; a.dur = Math.max(T.poke_dur, T.poke_hit + 0.05);
@@ -14582,7 +15067,7 @@ window.CONFIG = {
     }
   }
 
-  function bodyBlocks(m) {
+  function bodyBlocks(m, dt) {
     var b = m.ball, sp = B.speed3(b);
     if (sp < 7 || b.pos.y > 2.0) return;
     var lk = b.lastKick, legReach = T.leg_block_reach;
@@ -14607,7 +15092,9 @@ window.CONFIG = {
         if (m.rng.next() >= Math.min(1, T.leg_block_chance * (p.who.ratings.defending || 50) / 70 * lvl)) continue;
         leg = true;
       }
-      if (easyFor(m, p, lk) && (easyNear(m, p, lk) || d > cfgM('p_easy_pass_body', 0.42))) continue;
+      if (easyFor(m, p, lk) && (easyNear(m, p, lk) || d > passCfg(lk, 'pass_body', 0.42))) continue;
+      if (loftOver(m, p, lk)) continue;
+      if (shotFor(m, p, lk) && shotPast(b, p, dt, shotBodyR(lk, b.pos.y))) continue;
       var shotBlock = b.lastKick && b.lastKick.shot;
       if (shotBlock && m.rng.next() < 0.45) {
         var sp0 = Math.sqrt(b.vel.x * b.vel.x + b.vel.z * b.vel.z), ang = Math.atan2(b.vel.z, b.vel.x) + (m.rng.next() < 0.5 ? -1 : 1) * m.rng.range(0.5, 1.1);
@@ -14677,7 +15164,7 @@ window.CONFIG = {
   R11.Match = {
     create: create, step: step, event: event, timeScale: timeScale,
     setOwner: setOwner, loseOwner: loseOwner, intercept: intercept, samples: samples, nearestOpp: nearestOpp,
-    contact: contact, ballSpotAt: ballSpotAt, duelOdds: duelOdds, duelParts: duelParts,
+    contact: contact, ballSpotAt: ballSpotAt, duelOdds: duelOdds, duelParts: duelParts, throwHelp: throwHelp,
   };
 })(window.R11 = window.R11 || {});
 ;
@@ -17103,7 +17590,7 @@ window.CONFIG = {
       sup.position.set(side * (P.HALF_L + (bd + td) / 2), P.GOAL_H / 2, z); sup.rotation.z = side * Math.atan2(bd - td, P.GOAL_H); grp.add(sup);
     }
     var roof = new THREE.Mesh(new THREE.PlaneGeometry(td, P.GOAL_W), netMat(td * 2, P.GOAL_W * 2));
-    roof.rotation.x = -Math.PI / 2; roof.rotation.z = Math.PI / 2; roof.position.set(side * (P.HALF_L + td / 2), P.GOAL_H, 0); grp.add(roof);
+    roof.rotation.x = -Math.PI / 2; roof.position.set(side * (P.HALF_L + td / 2), P.GOAL_H, 0); grp.add(roof);
     return { side: side, geo: backGeo, base: base, cols: cols, rows: rows, hit: null };
   }
 
@@ -19515,6 +20002,8 @@ window.CONFIG = {
     emb_both: { len: 1.0, keys: [K(0, E2A), K(0.5, E2B), K(1.0, E2A)] },
     emb_mate: { len: 0.8, keys: [K(0, E3A), K(0.4, E3B), K(0.8, E3A)] },
     hug_front: { len: 1.0, keys: [K(0, E4A), K(0.5, E4B), K(1.0, E4A)] },
+    emb_run_mate: { len: 1.0, keys: [K(0, { armL: EMB_LO }), K(1.0, { armL: EMB_LO })] },
+    emb_run_scorer: { len: 1.0, keys: [K(0, { armL: EMB_HI }), K(1.0, { armL: EMB_HI })] },
   };
   var SCORER = ['fist_pumps', 'aeroplane', 'sky_and_badge', 'come_on', 'kneel_roar', 'jump_punch', 'dance'];
   var MATES = ['clap', 'high_five', 'hug_sway', 'jump_fists'];
@@ -19622,6 +20111,7 @@ window.CONFIG = {
     MASK.celRun[I.spine] = 0.75; MASK.celRun[I.spine1] = 0.85; MASK.celRun[I.chest] = 0.9; MASK.celRun[I.neck] = 0.9; MASK.celRun[I.head] = 0.9;
     MASK.celRun[I.upperArmL] = MASK.celRun[I.upperArmR] = 0.85; MASK.celRun[I.forearmL] = MASK.celRun[I.forearmR] = 0.9;
     MASK.armRonly = mask(['clavicleR', 'upperArmR', 'forearmR', 'handR']);
+    MASK.armLonly = mask(['clavicleL', 'upperArmL', 'forearmL', 'handL']);
     MASK.celStand = mask(upper); MASK.celStand[I.spine] = 0.9; MASK.celStand[I.spine1] = 0.95;
     MASK.talk = mask(['spine', 'spine1', 'chest', 'neck', 'head', 'clavicleL', 'upperArmL', 'forearmL', 'handL']); MASK.talk[I.spine] = 0.6; MASK.talk[I.spine1] = 0.8;
     MASK.arms = mask(['clavicleL', 'upperArmL', 'forearmL', 'handL', 'clavicleR', 'upperArmR', 'forearmR', 'handR']);
@@ -20165,7 +20655,7 @@ window.CONFIG = {
 
   var RCEL = { full: 0, ground: true, flat: 0, rest: 0, air: 0, kind: '' };
   var _cA = null, _cB = null, _cC = null;
-  function newCel() { return { on: false, w: 0, t: 0, role: '', own: false, rank: 0, stand: false, s: 0, standT: 0, standMove: '', near: 99, busyT: -9, pick: 0, move: '', hl: 0, hr: 0, hg: 0, hx: 0, hz: 0 }; }
+  function newCel() { return { on: false, w: 0, t: 0, role: '', own: false, rank: 0, stand: false, s: 0, standT: 0, standMove: '', near: 99, busyT: -9, pick: 0, move: '', hl: 0, hr: 0, hg: 0, hx: 0, hz: 0, hls: 0, hrs: 0 }; }
   function celSample(mv, side, t, out) {
     if (mv.clip) { var L = mv.clip.len || 1, tc = ((t % L) + L) % L; sampleClip(mv.clip, tc, out); return tc; }
     var tt = mv.intro > 0 ? (t < mv.intro ? t : mv.intro + (t - mv.intro) % (mv.len - mv.intro)) : ((t % mv.len) + mv.len) % mv.len;
@@ -20183,7 +20673,7 @@ window.CONFIG = {
       if (!S.on || S.role !== role) {
         S.on = true; S.role = role; S.t = 0; S.w = 0; S.own = !!(C && C.own); S.rank = C ? C.rank || 0 : 0; S.busyT = -9;
         S.stand = speed < 1.0; S.s = S.stand ? 1 : 0; S.standT = 0; S.standMove = '';
-        S.pick = Math.max(0, Math.round((C ? C.pick : st.celebPick) || 0)); S.hl = S.hr = S.hg = 0;
+        S.pick = Math.max(0, Math.round((C ? C.pick : st.celebPick) || 0)); S.hl = S.hr = S.hg = 0; S.hls = S.hrs = 0;
       }
       S.w = Math.min(1, S.w + dt / fade);
       S.near = C ? C.near : 0;
@@ -20229,13 +20719,31 @@ window.CONFIG = {
     var rm = CCEL[runMv], sm = CCEL[standMv] || rm;
     var wr = w * runW * (1 - S.s), ws = w * standW * S.s;
     var ke = 1 - Math.exp(-dt * 6), hugW = 0;
-    if (S.role === 'scorer') { S.hl += (((C && C.hugL) || 0) - S.hl) * ke; S.hr += (((C && C.hugR) || 0) - S.hr) * ke; hugW = Math.max(S.hl, S.hr); }
+    if (S.role === 'scorer') {
+      S.hl += (((C && C.hugL) || 0) - S.hl) * ke; S.hr += (((C && C.hugR) || 0) - S.hr) * ke; hugW = Math.max(S.hl, S.hr);
+      S.hls = (S.hls || 0) + (((C && C.hugLs) || 0) - (S.hls || 0)) * ke; S.hrs = (S.hrs || 0) + (((C && C.hugRs) || 0) - (S.hrs || 0)) * ke;
+    }
     else if (S.role === 'mate' && !S.own) { S.hg += (((C && C.hug) || 0) - S.hg) * ke; hugW = S.hg; if (C && C.hug > 0) { S.hx = C.hugX; S.hz = C.hugZ; } }
     hugW *= ws;
+    var hugRun = 0, hrK = tv('celeb_hug_run', 0), wrMove = wr;
+    if (hrK > 0 && S.role === 'mate' && !S.own && wr > 0.005 && S.hg > 0.005) {
+      var sideR = smoothstep(0.35, 0.75, Math.abs(S.hx)), k1 = Math.min(1, hrK);
+      hugRun = wr * S.hg * sideR * k1;
+      wrMove = wr * (1 - S.hg * (1 - sideR) * smoothstep(-0.2, 0.4, S.hz) * k1);
+    }
     if (wr > 0.005) {
-      celSample(rm, side, S.t + off * rm.len, _cA); blendPose(out, out, _cA, wr, MASK.celRun);
+      if (wrMove > 0.005) { celSample(rm, side, S.t + off * rm.len, _cA); blendPose(out, out, _cA, wrMove, MASK.celRun); }
       qrot(out.q, I.hips * 4, 0, 1, 0, _tmp3, 0);
       pitchBone(out, I.spine, -Math.atan2(_tmp3[2], _tmp3[1]) * wr);
+    }
+    if (hugRun > 0.005) {
+      celSample(CCEL.emb_run_mate, S.hx >= 0 ? 'R' : 'L', 0, _cA);
+      blendPose(out, out, _cA, hugRun, S.hx >= 0 ? MASK.armLonly : MASK.armRonly);
+    }
+    if (hrK > 0 && S.role === 'scorer' && wr > 0.005 && Math.max(S.hls, S.hrs) > 0.005) {
+      var k2 = Math.min(1, hrK);
+      if (S.hls > 0.005) { celSample(CCEL.emb_run_scorer, 'R', 0, _cA); blendPose(out, out, _cA, wr * S.hls * k2, MASK.armLonly); }
+      if (S.hrs > 0.005) { celSample(CCEL.emb_run_scorer, 'L', 0, _cA); blendPose(out, out, _cA, wr * S.hrs * k2, MASK.armRonly); }
     }
     if (ws > 0.005) {
       var tt = celSample(sm, side, same ? S.t + off * sm.len : clock + (sm.full || sm.intro ? 0 : off * sm.len), _cB);
@@ -22081,7 +22589,12 @@ window.CONFIG = {
     if (renderer && o.level && o.level !== was) { guard.step = 0; applyLevel(); resizeNow(); }
   };
   V.level = function () { return settings.level + (post && post.active ? '' : ' (direct)'); };
-  V.camHeight = function () { var h = +settings.height; return h > 0 ? h : 1; };
+  V.camHeight = function () { return heightK(); };
+  function heightK() {
+    var h = +settings.height;
+    if (!(h > 0)) return 1;
+    return h > 1 ? 1 + (h - 1) * M.clamp(tune('view_cam_high_k', 1), 0, 1) : h;
+  }
   V.post = function () { return post; };
 
   var guard = { step: 0, sum: 0, n: 0, settle: 1, good: 0, wait: 12, rest: 30, restLeft: 0, base: 0, probe: false };
@@ -22205,7 +22718,7 @@ window.CONFIG = {
     V.mode = o.intro ? 'intro' : 'broadcast'; V.modeT = 0;
     camLook.set(0, 0, 0); camPos.set(0, T.camera_height, P.HALF_W + T.camera_back);
     for (var cv in camVel) camVel[cv] = 0;
-    camWide = 0; lastShot = '';
+    camWide = 0; lastShot = ''; camShift = 0; setSt.r = null; setSt.armed = false;
     guardReset();
     if (V.mode === 'broadcast' && camera) { camera.fov = T.camera_fov; for (var st = 0; st < 300; st++) cameraUpdate(m, 1, 1 / 60); V.modeT = 0; }
     return parts;
@@ -22258,23 +22771,120 @@ window.CONFIG = {
     }
   }
 
-  var camVel = { px: 0, py: 0, pz: 0, lx: 0, ly: 0, lz: 0, fov: 0 }, camWide = 0, lastShot = '';
+  var camVel = { px: 0, py: 0, pz: 0, lx: 0, ly: 0, lz: 0, fov: 0, sh: 0 }, camWide = 0, lastShot = '';
+  var camShift = 0;
   function ease(cur, target, key, omega, dt) {
     var x = omega * dt, e = 1 / (1 + x + 0.48 * x * x + 0.235 * x * x * x);
     var ch = cur - target, tmp = (camVel[key] + omega * ch) * dt;
     camVel[key] = (camVel[key] - omega * tmp) * e;
     return target + (ch + tmp) * e;
   }
+  var kAx = { fx: 0, fy: 0, fz: 0, rx: 0, rz: 0, ux: 0, uy: 0, uz: 0 };
+  function keepAxes() {
+    var fx = lookT.x - posT.x, fy = lookT.y - posT.y, fz = lookT.z - posT.z, fl = Math.sqrt(fx * fx + fy * fy + fz * fz) || 1;
+    kAx.fx = fx / fl; kAx.fy = fy / fl; kAx.fz = fz / fl;
+    var rx = -kAx.fz, rz = kAx.fx, rl = Math.sqrt(rx * rx + rz * rz) || 1; kAx.rx = rx / rl; kAx.rz = rz / rl;
+    kAx.ux = -kAx.rz * kAx.fy; kAx.uy = kAx.rz * kAx.fx - kAx.rx * kAx.fz; kAx.uz = kAx.rx * kAx.fy;
+  }
+  function keepOpen(raw, margin, t0, cap) {
+    var want = raw * (1 + margin), top = t0 * Math.max(1, cap);
+    if (want <= t0) return t0;
+    if (raw <= top) return Math.min(want, top);
+    var s = (raw - top) / (0.1 * top);
+    return s >= 1 ? t0 : top + (t0 - top) * s;
+  }
+  function keepHisMan(m, t0, aspect, sh) {
+    var h = m.human, p = h && h.pid >= 0 ? m.players[h.pid] : null;
+    if (!p || p.off) return t0;
+    var need = 0;
+    sh = sh || 0;
+    for (var k = 0; k < 2; k++) {
+      var dx = p.pos.x - posT.x, dy = (k ? 1.8 : 0) - posT.y, dz = p.pos.z - posT.z, d = dx * kAx.fx + dy * kAx.fy + dz * kAx.fz;
+      if (d < 1) return t0;
+      need = Math.max(need, Math.abs((dx * kAx.ux + dy * kAx.uy + dz * kAx.uz) / d - sh), Math.abs((dx * kAx.rx + dz * kAx.rz) / d) / aspect);
+    }
+    return keepOpen(need, tune('view_cam_keep_margin', 0.06), t0, tune('view_cam_keep_max', 1.25));
+  }
+  function keepFarLine(x, t0, cap, sh) {
+    var dx = x - posT.x, dy = -posT.y, dz = -P.HALF_W - posT.z, d = dx * kAx.fx + dy * kAx.fy + dz * kAx.fz;
+    if (d < 1) return t0;
+    return keepOpen((dx * kAx.ux + dy * kAx.uy + dz * kAx.uz) / d - (sh || 0), 0.01, t0, cap);
+  }
+  var setSt = { r: null, w: 0, lk: null, until: -1, armed: false }, setOut = { s: 0, t: 0 };
+  function setFrameW(m) {
+    if (!(tune('view_cam_set_on', 0) > 0)) { setSt.r = null; setSt.armed = false; return 0; }
+    var r = m.restart, b = m.ball;
+    if (m.phase === 'stopped' && r && (r.type === 'corner' || r.type === 'freekick' || r.type === 'indirect' || r.type === 'throwin')) {
+      var w = 1;
+      if (r.type !== 'corner') {
+        var fx = P.HALF_L - Math.abs(r.x), fz = Math.max(0, P.HALF_W - Math.abs(r.z));
+        w = 1 - M.smooth((Math.sqrt(fx * fx + fz * fz) - tune('view_cam_set_reach', 16)) / 6);
+      }
+      setSt.r = r; setSt.w = w; setSt.lk = null; setSt.armed = w > 0;
+      return w;
+    }
+    if (setSt.armed && m.phase === 'play') {
+      if (!setSt.lk) {
+        var lk = b.lastKick;
+        if (lk && m.t - lk.t < 0.5) { setSt.lk = lk; setSt.until = m.t + tune('view_cam_set_after', 2.5); }
+        else setSt.armed = false;
+      }
+      if (setSt.armed && b.lastKick === setSt.lk && m.owner < 0 && m.t < setSt.until) return setSt.w;
+    }
+    setSt.r = null; setSt.armed = false;
+    return 0;
+  }
+  function setFrame(bx, bz, t0) {
+    var sg = bx >= 0 ? 1 : -1, gx = sg * P.HALF_L, gw = P.GOAL_W / 2, zn = tune('view_cam_set_zone', 6), hi = -1e9, lo = 1e9;
+    function at(x, y, z) {
+      var dx = x - posT.x, dy = y - posT.y, dz = z - posT.z, d = dx * kAx.fx + dy * kAx.fy + dz * kAx.fz;
+      if (d < 1) return;
+      var v = (dx * kAx.ux + dy * kAx.uy + dz * kAx.uz) / d;
+      if (v > hi) hi = v;
+      if (v < lo) lo = v;
+    }
+    at(bx, R11.Ball.R, bz); at(bx, 1.9, bz + (bz >= 0 ? 0.8 : -0.8));
+    at(gx, 0, gw); at(gx, 0, -gw); at(gx, P.GOAL_H, gw); at(gx, P.GOAL_H, -gw);
+    at(sg * (P.HALF_L - P.SPOT), 0, 0);
+    if (zn > 0) { at(sg * (P.HALF_L - 5.5), 0, zn); at(sg * (P.HALF_L - 5.5), 0, -zn); at(sg * (P.HALF_L - 12), 0, zn); at(sg * (P.HALF_L - 12), 0, -zn); }
+    var mt = M.clamp(tune('view_cam_set_top', 0.1), 0, 0.5), mb = M.clamp(2 * tune('view_cam_set_hud_px', 185) / Math.max(200, innerHeight), 0, 0.9);
+    var room = Math.max(0.2, 2 - mt - mb), cap = t0 * Math.max(1, tune('view_cam_set_max', 1.4));
+    var t = Math.max(t0, (hi - lo) / room), fits = t <= cap;
+    if (!fits) t = cap;
+    var cLo = hi - t * (1 - mt), cHi = lo + t * (1 - mb);
+    setOut.t = t; setOut.s = fits ? M.clamp(0, cLo, cHi) : (cLo + cHi) / 2;
+    return setOut;
+  }
+  var STAND_BOARDS_Y = 0.9, STAND_BOARDS_OUT = 3.7;
+  function standUp(bx, bz, t0) {
+    if (!(tune('view_cam_stand_on', 0) > 0) || !(t0 > 0)) return 0;
+    function up(x, y, z) {
+      var dx = x - posT.x, dy = y - posT.y, dz = z - posT.z, d = dx * kAx.fx + dy * kAx.fy + dz * kAx.fz;
+      return d > 1 ? (dx * kAx.ux + dy * kAx.uy + dz * kAx.uz) / d : null;
+    }
+    var vB = up(bx, STAND_BOARDS_Y, -(P.HALF_W + STAND_BOARDS_OUT)), vBall = up(bx, 0, bz);
+    if (vB === null || vBall === null) return 0;
+    var s = Math.min(tune('view_cam_stand_room', 0.14) - (1 - vB / t0) / 2, tune('view_cam_stand_ball', 0.64) - (1 - vBall / t0) / 2, tune('view_cam_stand_max', 0.1));
+    return s > 0 ? s * 2 * t0 : 0;
+  }
+  function lensShift(c) {
+    if (!camera) return;
+    if (!(Math.abs(c) > 1e-7)) { if (camera.view) camera.view.enabled = false; return; }
+    var t = Math.tan(camera.fov * D2R / 2), a = camera.aspect, vw = camera.view;
+    if (!vw) vw = camera.view = { enabled: true, fullWidth: 1, fullHeight: 1, offsetX: 0, offsetY: 0, width: 1, height: 1 };
+    vw.enabled = true; vw.fullWidth = a; vw.fullHeight = 1; vw.offsetX = 0; vw.offsetY = -c / (2 * t); vw.width = a; vw.height = 1;
+  }
   function cameraUpdate(m, alpha, dt) {
     var was = lastShot;
     var b = m.ball;
     var bx = lerp(b._px !== undefined ? b._px : b.pos.x, b.pos.x, alpha), bz = lerp(b._pz !== undefined ? b._pz : b.pos.z, b.pos.z, alpha);
     var lead = T.camera_lead;
-    var height = T.camera_height * settings.height, back = T.camera_back;
+    var height = T.camera_height * heightK(), back = T.camera_back;
     V.modeT += dt;
+    lensShift(0);
     if (V.mode === 'fixed' && V.fixed) {
       lastShot = 'fixed'; focus.strength = 0;
-      var fx = V.fixed; camera.position.set(fx.x, fx.y, fx.z); camera.fov = fx.fov; camera.lookAt(fx.lx, fx.ly, fx.lz); camera.updateProjectionMatrix();
+      var fx = V.fixed; camera.position.set(fx.x, fx.y, fx.z); camera.fov = fx.fov; camera.lookAt(fx.lx, fx.ly, fx.lz); lensShift(fx.shift || 0); camera.updateProjectionMatrix();
       return;
     }
     if (V.mode === 'intro') {
@@ -22316,22 +22926,42 @@ window.CONFIG = {
     var vx = b.vel.x, vz = b.vel.z;
     var tx = M.clamp(bx + vx * lead, -P.HALF_L + 6, P.HALF_L - 6), tz = M.clamp(bz + vz * lead, -P.HALF_W, P.HALF_W);
     if (m.owner >= 0) { var o = m.players[m.owner]; tx = M.clamp(o.pos.x + o.vel.x * lead * 1.5, -P.HALF_L + 6, P.HALF_L - 6); }
-    lookT.set(tx, 0, tz * T.view_cam_track_z - 2.5);
-    posT.set(tx * T.camera_follow_x, height, P.HALF_W + back);
-    var near = M.clamp((Math.abs(tx) - 28) / 20, 0, 1);
+    var lx = tx, gl = tune('view_cam_goal_lead', 0);
+    if (gl) lx = M.clamp(tx + gl * M.clamp((Math.abs(tx) - 15) / 20, 0, 1) * Math.sign(tx), -P.HALF_L + 6, P.HALF_L - 6);
+    lookT.set(lx, 0, tz * T.view_cam_track_z - 2.5);
+    posT.set(lx * T.camera_follow_x, height, P.HALF_W + back);
+    var near = M.clamp((Math.abs(tx) - 28) / 20, 0, 1), boxK = 1 + near * tune('view_cam_box_wide', -0.12);
     var spd = Math.sqrt(vx * vx + vz * vz), wideT = M.clamp((spd - T.view_cam_wide_speed) / 10, 0, 1) * T.view_cam_wide;
     camWide += (wideT - camWide) * Math.min(1, dt * (wideT > camWide ? 1.8 : 0.5));
-    var base = 2 * Math.atan(Math.tan(T.camera_fov * D2R / 2) / Math.max(0.3, T.view_cam_zoom)) / D2R;
-    var targetFov = base * settings.zoom * (1 - near * 0.12) * (1 + M.clamp((10 - tz) / 60, 0, 0.18)) * (1 + camWide);
     tmpV.copy(lookT).sub(posT).normalize();
     var depth = (bx - posT.x) * tmpV.x - posT.y * tmpV.y + (bz - posT.z) * tmpV.z;
-    if (depth > 1) targetFov = Math.max(targetFov, 2 * Math.atan(T.view_cam_min_len / 2 / depth / camera.aspect) / D2R);
+    var lensM = tune('view_cam_lens_m', 0), targetFov;
+    if (lensM > 0 && depth > 1) targetFov = 2 * Math.atan(lensM / 2 / depth) / D2R * settings.zoom * boxK * (1 + camWide);
+    else {
+      var base = 2 * Math.atan(Math.tan(T.camera_fov * D2R / 2) / Math.max(0.3, T.view_cam_zoom)) / D2R;
+      targetFov = base * settings.zoom * boxK * (1 + M.clamp((10 - tz) / 60, 0, 0.18)) * (1 + camWide);
+    }
+    var floorK = tune('view_cam_floor_zoom', 0) ? settings.zoom : 1;
+    if (depth > 1) targetFov = Math.max(targetFov, 2 * Math.atan(T.view_cam_min_len * floorK / 2 / depth / camera.aspect) / D2R);
+    var keepHis = tune('view_cam_keep_his', 0), farK = tune('view_cam_far_keep', 0), setW = setFrameW(m), shT = 0;
+    var standOn = tune('view_cam_stand_on', 0) > 0;
+    if (keepHis || farK > 1 || setW > 0 || standOn) {
+      keepAxes();
+      var t0 = Math.tan(targetFov * D2R / 2), tk = t0;
+      if (standOn) shT = standUp(bx, bz, t0);
+      if (setW > 0) { setFrame(bx, bz, t0); shT = shT * (1 - setW) + setOut.s * setW; tk = Math.max(tk, t0 + (setOut.t - t0) * setW); }
+      if (keepHis) tk = Math.max(tk, keepHisMan(m, t0, camera.aspect, shT));
+      if (farK > 1) tk = Math.max(tk, keepFarLine(bx, t0, farK, shT));
+      if (tk > t0) targetFov = 2 * Math.atan(tk) / D2R;
+    }
     var om = 2 * T.camera_smooth;
-    if (cut) { camLook.copy(lookT); camPos.copy(posT); camera.fov = targetFov; }
+    if (cut) { camLook.copy(lookT); camPos.copy(posT); camera.fov = targetFov; camShift = shT; }
     camLook.set(ease(camLook.x, lookT.x, 'lx', om, dt), ease(camLook.y, lookT.y, 'ly', om, dt), ease(camLook.z, lookT.z, 'lz', om, dt));
     camPos.set(ease(camPos.x, posT.x, 'px', om * 0.9, dt), ease(camPos.y, posT.y, 'py', om * 0.9, dt), ease(camPos.z, posT.z, 'pz', om * 0.9, dt));
     camera.fov = ease(camera.fov, targetFov, 'fov', om * 0.8, dt);
-    camera.position.copy(camPos); camera.lookAt(camLook); camera.updateProjectionMatrix();
+    camShift = shT === 0 && Math.abs(camShift) < 1e-5 && Math.abs(camVel.sh) < 1e-5 ? 0 : ease(camShift, shT, 'sh', om, dt);
+    if (camShift === 0) camVel.sh = 0;
+    camera.position.copy(camPos); camera.lookAt(camLook); lensShift(camShift); camera.updateProjectionMatrix();
   }
 
   function tune(name, def) { return window.CONFIG && Object.prototype.hasOwnProperty.call(window.CONFIG, name) ? T[name] : def; }
@@ -22362,13 +22992,13 @@ window.CONFIG = {
     return (Math.abs(Math.round((m.o && m.o.seed) || 0)) % 7) + 3 * before;
   }
   function celebFor(m, p, f, g, sc, pick) {
-    var c = f.celebSt || (f.celebSt = { role: '', t: 0, near: 99, rank: 0, own: false, sx: 0, sz: 0, pick: 0, hug: 0, hugX: 0, hugZ: 0, hugL: 0, hugR: 0 });
+    var c = f.celebSt || (f.celebSt = { role: '', t: 0, near: 99, rank: 0, own: false, sx: 0, sz: 0, pick: 0, hug: 0, hugX: 0, hugZ: 0, hugL: 0, hugR: 0, hugLs: 0, hugRs: 0 });
     c.role = p.team === g.team ? (g.own ? 'mate' : p.id === g.pid ? 'scorer' : p.isGK ? 'mate_gk' : 'mate') : (p.isGK ? 'beaten_gk' : 'beaten');
     c.t = m.phaseT; c.own = !!g.own; c.pick = pick;
     c.sx = sc ? sc.pos.x : 0; c.sz = sc ? sc.pos.z : 0;
     c.near = sc ? M.dist2(p.pos, sc.pos) : 99;
     var hr = tune('celeb_hug_draw', 1.15);
-    c.hug = 0; c.hugX = 0; c.hugZ = 0; c.hugL = 0; c.hugR = 0;
+    c.hug = 0; c.hugX = 0; c.hugZ = 0; c.hugL = 0; c.hugR = 0; c.hugLs = 0; c.hugRs = 0;
     if (sc && !g.own && c.role === 'mate' && c.near < hr) {
       var dx = sc.pos.x - p.pos.x, dz = sc.pos.z - p.pos.z, sf = Math.sin(p.facing), cf = Math.cos(p.facing);
       c.hug = 1 - M.clamp((c.near - (hr - 0.25)) / 0.25, 0, 1); c.hugX = (dx * sf - dz * cf) / Math.max(0.1, c.near); c.hugZ = (dx * cf + dz * sf) / Math.max(0.1, c.near);
@@ -22378,6 +23008,8 @@ window.CONFIG = {
         var qd = celebD[j]; if (!(qd < hr)) continue;
         var w = 1 - M.clamp((qd - (hr - 0.25)) / 0.25, 0, 1), lx = ((q.pos.x - p.pos.x) * Math.sin(p.facing) - (q.pos.z - p.pos.z) * Math.cos(p.facing)) / Math.max(0.1, qd);
         if (lx > 0.5) c.hugL = Math.max(c.hugL, w); else if (lx < -0.5) c.hugR = Math.max(c.hugR, w);
+        var sideOnly = M.smooth((Math.abs(lx) - 0.85) / 0.1) * w;
+        if (lx > 0.5) c.hugLs = Math.max(c.hugLs, sideOnly); else if (lx < -0.5) c.hugRs = Math.max(c.hugRs, sideOnly);
       }
     }
     var rank = 0;
@@ -22626,7 +23258,7 @@ window.CONFIG = {
     var w = b.spin, wl = Math.sqrt(w.x * w.x + w.y * w.y + w.z * w.z);
     if (wl > 0.01) { spinAxis.set(w.x / wl, w.y / wl, w.z / wl); ballQ.setFromAxisAngle(spinAxis, wl * dt); ballMesh.quaternion.premultiply(ballQ); }
     var hp = m.human.pid >= 0 ? m.players[m.human.pid] : null;
-    marker.visible = markerArrow.visible = !!hp && !hp.off && m.phase !== 'halftime' && m.phase !== 'fulltime';
+    marker.visible = markerArrow.visible = !!hp && !hp.off && m.phase !== 'halftime' && m.phase !== 'fulltime' && m.phase !== 'goal';
     if (hp) {
       var f2 = figs[hp.id];
       marker.position.set(f2.root.position.x, 0.03, f2.root.position.z);
@@ -22790,6 +23422,11 @@ window.CONFIG = {
     for (var n = 0; n < parts.nets.length; n++) R11.Stadium.updateNet(parts.nets[n], null, now);
     if (angle === 0) {
       posT.set(side * (P.HALF_L + 2.5), 12, b.z * 0.3); lookT.set(b.x * 0.8 + side * 6, 0.5, b.z * 0.8);
+      var hiMax = tune('view_replay_high_max', 0);
+      if (hiMax > 0) {
+        var rdx = lookT.x - posT.x, rdz = lookT.z - posT.z, rNeed = (posT.y - lookT.y) / Math.tan(hiMax * D2R);
+        if (rdx * rdx + rdz * rdz < rNeed * rNeed) lookT.x = posT.x - side * Math.sqrt(Math.max(0, rNeed * rNeed - rdz * rdz));
+      }
       camera.fov = 34;
     } else {
       posT.set(b.x - side * 6, 5.0, P.HALF_W + 9); lookT.set(b.x, 1.0, b.z);
@@ -22798,7 +23435,7 @@ window.CONFIG = {
     var k = 1 - Math.exp(-6 * dt);
     if (V.rpCut !== angle) { camPos.copy(posT); camLook.copy(lookT); V.rpCut = angle; }
     camPos.lerp(posT, k); camLook.lerp(lookT, k);
-    camera.position.copy(camPos); camera.lookAt(camLook); camera.updateProjectionMatrix();
+    camera.position.copy(camPos); camera.lookAt(camLook); lensShift(0); camShift = 0; camVel.sh = 0; camera.updateProjectionMatrix();
     focus.dist = angle === 1 ? camPos.distanceTo(tmpV.set(b.x, b.y, b.z)) : camPos.distanceTo(camLook);
     focus.strength = angle === 1 ? 0.9 : 0.4;
     draw(dt);
@@ -22907,7 +23544,7 @@ window.CONFIG = {
     mo.pulse *= Math.exp(-dt / 1.5);
     var s0 = m.teams[0].score, s1 = m.teams[1].score, h = mo.home, late = m.half === 2 && m.clock >= 80 * 60 && !m.shootout;
     var diff = h < 0 ? 0 : (h === 0 ? s0 - s1 : s1 - s0), want = 0;
-    if (h >= 0) { if (diff > 0) want = 1; else if (diff === -1) want = -1; else if (diff <= -2) want = -3; }
+    if (h >= 0) { if (diff > 0) want = C('sound_lead_db', 1); else if (diff === -1) want = -1; else if (diff <= -2) want = -3; }
     mo.lateBoost = late && Math.abs(s0 - s1) <= 1 ? 1.3 : 1;
     if (mo.lateBoost > 1) want += 1.5;
     if (m.t < mo.quietUntil) want -= 4;
@@ -22928,7 +23565,7 @@ window.CONFIG = {
     return clamp(0.12 + 0.75 * mo.excite + mo.pulse, 0, 1);
   };
 
-  function sfx(out, name, db, rate, delay) { out.push({ t: 'sfx', name: name, db: db, rate: rate || 1, delay: delay || 0 }); }
+  function sfx(out, name, db, rate, delay, top) { out.push({ t: 'sfx', name: name, db: db, rate: rate || 1, delay: delay || 0, top: top === undefined ? '' : top }); }
   function wh(out, kind, lu, rate, delay) { out.push({ t: 'whistle', kind: kind, lu: lu || 0, rate: rate || 1, delay: delay || 0 }); }
   function re(out, kind, lu, team, o) {
     var c = { t: 'react', kind: kind, lu: lu, team: team, dur: 0, delay: 0, pri: 1, hold: false };
@@ -22947,6 +23584,12 @@ window.CONFIG = {
     return C('sound_kick_min_db', -16) + C('sound_kick_range_db', 14) * Math.pow(s, C('sound_kick_curve', 0.7));
   };
   Mood.kickClass = function (speed) { return speed < 12 ? 'kick_soft' : speed < 21 ? 'kick_med' : 'kick_hard'; };
+  Mood.kickTop = function (speed) {
+    var top = C('sound_sfx_top_db', -2.5), from = C('sound_kick_top_from', 0), s1 = C('sound_kick_speed1', 30);
+    if (!(from > 0) || !(s1 > from) || !(speed > from)) return top;
+    var strike = C('sound_strike_top_db', top);
+    return Math.max(top, Math.min(strike, top + (strike - top) * (speed - from) / (s1 - from)));
+  };
   function teamOf(m, pid) { var p = pid >= 0 && m.players ? m.players[pid] : null; return p ? p.team : -1; }
   function bspeed(m) { var v = m.ball.vel; return Math.sqrt(v.x * v.x + v.y * v.y + v.z * v.z); }
   Mood.SILENT = { switch: 1, queued: 1, turnover: 1, kickoff_taken: 1, advantage_over: 1, save_missed: 1, error: 1 };
@@ -22961,16 +23604,16 @@ window.CONFIG = {
     if (k === 'header') {
       sfx(out, 'header', clamp(-16.5 + 10 * clamp((sp - 4) / 18, 0, 1), -16.5, -6.5));
     } else if (shot) {
-      sfx(out, 'kick_hard', Math.min(-2.5, clamp(Mood.kickDb(sp), -9, -3) + (e.sweet ? 1.5 : 0)), sp > 26 ? 0.985 : 1);
+      sfx(out, 'kick_hard', Math.min(-2.5, clamp(Mood.kickDb(sp), -9, -3) + (e.sweet ? 1.5 : 0)), sp > 26 ? 0.985 : 1, 0, 'strike');
     } else {
-      var db = Mood.kickDb(sp);
-      if (k === 'lob' || k === 'cross') sfx(out, Mood.kickClass(sp), db, 0.98);
-      else if (k === 'clear') sfx(out, Mood.kickClass(Math.max(sp, 21)), db + 1, 0.97);
-      else sfx(out, Mood.kickClass(sp), db);
+      var db = Mood.kickDb(sp), top = Mood.kickTop(sp);
+      if (k === 'lob' || k === 'cross') sfx(out, Mood.kickClass(sp), db, 0.98, 0, top);
+      else if (k === 'clear') sfx(out, Mood.kickClass(Math.max(sp, 21)), db + 1, 0.97, 0, top);
+      else sfx(out, Mood.kickClass(sp), db, 1, 0, top);
     }
     if (shot && team >= 0) {
       moodCue(out, 'shot', { team: team, until: m.t + 2 });
-      re(out, 'rise', 4, team, { dur: 2, hold: true, pri: 3 });
+      re(out, 'rise', 4, team, { dur: 2, hold: true, pri: 3, shot: true });
     } else if (k === 'cross' && team >= 0) {
       re(out, 'rise', 3, team, { dur: 1.6, hold: true, pri: 2 });
     } else if (k === 'clear' && team >= 0) {
@@ -23011,10 +23654,10 @@ window.CONFIG = {
     var kt = teamOf(m, e.pid), shooter = kt >= 0 ? 1 - kt : -1, sp = e.speed || 15;
     moodCue(out, 'release', {});
     if (e.kind === 'parry') {
-      sfx(out, 'parry', clamp(-11.5 + 0.12 * sp, -11.5, -7.5));
+      sfx(out, 'parry', clamp(-11.5 + 0.12 * sp, -11.5, -7.5), 1, 0, 'strike');
       if (shooter >= 0) re(out, 'ooh', 10, shooter, { pri: 4 });
     } else {
-      sfx(out, 'catch', clamp(-11.5 + 0.12 * sp, -11.5, -7.5));
+      sfx(out, 'catch', clamp(-11.5 + 0.12 * sp, -11.5, -7.5), 1, 0, 'strike');
       if (shooter >= 0) re(out, 'ooh', 9, shooter, { pri: 4 });
       if (kt >= 0) re(out, 'applause', 5, kt, { dur: 2.5, delay: 0.6, pri: 2 });
     }
@@ -23050,10 +23693,14 @@ window.CONFIG = {
       re(out, 'groan', 3, o, { pri: 4, delay: 0.25 });
       moodCue(out, 'quiet', { secs: 40 });
     } else {
-      re(out, 'roar', REACT_TOP, t, { pri: 5 });
+      re(out, 'roar', REACT_TOP, t, { pri: 5, cut: Mood.goalCut(mo, m, t) });
       if (!homeGround) re(out, 'groan', 4, o, { pri: 4, delay: 0.3 });
       if (t === mo.home && C('sound_rhythm', 1)) moodCue(out, 'rhythm', { team: t, delay: 4.5, bars: 8, force: true });
     }
+  };
+  Mood.goalCut = function (mo, m, t) {
+    var sc = m && m.teams, lead = t >= 0 && sc ? sc[t].score - sc[1 - t].score : 0;
+    return Math.min(C('sound_goal_lead_db', 0) * Math.max(0, lead - 3), C('sound_goal_lead_max_db', 0));
   };
   EV.whistle = function (mo, m, e, c, out) {
     wh(out, 'short', C('sound_whistle_lu', 9));
@@ -23139,7 +23786,7 @@ window.CONFIG = {
       var sp = fl.post.speed || 10, bar = fl.bar;
       if (fl.inGoal || m.phase === 'goal') sfx(out, bar ? 'bar' : 'post', -24, 1.04);
       else {
-        sfx(out, bar ? 'bar' : 'post', clamp(-16 + 8 * clamp((sp - 5) / 20, 0, 1), -16, -8));
+        sfx(out, bar ? 'bar' : 'post', clamp(-16 + 8 * clamp((sp - 5) / 20, 0, 1), -16, -8) + C('sound_ring_db', 0));
         var st = lk && lk.shot ? lk.team : (m.ball.lastTeam >= 0 ? m.ball.lastTeam : -1);
         moodCue(out, 'release', {});
         if (st >= 0) re(out, 'ooh', 11, st, { pri: 4, big: true });
@@ -23458,17 +24105,21 @@ window.CONFIG = {
     }
     return out;
   };
-  Kit.kEnergy = function (y, sr) {
+  Kit.kEnergy = function (y, sr) { return y.length ? Kit.kCells(y, sr, 0, y.length, y.length)[1] / sr : 0; };
+  Kit.kCells = function (y, sr, i0, i1, n) {
     var f0 = 1681.974450955533, Q = 0.7071752369554196, K = Math.tan(Math.PI * f0 / sr), Vh = Math.pow(10, 3.999843853973347 / 20), Vb = Math.pow(Vh, 0.4996667741545416);
     var a0 = 1 + K / Q + K * K, b = [(Vh + Vb * K / Q + K * K) / a0, 2 * (K * K - Vh) / a0, (Vh - Vb * K / Q + K * K) / a0], a = [2 * (K * K - 1) / a0, (1 - K / Q + K * K) / a0];
     var f1 = 38.13547087602444, Q1 = 0.5003270373238773, K1 = Math.tan(Math.PI * f1 / sr), a1 = 1 + K1 / Q1 + K1 * K1, c = [2 * (K1 * K1 - 1) / a1, (1 - K1 / Q1 + K1 * K1) / a1];
     var x1 = 0, x2 = 0, y1 = 0, y2 = 0, u1 = 0, u2 = 0, w1 = 0, w2 = 0, e = 0;
-    for (var i = 0; i < y.length; i++) {
+    i0 = Math.max(0, i0 | 0); i1 = Math.min(y.length, i1 | 0); n = Math.max(1, n | 0);
+    var out = new Float64Array(Math.ceil(Math.max(0, i1 - i0) / n) + 1), k = 0;
+    for (var i = i0; i < i1; i++) {
       var v = b[0] * y[i] + b[1] * x1 + b[2] * x2 - a[0] * y1 - a[1] * y2; x2 = x1; x1 = y[i]; y2 = y1; y1 = v;
       var w = v - 2 * u1 + u2 - c[0] * w1 - c[1] * w2; u2 = u1; u1 = v; w2 = w1; w1 = w;
       e += w * w;
+      if ((i - i0 + 1) % n === 0 || i === i1 - 1) out[++k] = e;
     }
-    return e / sr;
+    return out;
   };
   Kit.volumeGain = function (v) {
     if (!(v > 0)) return 0;
@@ -23571,7 +24222,8 @@ window.CONFIG = {
     N.shelf = ac.createBiquadFilter(); N.shelf.type = 'highshelf'; N.shelf.frequency.value = 1500; N.shelf.gain.value = 0;
     N.whDuck = gainNode(1, null); N.pauseDuck = gainNode(1, null); N.scene = gainNode(1, null);
     N.crowd.connect(N.shelf); N.shelf.connect(N.whDuck); N.whDuck.connect(N.pauseDuck); N.pauseDuck.connect(N.scene); N.scene.connect(N.master);
-    N.bed = gainNode(0, N.crowd); N.murmur = gainNode(0, N.crowd); N.react = gainNode(1, N.crowd); N.rhythm = gainNode(1, N.crowd);
+    var post = C('sound_shelf_bed_only', 0) ? N.whDuck : N.crowd;
+    N.bed = gainNode(0, N.crowd); N.murmur = gainNode(0, N.crowd); N.react = gainNode(1, post); N.rhythm = gainNode(1, post);
     N.sfxDuck = gainNode(1, N.master); N.sfx = gainNode(1, N.sfxDuck);
     N.whistle = gainNode(1, N.master); N.ui = gainNode(1, N.master);
     N.verb = null;
@@ -23584,7 +24236,7 @@ window.CONFIG = {
       var v = ac.createConvolver(); v.normalize = false;
       var ir = Kit.reverb(ac.sampleRate, 1.5), b = ac.createBuffer(2, ir[0].length, ac.sampleRate);
       b.getChannelData(0).set(ir[0]); b.getChannelData(1).set(ir[1]); v.buffer = b;
-      N.verbOut = gainNode(1, N.master); v.connect(N.verbOut);
+      N.verbOut = gainNode(1, N.pauseDuck); v.connect(N.verbOut);
       N.sfxSend = gainNode(C('sound_reverb_wet', 0.12), v); N.sfx.connect(N.sfxSend);
       N.whSend = gainNode(0.18, v); N.whistle.connect(N.whSend);
       N.rhSend = gainNode(0.25, v); N.rhythm.connect(N.rhSend);
@@ -23672,7 +24324,25 @@ window.CONFIG = {
   }
   function setClip(id, c) {
     clips[id] = c; used[id] = null; used[id + "/ex"] = null;
+    if (id === 'crowd' && !c.fallback) { try { c.lmap = loudMap(c, ['calm', 'low', 'rise', 'excited', 'fall']); } catch (e) { c.lmap = null; } }
     for (var i = 0; i < voices.length; i++) if (voices[i].clip === id) { voices[i].sp = null; if (voices[i].next > now() + 0.2) voices[i].next = now() + 0.2; }
+  }
+  var LCELL = 0.05;
+  function loudMap(c, names) {
+    var b = c.buf; if (!b || typeof b.getChannelData !== 'function') return null;
+    var sp = spans(c, names); if (!sp.length) return null;
+    var a = sp[0][0], z = sp[sp.length - 1][1], sr = b.sampleRate, d = b.getChannelData(0); if (!d || !d.length) return null;
+    var i0 = Math.round((c.lead + a) * sr), n = Math.max(1, Math.round(LCELL * sr)), i1 = Math.min(d.length, i0 + Math.ceil((z - a) / LCELL) * n);
+    if (!(i1 > i0)) return null;
+    var cs = Kit.kCells(d, sr, i0, i1, n);
+    return cs[cs.length - 1] > 0 ? { a: a, cell: n / sr, s: cs } : null;
+  }
+  function stretchLufs(c, off, len) {
+    var L = c && c.lmap; if (!L) return NaN;
+    var j0 = Math.floor((off - L.a) / L.cell + 1e-6), j1 = Math.ceil((off + len - L.a) / L.cell - 1e-6), m = L.s.length - 1;
+    if (j0 < 0 || j1 > m || j1 <= j0) return NaN;
+    var e = (L.s[j1] - L.s[j0]) / ((j1 - j0) * L.cell * c.buf.sampleRate);
+    return e > 0 ? -0.691 + 10 * Math.log(e) / Math.LN10 : NaN;
   }
   function clipFailed(id, err) {
     failedN++;
@@ -23732,13 +24402,13 @@ window.CONFIG = {
     var T = C('sound_bed_lufs', -23) + Mood.sizeDb(mood.size) + mood.moodDb * 0.5;
     return Math.pow(10, (-0.691 + 10 * Math.log(s / 0.4) / Math.LN10 - T) / 10);
   }
-  function playSfx(name, db, rate, delay) {
+  function playSfx(name, db, rate, delay, top) {
     db += C('sound_sfx_db', 0);
     if (/^(kick_|header|touch|catch|parry|punch|tackle|block|punt)/.test(name)) {
-      var lift = crowdLiftLu();
-      db += lift > 0 ? 0.5 * Math.min(lift, 7) : name.indexOf('kick_') === 0 ? C('sound_kick_dip', 0) * Math.max(lift, -6) : 0;
+      var lift = crowdLiftLu(), kick = name.indexOf('kick_') === 0;
+      db += lift > 0 ? (kick ? C('sound_kick_lift_share', 0.5) : 0.5) * Math.min(lift, 7) : kick ? C('sound_kick_dip', 0) * Math.max(lift, -6) : 0;
     }
-    db = Math.min(C('sound_sfx_top_db', -2.5), db);
+    db = Math.min(top === 'strike' ? C('sound_strike_top_db', C('sound_sfx_top_db', -2.5)) : typeof top === 'number' ? top : C('sound_sfx_top_db', -2.5), db);
     var set = kit[name]; if (!set || !set.length || srcCount > 40) return;
     var v = Math.floor(R() * set.length), vr = 0.97 + R() * 0.06;
     if (name.indexOf('kick_') === 0) {
@@ -23758,12 +24428,23 @@ window.CONFIG = {
     s.addEventListener && s.addEventListener('ended', function () { var i = sfxLive.indexOf(s); if (i >= 0) sfxLive.splice(i, 1); try { g.disconnect(); p.disconnect(); } catch (e) { } });
     if (trace) trace.push({ t: t, kind: 'sfx', name: name, db: db, step: stepN, simT: mm ? mm.t : 0 });
   }
-  function bedLu(e) {
+  function bedLu(e, sw, noEx) {
     e = clamp(e, 0, 1);
-    var A = C('sound_attack_lu', 6), c0 = 2 / (2 + Math.pow(10, -0.8)), m0 = 1 - c0, x1 = Math.pow(10, A / 10) - c0 * Math.pow(10, -0.2) - m0;
-    return 10 * Math.log(c0 * Math.pow(10, -0.2 * e) + m0 + (e > 0.01 ? x1 * e : 0)) / Math.LN10;
+    var A = C('sound_attack_lu', 6), c0 = 2 / (2 + Math.pow(10, -0.8)), m0 = 1 - c0, x1 = noEx ? 0 : Math.pow(10, A / 10) - c0 * Math.pow(10, -0.2) - m0, f = exShare(e);
+    if (sw === undefined) return 10 * Math.log(c0 * Math.pow(10, -0.2 * e) + m0 + (f > 0 ? x1 * f : 0)) / Math.LN10;
+    return 10 * Math.log((c0 * Math.pow(10, -0.2 * e) + m0) * Math.pow(10, sw / 10) + (f > 0 ? x1 * f * Math.pow(10, (0.5 + 0.5 * sw) / 10) : 0)) / Math.LN10;
   }
-  function bedNowLu(e) { if (!mood) return 0; if (e === undefined) e = mood.excite; return bedLu(e) + swellNow(e) * 0.8 + bedSceneDb; }
+  function exShare(e) {
+    var e0 = clamp(C('sound_excited_from', 0), 0, 0.9);
+    if (!(e > 0.01)) return 0;
+    return e0 > 0 ? clamp((e - e0) / (1 - e0), 0, 1) : e;
+  }
+  function excitedOut(t) { return t < goalDuckUntil || (t >= oohOverFrom - 0.02 && t < oohOverUntil) || (t >= riseOverFrom - 0.02 && t < riseOverUntil); }
+  function bedNowLu(e, noEx) {
+    if (!mood) return 0; if (e === undefined) e = mood.excite;
+    if (!C('sound_bed_model', 0)) return bedLu(e) + swellNow(e) * 0.8 + bedSceneDb;
+    return bedLu(e, swellNow(e), noEx || excitedOut(now())) + C('sound_shelf_lu_db', 0) * C('sound_excite_shelf_db', 3) * clamp(e, 0, 1) + mood.moodDb * 0.5 + bedSceneDb;
+  }
   function bedNowLufs() {
     if (!mood) return C('sound_bed_lufs', -23);
     return C('sound_bed_lufs', -23) + Mood.sizeDb(mood.size) + mood.moodDb * 0.5 + bedNowLu();
@@ -23815,19 +24496,21 @@ window.CONFIG = {
     }
     return d;
   }
-  function pickOffset(id, sp, need, t0, rate, n, also) {
+  function pickOffset(id, sp, need, t0, rate, n, also, ok) {
     var u = usedOf(id), u2 = also ? usedOf(also) : null, tot = 0, i, k;
     for (i = 0; i < sp.length; i++) tot += Math.max(0, sp[i][1] - sp[i][0] - need);
     if (!(tot > 0)) { var lg = sp[0]; for (i = 1; i < sp.length; i++) if (sp[i][1] - sp[i][0] > lg[1] - lg[0]) lg = sp[i]; return lg ? lg[0] : 0; }
-    var best = sp[0][0], bestD = -1;
+    var best = sp[0][0], bestD = -1, any = sp[0][0], anyD = -1;
     for (k = 0; k < n; k++) {
       var pick = R() * tot, off = sp[0][0];
       for (i = 0; i < sp.length; i++) { var room = Math.max(0, sp[i][1] - sp[i][0] - need); if (pick <= room) { off = sp[i][0] + pick; break; } pick -= room; }
       var d = u ? distanceOf(u, off, need, t0, rate || 1) : 1e9;
       if (u2) d = Math.min(d, distanceOf(u2, off, need, t0, rate || 1));
+      if (d > anyD) { anyD = d; any = off; }
+      if (ok && !ok(off)) continue;
       if (d > bestD) { bestD = d; best = off; }
     }
-    return best;
+    return bestD >= 0 ? best : any;
   }
   function markUsed(id, off, need, t0, rate) {
     var u = usedOf(id); if (!u) return;
@@ -23850,11 +24533,13 @@ window.CONFIG = {
     var xf = Math.min(X, len / 2 - 0.05), rate = v.rate * (1 + (R() - 0.5) * 0.012), t0 = v.next, need = len * rate + 0.02;
     var ex = v.id.charAt(0) === 'e', off = ex ? pickOffset(v.clip + '/ex', sp, need, t0, rate, 12, v.clip) : pickOffset(v.clip, sp, need, t0, rate, 24);
     markUsed(ex ? v.clip + '/ex' : v.clip, off, need, t0, rate);
-    var g = gainNode(0, v.wander), s = srcNode(c.buf, rate);
-    s.connect(g);
+    var g = gainNode(0, v.wander), s = srcNode(c.buf, rate), k = null;
+    var corr = 0;
+    if (!ex && C('sound_bed_even', 0) && c.lmap) { var got = stretchLufs(c, off, len * rate); if (isFinite(got)) { var mx = C('sound_react_even_db', 3); corr = clamp(regionLevel(c, v.regions) - got, -mx, mx); } }
+    if (corr) { k = gainNode(dbg(corr), g); s.connect(k); } else s.connect(g);
     try { g.gain.setValueCurveAtTime(FADE_IN, t0, xf); g.gain.setValueCurveAtTime(FADE_OUT, t0 + len - xf, xf); } catch (e) { g.gain.value = 1; }
     s.start(t0, c.lead + off, need);
-    s.addEventListener && s.addEventListener('ended', function () { try { g.disconnect(); } catch (e) { } });
+    s.addEventListener && s.addEventListener('ended', function () { try { g.disconnect(); if (k) k.disconnect(); } catch (e) { } });
     if (vtrace) vtrace.push({ t: t0, voice: v.id, clip: v.clip, off: off, len: len, rate: rate, xf: xf });
     v.next = t0 + len - xf;
   }
@@ -23863,11 +24548,13 @@ window.CONFIG = {
     v.wanderAt = t + 0.5 + R();
     try { v.wander.gain.setTargetAtTime(dbg((R() * 2 - 1) * C('sound_wander_db', 1.8)), t, 1.5); } catch (e) { }
   }
-  var RS = rng(2468), swellDb = 0, swellTarget = 0, swellAt = 0, swellTau = 4;
+  var RS = rng(2468), swellDb = 0, swellTarget = 0, swellAt = 0, swellTau = 4, swellSign = -1;
   function swellWork(dt, t) {
     if (t >= swellAt) {
-      var lo = C('sound_swell_min_s', 10), hi = C('sound_swell_max_s', 30), span = lo + RS() * Math.max(0, hi - lo);
-      swellAt = t + span; swellTau = Math.max(1, span / 5); swellTarget = (RS() * 2 - 1) * C('sound_swell_db', 5.5);
+      var lo = C('sound_swell_min_s', 10), hi = C('sound_swell_max_s', 30), span = lo + RS() * Math.max(0, hi - lo), D = C('sound_swell_db', 5.5);
+      swellAt = t + span; swellTau = Math.max(1, span / 5);
+      if (C('sound_swell_turns', 0)) { var least = clamp(C('sound_swell_least', 0.4), 0, 1); swellSign = -swellSign; swellTarget = swellSign * D * (least + (1 - least) * RS()); }
+      else swellTarget = (RS() * 2 - 1) * D;
     }
     swellDb += (swellTarget - swellDb) * (1 - Math.exp(-Math.max(0, dt) / swellTau));
   }
@@ -23880,12 +24567,13 @@ window.CONFIG = {
     var add = function (id, clip, regions, pan, rate, bus) { if (voice(id) || !clips[clip]) return; var v = new Voice(id, clip, regions, pan, rate, bus); v.next = now() + 0.1 + voices.length * 0.37; voices.push(v); };
     var roar = R_CALM, ex = R_EXCITED;
     add('roarL', 'crowd', roar, -0.65, 0.985, N.bed); add('roarR', 'crowd', roar, 0.65, 1.015, N.bed); add('roarC', 'crowd', roar, 0.1, 1.0, N.bed);
-    add('exL', 'crowd', ex, -0.55, 0.99, N.bed); add('exR', 'crowd', ex, 0.55, 1.01, N.bed);
+    var xp = C('sound_excited_pan', 0.55);
+    add('exL', 'crowd', ex, -xp, 0.99, N.bed); add('exR', 'crowd', ex, xp, 1.01, N.bed);
     add('murmur', 'murmur', ['murmur'], 0, 1.0, N.murmur);
   }
   function voice(id) { for (var i = 0; i < voices.length; i++) if (voices[i].id === id) return voices[i]; return null; }
   var R_CALM = ['calm', 'low'], R_EXCITED = ['rise', 'excited'], VKEY = { roarL: 'v_roarL', roarR: 'v_roarR', roarC: 'v_roarC', exL: 'v_exL', exR: 'v_exR' };
-  function setVoice(id, db) { var v = voice(id); if (v) toward(VKEY[id], v.level.gain, db <= -119 ? 0 : dbg(db), 0.25); }
+  function setVoice(id, db, tau) { var v = voice(id); if (v) toward(VKEY[id], v.level.gain, db <= -119 ? 0 : dbg(db), tau || 0.25); }
   function inMenus(m) { return scene === 'title' || scene === 'menu' || scene === 'figures' || !m; }
   function bedLevels(t) {
     var c = clips.crowd; if (!c || !voices.length) return;
@@ -23894,8 +24582,10 @@ window.CONFIG = {
     var per = T - 10 * Math.log(2 + Math.pow(10, -0.8)) / Math.LN10;
     var calmDb = per - calmL - 2 * e + sw, third = size >= 1.0 ? calmDb - 1 : -120;
     var A = C('sound_attack_lu', 6), ex1 = 10 * Math.log((Math.pow(10, A / 10) - Math.pow(10, -0.2)) / 2) / Math.LN10;
-    var exDb = e > 0.01 && t >= goalDuckUntil ? T + ex1 + 0.5 - exL + 10 * Math.log(e) / Math.LN10 + 0.5 * sw : -120;
-    setVoice('roarL', calmDb); setVoice('roarR', calmDb); setVoice('roarC', third); setVoice('exL', exDb); setVoice('exR', exDb);
+    var over = excitedOut(t);
+    var riseOnly = over && !(t < goalDuckUntil || (t >= oohOverFrom - 0.02 && t < oohOverUntil));
+    var fe = exShare(e), exDb = fe > 0.001 && !over ? T + ex1 + 0.5 - exL + 10 * Math.log(fe) / Math.LN10 + 0.5 * sw : -120, exTau = over ? (riseOnly ? C('sound_excited_out_rise_s', C('sound_excited_out_s', 0.25)) : C('sound_excited_out_s', 0.25)) : 0.25;
+    setVoice('roarL', calmDb); setVoice('roarR', calmDb); setVoice('roarC', third); setVoice('exL', exDb, exTau); setVoice('exR', exDb, exTau);
     if (N.shelf) toward('shelf', N.shelf.gain, C('sound_excite_shelf_db', 3) * clamp(e, 0, 1), 0.4);
     var mu = clips.murmur, mv = voice('murmur');
     if (mu && mv) toward('v_murmur', mv.level.gain, dbg(per - 8 - mu.lufs + (inMenus(mm) ? 0 : sw)), 0.3);
@@ -23906,7 +24596,7 @@ window.CONFIG = {
     if (!mood) return 0;
     if (team < 0) return 0;
     if (mood.home < 0) return team === 0 ? -0.5 : 0.5;
-    return team === mood.home ? PAN_HOME + (R() - 0.5) * 0.3 : PAN_AWAY;
+    return team === mood.home ? -C('sound_home_pan', -PAN_HOME) + (R() - 0.5) * 0.3 : PAN_AWAY;
   }
   function reactLufs(lu, team, abs) {
     var T = C('sound_bed_lufs', -23) + (mood ? Mood.sizeDb(mood.size) + mood.moodDb * 0.5 : 0);
@@ -23925,18 +24615,24 @@ window.CONFIG = {
     if (o.att + o.hold + fall * 1.6 > room) fall = Math.max(0.2, (room - o.att - o.hold) / 1.6);
     var len = Math.min(room, Math.max(o.len || 0, o.att + o.hold + fall * 1.6)), need = len * top + 0.02;
     if (len < 0.15) return null;
-    var t = o.t, off = o.from !== undefined ? sp[0][0] + o.from : pickOffset(id, sp, need, t, (rate + top) / 2, o.cands || 10);
+    var refL = o.evenRef ? regionLevel(c, o.evenRef) : NaN, even = C('sound_react_even', 0) && c.lmap && isFinite(refL);
+    var okOff = even && o.onset > 0 ? function (x) { var v = stretchLufs(c, x, 0.5); return !(v < refL - o.onset); } : null;
+    var t = o.t, off = o.from !== undefined ? sp[0][0] + o.from : pickOffset(id, sp, need, t, (rate + top) / 2, o.cands || 10, null, okOff);
     markUsed(id, off, need, t, top);
+    var evenDb = 0, onsetDb = 0;
+    if (even && o.even > 0) { var got = stretchLufs(c, off, o.even * (rate + top) / 2); if (isFinite(got)) { var mx = C('sound_react_even_db', 3); evenDb = clamp(refL - got, -mx, mx); } }
+    if (even && o.evenOnset > 0 && o.accent && o.accent !== 1) { var go = stretchLufs(c, off, o.evenOnset * rate); if (isFinite(go)) { var mo2 = C('sound_react_even_db', 3); onsetDb = clamp(refL - go, -mo2, mo2) - evenDb; } }
     var s = srcNode(c.buf, rate), g = gainNode(0, null), last = g, nodes = [g];
     s.connect(g);
     if (o.lp) { var lf = ac.createBiquadFilter(); lf.type = 'lowpass'; lf.frequency.value = o.lp; last.connect(lf); last = lf; nodes.push(lf); }
     if (o.peak) { var pf = ac.createBiquadFilter(); pf.type = 'peaking'; pf.frequency.value = o.peak[0]; pf.gain.value = o.peak[1]; pf.Q.value = 1.2; last.connect(pf); last = pf; nodes.push(pf); }
     if (o.shelf) { var sf = ac.createBiquadFilter(); sf.type = 'highshelf'; sf.frequency.value = 1500; sf.gain.setValueAtTime(o.shelf[0], t); sf.gain.setTargetAtTime(o.shelf[1], t + 0.4, 1.5); last.connect(sf); last = sf; nodes.push(sf); }
     var p = panner(o.pan || 0, N.react); last.connect(p); nodes.push(p);
-    var A = o.gain;
+    var A = o.gain * dbg(evenDb);
     try {
       g.gain.setValueAtTime(0.0001, t);
-      g.gain.linearRampToValueAtTime(A * (o.accent || 1), t + o.att);
+      var acc = (o.accent || 1) * dbg(onsetDb);
+      g.gain.linearRampToValueAtTime(A * acc, t + o.att);
       if (o.accent && o.accent !== 1) g.gain.setTargetAtTime(A, t + o.att, 0.25);
       if (o.hold > 0) g.gain.setValueAtTime(A, t + o.att + o.hold);
       g.gain.setTargetAtTime(0, t + o.att + Math.max(0, o.hold), fall / 3);
@@ -23944,7 +24640,7 @@ window.CONFIG = {
       if (o.rate2) s.playbackRate.linearRampToValueAtTime(o.rate2, t + (o.glide2 || len));
     } catch (e) { g.gain.value = A; }
     s.start(t, c.lead + off, need);
-    var rv = { src: s, g: g, end: t + len, t: t, pri: o.pri || 1, hold: !!o.holdable };
+    var rv = { src: s, g: g, end: t + len, t: t, pri: o.pri || 1, hold: !!o.holdable, tag: o.tag || '' };
     s.addEventListener && s.addEventListener('ended', function () { var k = reacts.indexOf(rv); if (k >= 0) reacts.splice(k, 1); for (var q = 0; q < nodes.length; q++) try { nodes[q].disconnect(); } catch (e) { } });
     reacts.push(rv);
     if (vtrace) vtrace.push({ t: t, voice: 'react:' + (o.tag || ''), clip: id, off: off, len: len, rate: rate, rate1: o.rate1 || rate, need: need });
@@ -23960,18 +24656,22 @@ window.CONFIG = {
   function reactNowLu() { return Math.max(0, reactRawLu()); }
   function reactRawLu() { return reactLu - 3 * Math.max(0, now() - reactAt); }
   function crowdLiftLu() { return Math.max(bedNowLufs() - C('sound_bed_lufs', -23), reactRawLu()); }
-  var CAL = { rise: -1.6, ooh: -3.8, groan: -0.2, cheer: 2.0, boo: -5.8, roar: -2.9, applause: -3.3 };
-  var riseLu = -120, riseEnd = -1, riseOff = -1, lastOoh = null;
-  function riseRoom(own) {
-    var top = C('sound_build_top_lu', 5.5), b = bedNowLu(Math.max(mood.excite, mm ? Mood.target(mood, mm) : 0));
-    return Math.min(own, b >= top - 1 ? b - 6 : 10 * Math.log(Math.pow(10, top / 10) - Math.pow(10, b / 10)) / Math.LN10);
+  var CAL = { rise: -1.6, ooh: -3.8, groan: -0.85, cheer: 0.5, boo: -6.5, roar: -2.9, applause: -3.3 };
+  var oohWhy = null, riseLu = -120, riseEnd = -1, riseOff = -1, lastOoh = null, oohOverFrom = -1, oohOverUntil = -1, riseOverFrom = -1, riseOverUntil = -1, riseOverPre = -120;
+  function riseRoom(own, over, lift) {
+    var top = C('sound_build_top_lu', 5.5), e = Math.max(mood.excite, mm ? Mood.target(mood, mm) : 0), b = bedNowLu(e);
+    if (!over) return Math.min(own, b >= top - 1 ? b - 6 : 10 * Math.log(Math.pow(10, top / 10) - Math.pow(10, b / 10)) / Math.LN10);
+    var b0 = bedNowLu(e, true), want = Math.min(top, Math.max(b + (lift || 0), 10 * Math.log(Math.pow(10, b0 / 10) + Math.pow(10, own / 10)) / Math.LN10));
+    return want > b0 + 0.05 ? 10 * Math.log(Math.pow(10, want / 10) - Math.pow(10, b0 / 10)) / Math.LN10 : b0 - 6;
   }
   function oohRoom(own, team) {
     var top = C('sound_ooh_top_lu', 7.2);
     own = Math.min(own, top);
     if (team >= 0 && mood.support[team] >= 0.5) {
-      var t = now(), crowd = Math.pow(10, bedNowLu() / 10) + (t <= Math.min(riseEnd, riseOff + 0.1) ? Math.pow(10, riseLu / 10) : 0) + strikesLu(t);
-      own = Math.max(own, Math.min(10 * Math.log(crowd) / Math.LN10 + C('sound_ooh_over_lu', 1.5), C('sound_ooh_floor_top_lu', top)));
+      var t = now(), crowd = Math.pow(10, bedNowLu() / 10) + (t <= Math.min(riseEnd, riseOff + 0.1) ? Math.pow(10, riseLu / 10) : 0) + strikesLu(t), cap = C('sound_ooh_floor_top_lu', top);
+      if (t - riseOverFrom < 0.5 && riseOverPre > -99) { crowd = Math.max(crowd, Math.pow(10, riseOverPre / 10) + strikesLu(t)); cap += C('sound_ooh_quick_db', 0); }
+      own = Math.max(own, Math.min(10 * Math.log(crowd) / Math.LN10 + C('sound_ooh_over_lu', 1.5), cap));
+      if (trace) oohWhy = { bed: +bedNowLu().toFixed(2), rise: t <= Math.min(riseEnd, riseOff + 0.1) ? +riseLu.toFixed(2) : null, strikes: +(10 * Math.log(strikesLu(t) + 1e-9) / Math.LN10).toFixed(2), quick: t - riseOverFrom < 0.5, crowd: +(10 * Math.log(crowd) / Math.LN10).toFixed(2) };
     }
     return own;
   }
@@ -23982,34 +24682,37 @@ window.CONFIG = {
     lastReactT = Math.max(lastReactT, t);
     var k = cu.kind, team = cu.team, lu = Mood.reactLu(cu.lu + (k === 'ooh' ? C('sound_ooh_lu', 9.5) - 9.5 : 0));
     var sup = team >= 0 && !cu.abs ? Mood.supportDb(mood.support[team]) : 0, ren = null;
-    if (k === 'rise') lu = riseRoom(lu + sup) - sup;
+    var riseOver = k === 'rise' && cu.hold && C('sound_rise_takes_over', 0) && team >= 0 && mood.support[team] >= 0.5;
+    if (riseOver) riseOverPre = bedNowLu(Math.max(mood.excite, mm ? Mood.target(mood, mm) : 0));
+    if (k === 'rise') lu = riseRoom(lu + sup, riseOver, cu.shot ? C('sound_build_lift_lu', 0) : 0) - sup;
     else if (k === 'ooh') {
       ren = lastOoh && lastOoh.team === team && t - lastOoh.t < C('sound_ooh_renew_s', 0.9) ? lastOoh : null;
       lu = (ren ? Math.min(ren.own + C('sound_ooh_renew_db', 1), Math.max(C('sound_ooh_top_lu', 7.2), ren.own)) : oohRoom(lu + sup, team)) - sup;
     }
-    var L = reactLufs(lu + (CAL[k] || 0), team, cu.abs), pan = teamPan(team), rv;
+    var L = reactLufs(lu + (CAL[k] || 0), team, cu.abs) - (cu.cut || 0), pan = teamPan(team), rv;
     var luNow = L - C('sound_bed_lufs', -23);
     if (luNow > reactNowLu()) { reactLu = luNow; reactAt = t; }
-    if (trace) trace.push({ t: t, kind: 'react', name: k, lu: cu.lu, team: team, lufs: L, own: +(lu + sup).toFixed(2), renew: ren ? ren.first : undefined, step: stepN, simT: mm ? mm.t : 0 });
+    if (trace) { trace.push({ t: t, kind: 'react', name: k, lu: cu.lu, team: team, lufs: L, own: +(lu + sup).toFixed(2), renew: ren ? ren.first : undefined, step: stepN, simT: mm ? mm.t : 0, why: k === 'ooh' ? oohWhy : undefined }); oohWhy = null; }
     pulse(k === 'roar' ? 0.25 : k === 'ooh' ? 0.2 : k === 'cheer' ? 0.1 : 0);
     if (k === 'rise') {
-      rv = reactVoice({ tag: 'rise', regions: ['rise', 'excited'], len: (cu.dur || 2) + 1.2, gain: gainFor(c, ['rise', 'excited'], L, 1), att: 0.25, hold: cu.dur || 2, fall: 0.8, pan: pan * 0.7, t: t, pri: cu.pri, holdable: cu.hold });
-      if (rv && cu.hold) { held.push(rv); riseLu = lu + sup; riseEnd = t + 0.25 + (cu.dur || 2); riseOff = Infinity; }
+      rv = reactVoice({ tag: 'rise', regions: ['rise', 'excited'], evenRef: ['rise', 'excited'], even: 2, len: (cu.dur || 2) + 1.2, gain: gainFor(c, ['rise', 'excited'], L, 1), att: 0.25, hold: cu.dur || 2, fall: 0.8, pan: pan * 0.7, t: t, pri: cu.pri, holdable: cu.hold });
+      if (rv && cu.hold) { held.push(rv); riseLu = lu + sup; riseEnd = t + 0.25 + (cu.dur || 2); riseOff = Infinity; if (riseOver) { riseOverFrom = t; riseOverUntil = riseEnd; } }
     } else if (k === 'ooh') {
       var vs = [];
       if (ren) for (var q = 0; q < ren.voices.length; q++) fadeOut(ren.voices[q], 0.12);
-      for (var i = 0; i < 2; i++) { var o0 = 1.04 + R() * 0.04; rv = reactVoice({ tag: 'ooh', regions: ['excited'], len: 1.6, gain: gainFor(c, ['excited'], L + 1.5, 2), att: ren ? 0.2 : 0.06, hold: 0.12 + R() * 0.08, fall: 1.1 + R() * 0.25, pan: pan * (i ? 0.6 : 1), t: t + i * (0.012 + R() * 0.02), rate0: o0, rate1: o0 - 0.1 - R() * 0.04, glide: 1.3 + R() * 0.2, peak: [560 + R() * 80, 5], pri: 4 }); if (rv) vs.push(rv); }
+      for (var i = 0; i < 2; i++) { var o0 = 1.04 + R() * 0.04; rv = reactVoice({ tag: 'ooh', regions: ['excited'], evenRef: ['excited'], even: 0.6, len: 1.6, gain: gainFor(c, ['excited'], L + 1.5, 2), att: ren ? 0.2 : 0.06, hold: 0.12 + R() * 0.08, fall: 1.1 + R() * 0.25, pan: pan * (i ? 0.6 : 1), t: t + i * (0.012 + R() * 0.02), rate0: o0, rate1: o0 - 0.1 - R() * 0.04, glide: 1.3 + R() * 0.2, peak: [560 + R() * 80, 5], pri: 4 }); if (rv) vs.push(rv); }
       lastOoh = { t: t, team: team, own: lu + sup, first: ren ? ren.first : t, voices: vs };
+      if (C('sound_ooh_takes_over', 0) && team >= 0 && mood.support[team] >= 0.5) { if (!ren) oohOverFrom = t; oohOverUntil = t + C('sound_ooh_takeover_s', 0.9); }
       if (cu.big && !ren && R() < 0.7) aww(t + 0.6 + R() * 0.2, gainFor(c, ['fall'], L - 6, 1), 2.4, 0.3, 0.6, pan, 3);
     } else if (k === 'groan') {
       var withAww = cu.real || R() < 0.5;
       if (withAww) aww(t, gainFor(c, ['fall'], L, 2), 2.6, 0.15, 0.8, pan, 3);
       var g0 = 0.97 + R() * 0.06;
-      reactVoice({ tag: 'groan', regions: ['excited', 'rise'], len: 1.9, gain: withAww ? gainFor(c, ['excited'], L - 2, 2) : gainFor(c, ['excited'], L, 1), att: 0.15, hold: 0.2 + R() * 0.1, fall: 1.0, pan: pan * 0.8, t: t, rate0: g0, rate1: g0 - 0.1 - R() * 0.04, glide: 1.6 + R() * 0.2, lp: 1400 + R() * 200, pri: 3 });
+      reactVoice({ tag: 'groan', regions: ['excited', 'rise'], evenRef: ['excited'], even: 1, len: 1.9, gain: withAww ? gainFor(c, ['excited'], L - 2, 2) : gainFor(c, ['excited'], L, 1), att: 0.15, hold: 0.2 + R() * 0.1, fall: 1.0, pan: pan * 0.8, t: t, rate0: g0, rate1: g0 - 0.1 - R() * 0.04, glide: 1.6 + R() * 0.2, lp: 1400 + R() * 200, pri: 3 });
     } else if (k === 'cheer') {
-      reactVoice({ tag: 'cheer', regions: ['excited'], len: 1.4, gain: gainFor(c, ['excited'], L, 1), att: 0.06, hold: 0.15, fall: 0.8, pan: pan, t: t, rate0: 0.97 + R() * 0.06, pri: cu.pri });
+      reactVoice({ tag: 'cheer', regions: ['excited'], evenRef: ['excited'], even: 0.6, len: 1.4, gain: gainFor(c, ['excited'], L, 1), att: 0.06, hold: 0.15, fall: 0.8, pan: pan, t: t, rate0: 0.97 + R() * 0.06, pri: cu.pri });
     } else if (k === 'boo') {
-      if (C('sound_boo', 1)) reactVoice({ tag: 'boo', regions: ['rise', 'excited'], len: 2.6, gain: gainFor(c, ['rise', 'excited'], L + 2, 1), att: 0.3, hold: 1.0, fall: 1.0, pan: pan, t: t, rate0: 0.86, rate1: 0.86, lp: 900, peak: [350, 6], pri: cu.pri });
+      if (C('sound_boo', 1)) reactVoice({ tag: 'boo', regions: ['rise', 'excited'], evenRef: ['rise', 'excited'], even: 1.5, len: 2.6, gain: gainFor(c, ['rise', 'excited'], L + 2, 1), att: 0.3, hold: 1.0, fall: 1.0, pan: pan, t: t, rate0: 0.86, rate1: 0.86, lp: 900, peak: [350, 6], pri: cu.pri });
       if (cu.whistles && C('sound_fan_whistles', 1)) fanWhistles(4 + Math.floor(R() * 7), t + 0.1, 1.2, L - 6, pan);
     } else if (k === 'roar') roar(cu, t, L, pan);
     else if (k === 'applause') applause(t, cu.dur || 4, L, pan, cu.pri);
@@ -24020,16 +24723,17 @@ window.CONFIG = {
   }
   function roar(cu, t, L, pan) {
     var c = clips.crowd, short = !!cu.short, n = cu.away ? 2 : 3;
-    var hold = short ? 0.6 + R() * 0.4 : 2.2 + R() * 0.8, fall = short ? 1.2 + R() * 0.5 : 1.8 + R() * 0.7, dL = (R() * 2 - 1) * 0.8;
+    var hold = short ? 0.6 + R() * 0.4 : C('sound_goal_hold_s', 2.2) + R() * 0.8, fall = short ? 1.2 + R() * 0.5 : 1.8 + R() * 0.7, dL = (R() * 2 - 1) * C('sound_goal_vary_db', 0.8);
     var pans = cu.away ? [PAN_AWAY, PAN_AWAY * 0.7] : [pan * 0.8 - 0.2, pan * 0.3, pan * -0.3 + 0.3];
     for (var i = 0; i < n; i++) {
       var r0 = 0.95 + R() * 0.04, r1 = 1.04 + R() * 0.06, r2 = 0.97 + R() * 0.06;
-      reactVoice({ tag: 'roar', cands: 24, regions: ['rise', 'excited'], len: hold + (short ? 1.6 : 2.6 + 0.6 * R()), gain: gainFor(c, ['excited'], L + 1 + dL, n), att: 0.06 + R() * 0.04, hold: hold * (0.9 + R() * 0.2), fall: fall,
+      reactVoice({ tag: 'roar', cands: 24, regions: C('sound_roar_fall', 0) ? ['rise', 'excited', 'fall'] : ['rise', 'excited'], evenRef: ['excited'], even: C('sound_roar_even_s', 2), evenOnset: C('sound_roar_even_onset_s', 0), onset: C('sound_roar_onset_db', 2.5), len: hold + (short ? 1.6 : 2.6 + 0.6 * R()), gain: gainFor(c, ['excited'], L + 1 + dL, n), att: 0.06 + R() * 0.04, hold: hold * (0.9 + R() * 0.2), fall: fall,
         pan: clamp((pans[i] || 0) + (R() - 0.5) * 0.15, -1, 1), t: t + i * 0.01 + R() * 0.04, rate0: r0, rate1: r1, glide: 0.28 + R() * 0.15, rate2: r2, glide2: 3.5 + R() * 2, shelf: [5 + R() * 2, 2], accent: short ? 1 : dbg(C('sound_goal_burst_db', 2.3)), pri: 5 });
     }
     if (short) return;
+    if (C('sound_roar_takes_over', 0)) for (var q = 0; q < reacts.length; q++) { var o = reacts[q]; if (o.tag === 'rise' || (o.tag === 'ooh' && t - o.t < 0.6)) fadeOut(o, 0.06); }
     goalDuckUntil = t + 4.5;
-    applause(t + 0.8 + R() * 0.3, 9, L - 10, pan * 0.8, 4, 0.6 + R() * 0.4, 1.4);
+    applause(t + 0.8 + R() * 0.3, 9, L + C('sound_goal_applause_db', -10), pan * 0.8, 4, 0.6 + R() * 0.4, 1.4);
     if (C('sound_fan_whistles', 1)) fanWhistles(2 + Math.floor(R() * 3), t + 0.6, 2.4, L - 12, pan);
   }
   var goalDuckUntil = -1;
@@ -24049,7 +24753,7 @@ window.CONFIG = {
       letGo(s, [g, p]);
     }
   }
-  function release() { if (held.length) riseOff = now(); for (var i = 0; i < held.length; i++) fadeOut(held[i], 0.25); held.length = 0; }
+  function release() { if (held.length) riseOff = now(); if (riseOverUntil > now() + 0.05) riseOverUntil = now() + 0.05; for (var i = 0; i < held.length; i++) fadeOut(held[i], 0.25); held.length = 0; }
 
   function startRhythm(team, delay, bars) {
     if (!C('sound_rhythm', 1) || !kit.drum || !clips.applause || !mood) return;
@@ -24065,8 +24769,9 @@ window.CONFIG = {
     while (r.next < total && r.t0 + r.next < t + 0.6) {
       var bar = Math.floor(r.next / barLen), inBar = r.next - bar * barLen, at = r.t0 + r.next;
       var lv = (mood ? Mood.supportDb(mood.support[r.team] || 0.5) + Mood.sizeDb(mood.size) : 0) + C('sound_sfx_db', 0);
-      for (var i = 0; i < r.pat.hits.length; i++) if (Math.abs(r.pat.hits[i][0] * r.beat - inBar) < 1e-6) drumHit(at, -20 + lv, r.pan);
-      for (var j = 0; j < r.pat.claps.length; j++) if (Math.abs(r.pat.claps[j] * r.beat - inBar) < 1e-6) clapHit(at, -17 + lv, r.pan);
+      var gone = at < t - 0.05;
+      for (var i = 0; i < r.pat.hits.length && !gone; i++) if (Math.abs(r.pat.hits[i][0] * r.beat - inBar) < 1e-6) drumHit(at, -20 + lv, r.pan);
+      for (var j = 0; j < r.pat.claps.length && !gone; j++) if (Math.abs(r.pat.claps[j] * r.beat - inBar) < 1e-6) clapHit(at, -17 + lv, r.pan);
       var nxt = Infinity;
       for (var k = 0; k < r.pat.claps.length; k++) { var q = bar * barLen + r.pat.claps[k] * r.beat; if (q > r.next + 1e-6 && q < nxt) nxt = q; }
       for (var k2 = 0; k2 < r.pat.hits.length; k2++) { var q2 = bar * barLen + r.pat.hits[k2][0] * r.beat; if (q2 > r.next + 1e-6 && q2 < nxt) nxt = q2; }
@@ -24151,7 +24856,7 @@ window.CONFIG = {
   };
   function newMatch(m) {
     mm = m; mood = Mood.create(m); lastLog = m.log.length; lastOwner = m.owner; lastNet = m.ball.netHit; lastShotKick = m.ball.lastKick; shotReacted = null;
-    lastOoh = null; riseLu = -120; riseEnd = riseOff = -1; strikes.length = 0;
+    lastOoh = null; riseLu = -120; riseEnd = riseOff = -1; strikes.length = 0; oohOverFrom = oohOverUntil = riseOverFrom = riseOverUntil = -1; riseOverPre = -120;
     prevBx = Math.abs(m.ball.pos.x); sawWhistle = false; rhythm = null; lastRhythm = -999; release();
     for (var i = 0; i < m.log.length; i++) if (m.log[i].type === 'whistle') sawWhistle = true;
   }
@@ -24166,7 +24871,7 @@ window.CONFIG = {
       return;
     }
     if (!ac || !built || broken || scene === 'pause') return;
-    if (cu.t === 'sfx') { if (!kit[cu.name]) kitNeed(cu.name); playSfx(cu.name, cu.db, cu.rate, cu.delay); }
+    if (cu.t === 'sfx') { if (!kit[cu.name]) kitNeed(cu.name); playSfx(cu.name, cu.db, cu.rate, cu.delay, cu.top); }
     else if (cu.t === 'whistle') playWhistle(cu.kind, cu.lu, cu.rate, cu.delay);
     else if (cu.t === 'react') playReact(cu);
   }
@@ -24243,9 +24948,17 @@ window.CONFIG = {
     pauseAt = Date.now();
     var t = now(), p = N.pauseDuck.gain, s = C('sound_pause_suspend_s', 20);
     try { p.cancelScheduledValues(t); p.setValueAtTime(p.value, t); p.setTargetAtTime(dbg(C('sound_pause_duck_db', -14)), t, 0.1); p.setTargetAtTime(0, t + s, 0.3); } catch (e) { p.value = 0.2; }
+    holdBed(t);
     clearTimeout(pauseTimer);
     pauseTimer = setTimeout(function () { if (scene === 'pause') { pauseSusp = true; suspendSoon(); } }, (s + 1.4) * 1000);
   }
+  function holdBed(t) {
+    for (var i = 0; i < voices.length; i++) holdParam(voices[i].level.gain, t);
+    if (N.shelf) holdParam(N.shelf.gain, t);
+    for (var k in VKEY) delete lastTargets[VKEY[k]];
+    delete lastTargets.shelf; delete lastTargets.v_murmur;
+  }
+  function holdParam(p, t) { try { var x = p.value; p.cancelScheduledValues(t); p.setValueAtTime(x, t); } catch (e) { } }
   function leavePause() {
     clearTimeout(pauseTimer); pauseAt = 0; pauseT = 0; pauseSusp = false;
     wake();
@@ -24284,7 +24997,7 @@ window.CONFIG = {
     return { context: ac ? ac.state : 'none', rate: ac ? ac.sampleRate : 0, decode: decodeState, why: decodeFail, clips: Object.keys(clips), kitLeft: kitQueue.length, voices: voices.length,
       sources: srcCount, reacts: reacts.length, scene: scene, volume: vol, gain: Kit.volumeGain(vol), excite: mood ? mood.excite : 0, mood: mood ? mood.moodDb : 0, broken: broken, leads: leadsOf(),
       pauseT: pauseT, pauseSuspended: pauseSusp, hidden: hidden, errors: errN, failed: failedN, swell: swellDb,
-      crowdLu: mood ? crowdLiftLu() : 0 };
+      crowdLu: mood ? crowdLiftLu() : 0, bedLu: mood ? bedNowLu() : 0, exOut: excitedOut(now()) };
   };
   function leadsOf() { var o = {}; for (var k in clips) o[k] = Math.round(clips[k].lead * (ac ? ac.sampleRate : 48000)); return o; }
   S.clipInfo = function () {
@@ -24309,6 +25022,7 @@ window.CONFIG = {
   var FONT = '-apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif';
   var COND = '"Arial Narrow", "Helvetica Neue Condensed", "Roboto Condensed", ' + FONT;
   H.showRadar = true;
+  H.last = { tag: null, hint: null };
 
   H.init = function (canvas) { cv = canvas; g = cv.getContext('2d'); H.resize(); };
   H.resize = function () {
@@ -24317,7 +25031,111 @@ window.CONFIG = {
     cv.width = Math.round(W * dpr); cv.height = Math.round(Hh * dpr); cv.style.width = W + 'px'; cv.style.height = Hh + 'px';
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
   };
-  H.reset = function (m) { captions = []; lastLog = m ? m.log.length : 0; };
+  H.reset = function (m) { captions = []; lastLog = m ? m.log.length : 0; tagA = 1; tagT = -1; hintAt = null; };
+
+  function cfg(k, d) {
+    var c = window.CONFIG && window.CONFIG[k];
+    if (c === undefined || c === null) return d;
+    return typeof c === 'object' ? c.value : c;
+  }
+  var men = [], pa = { x: 0, y: 0, vis: true }, pb = { x: 0, y: 0, vis: true };
+  function findMen(m) {
+    men.length = 0;
+    var V = R11.View;
+    if (!V || !V.project || cfg('hud_clear_on', 1) < 0.5) return;
+    var pad = cfg('hud_clear_pad', 6), head = cfg('hud_clear_head_m', 0.35), wide = cfg('hud_clear_wide', 0.25);
+    var figs = V.figures ? V.figures() : null;
+    for (var i = 0; i < m.players.length; i++) {
+      var p = m.players[i]; if (p.off) continue;
+      var f = figs && figs[i] && figs[i].root, fx = f ? f.position.x : p.pos.x, fz = f ? f.position.z : p.pos.z;
+      if (f && f.visible === false) continue;
+      var tall = (p.who && p.who.build ? p.who.build.height : 1.8) + head;
+      V.project(fx, 0, fz, pa); V.project(fx, tall, fz, pb);
+      if (!pa.vis || !pb.vis) continue;
+      var hw = Math.abs(pa.y - pb.y) * wide;
+      men.push({ x0: Math.min(pa.x, pb.x) - hw - pad, y0: Math.min(pa.y, pb.y) - pad, x1: Math.max(pa.x, pb.x) + hw + pad, y1: Math.max(pa.y, pb.y) + pad, id: p.id });
+    }
+    var bm = V.ballMesh ? V.ballMesh() : null, b = bm ? bm.position : m.ball.pos, rb = R11.Ball && R11.Ball.R ? R11.Ball.R : 0.11;
+    V.project(b.x, b.y, b.z, pa); V.project(b.x, b.y + 2 * rb, b.z, pb);
+    if (pa.vis) { var r = Math.max(3, Math.abs(pa.y - pb.y)) + pad; men.push({ x0: pa.x - r, y0: pa.y - r, x1: pa.x + r, y1: pa.y + r, id: -1 }); }
+  }
+  function under(x0, y0, x1, y1, key) {
+    var out = [];
+    for (var i = 0; i < men.length; i++) {
+      var b = men[i];
+      if (key !== undefined && b.id !== key && b.id !== -1) continue;
+      if (b.x0 < x1 && b.x1 > x0 && b.y0 < y1 && b.y1 > y0) out.push(b.id);
+    }
+    return out;
+  }
+  var tagA = 1, tagT = -1;
+  function tagFade(m, covered) {
+    var lo = M.clamp(cfg('hud_tag_clear_alpha', 0.25), 0, 1), want = covered ? lo : 1;
+    var dt = tagT < 0 || m.t < tagT ? 1e9 : m.t - tagT;
+    tagT = m.t;
+    var stepA = dt / Math.max(0.01, cfg('hud_tag_fade_s', 0.25)) * Math.max(0.01, 1 - lo);
+    tagA = want < tagA ? Math.max(want, tagA - stepA) : Math.min(want, tagA + stepA);
+    return tagA;
+  }
+  var hintAt = null;
+  function hintMan(m) {
+    var h = m.human, r = m.restart;
+    if (!h || h.team < 0 || h.pid < 0) return -2;
+    if (r && r.ready && r.team === h.team && r.taker === h.pid && r.type !== 'penalty' && (m.phase === 'stopped' || m.phase === 'kickoff')) return h.pid;
+    var gh = m.gkHold, k = gh && m.players[gh.pid];
+    if (m.phase === 'play' && gh && !gh.released && m.owner === gh.pid && k && k.team === h.team && h.pid === gh.pid) return gh.pid;
+    return -2;
+  }
+  function rowPlaces(w, hh, x0, y0) {
+    var hw = w / 2, hh2 = hh / 2, gap = cfg('hud_hint_gap', 8), edge = 12, row = [];
+    for (var i = 0; i < men.length; i++) {
+      var b = men[i];
+      if (b.y0 < y0 + hh2 && b.y1 > y0 - hh2) { row.push({ x: b.x0 - gap - hw, y: y0 }); row.push({ x: b.x1 + gap + hw, y: y0 }); }
+    }
+    row = row.filter(function (c) { return c.x - hw >= edge && c.x + hw <= W - edge; });
+    row.sort(function (a, c) { return Math.abs(a.x - x0) - Math.abs(c.x - x0) || a.x - c.x; });
+    return row;
+  }
+  function upPlaces(w, hh, x0, who) {
+    var hw = w / 2, hh2 = hh / 2, gap = cfg('hud_hint_gap', 8), top = cfg('hud_hint_top', 180), out = [], y = Infinity, i;
+    for (i = 0; i < men.length; i++) if (men[i].id === who || men[i].id === -1) y = Math.min(y, men[i].y0);
+    for (var n = 0; n < 3 && isFinite(y); n++) {
+      var cy = y - gap - hh2;
+      if (cy < top) break;
+      out.push({ x: x0, y: cy });
+      var hit = under(x0 - hw, cy - hh2, x0 + hw, cy + hh2);
+      y = Infinity;
+      for (i = 0; i < men.length; i++) if (hit.indexOf(men[i].id) >= 0) y = Math.min(y, men[i].y0);
+    }
+    return out;
+  }
+  function placeHint(m, text, w, hh, x0, y0) {
+    var who = m ? hintMan(m) : -2, hw = w / 2, hh2 = hh / 2, row, up, pick = null;
+    var clear = function (cx, cy, key) { return !under(cx - hw, cy - hh2, cx + hw, cy + hh2, key).length; };
+    var first = function (list, key) { for (var j = 0; j < list.length; j++) if (clear(list[j].x, list[j].y, key)) return list[j]; return null; };
+    if (who === -2 || !men.length) { hintAt = null; return { x: x0, y: y0, moved: false }; }
+    var k = hintAt, keep = function () { return { x: k.x, y: k.y, moved: k.moved }; };
+    var same = !!k && k.text === text && k.who === who && k.W === W && k.H === Hh && m.t >= k.t, settled = same && k.settled;
+    if (same && clear(k.x, k.y, who)) {
+      if (clear(k.x, k.y)) { k.underT = -1; return keep(); }
+      if (k.underT < 0) k.underT = m.t;
+      if (k.settled || m.t - k.underT < cfg('hud_hint_settle_s', 0.5)) return keep();
+      pick = clear(x0, y0) ? { x: x0, y: y0 } : first(rowPlaces(w, hh, x0, y0));
+      if (!pick) { k.underT = m.t; return keep(); }
+      settled = true;
+    } else {
+      pick = clear(x0, y0) ? { x: x0, y: y0 } : null;
+      row = pick ? [] : rowPlaces(w, hh, x0, y0);
+      pick = pick || first(row);
+      if (!pick && !clear(x0, y0, who)) {
+        up = upPlaces(w, hh, x0, who);
+        pick = first(up) || first(row, who) || first(up, who);
+      }
+      pick = pick || { x: x0, y: y0 };
+    }
+    hintAt = { text: text, who: who, W: W, H: Hh, t: m.t, underT: -1, settled: settled, x: pick.x, y: pick.y, moved: pick.x !== x0 || pick.y !== y0 };
+    return { x: pick.x, y: pick.y, moved: hintAt.moved };
+  }
 
   function crest(club, size) {
     var k = club.id + size;
@@ -24364,14 +25182,16 @@ window.CONFIG = {
     if (!m) return;
     readLog(m);
     o = o || {};
+    H.last.tag = H.last.hint = null;
+    if (o.replay) men.length = 0; else findMen(m);
     scoreboard(m);
-    if (!o.replay) {
+    if (!o.replay && m.phase !== 'goal') {
       playerTag(m);
       powerBar(m);
       if (H.showRadar && m.phase !== 'halftime' && m.phase !== 'fulltime') radar(m);
     }
     caption(m);
-    if (o.hint) hint(o.hint);
+    if (o.hint) hint(o.hint, o.replay ? null : m); else hintAt = null;
     if (o.replay) { g.save(); g.font = '800 18px ' + COND; g.textAlign = 'right'; g.textBaseline = 'middle'; rr(W - 150, 18, 128, 32, 6); g.fillStyle = 'rgba(8,14,28,0.78)'; g.fill(); g.fillStyle = '#ffd24a'; g.fillText('REPLAY', W - 40, 35); g.fillStyle = '#e3262b'; g.beginPath(); g.arc(W - 132, 34, 6, 0, Math.PI * 2); g.fill(); g.restore(); }
     if (m.shootout) shootoutTally(m);
   };
@@ -24415,7 +25235,10 @@ window.CONFIG = {
     var h = m.human; if (h.team < 0 || h.pid < 0) return;
     var p = m.players[h.pid]; if (!p || p.off) return;
     var x = 22, y = Hh - 64, w = 230, hh = 40;
+    var below = under(x, y, x + w, y + hh), a = tagFade(m, below.length > 0);
+    H.last.tag = { x0: x, y0: y, x1: x + w, y1: y + hh, alpha: a, under: below };
     g.save();
+    g.globalAlpha = a;
     rr(x, y, w, hh, 6); g.fillStyle = 'rgba(8,14,28,0.72)'; g.fill();
     g.fillStyle = kitOf(m, h.team).shirt; rr(x + 6, y + 6, 30, hh - 12, 4); g.fill();
     g.fillStyle = kitOf(m, h.team).number || '#fff'; g.font = '800 16px ' + COND; g.textAlign = 'center'; g.textBaseline = 'middle';
@@ -24486,10 +25309,11 @@ window.CONFIG = {
     g.restore();
   }
 
-  function hint(text) {
+  function hint(text, m) {
     g.save();
     g.font = '600 15px ' + FONT; g.textAlign = 'center'; g.textBaseline = 'middle';
-    var w = g.measureText(text).width + 30, x = W / 2, y = Hh - 168;
+    var w = g.measureText(text).width + 30, at = placeHint(m, text, w, 30, W / 2, Hh - 168), x = at.x, y = at.y;
+    H.last.hint = { x0: x - w / 2, y0: y - 15, x1: x + w / 2, y1: y + 15, moved: at.moved, under: under(x - w / 2, y - 15, x + w / 2, y + 15), text: text };
     rr(x - w / 2, y - 15, w, 30, 15); g.fillStyle = 'rgba(8,14,28,0.72)'; g.fill();
     g.fillStyle = '#ffffff'; g.fillText(text, x, y + 1);
     g.restore();
@@ -25080,8 +25904,11 @@ window.CONFIG = {
     row('Volume', choice('volume', [[0, 'Off'], [0.35, 'Low'], [0.7, 'Normal'], [1, 'Loud']]));
     w.appendChild(t);
     w.appendChild(el('h3', 'sub', 'Keyboard'));
-    var LABELS = R11.Input.LABELS || { up: 'Move up', down: 'Move down', left: 'Move left', right: 'Move right', sprint: 'Sprint', pass: 'Pass · tackle',
-      shoot: 'Shoot · slide', lob: 'Lofted pass · cross', through: 'Through ball · second presser', switch: 'Switch player' };
+    var LABELS = R11.Input.LABELS || { up: 'Move up', down: 'Move down', left: 'Move left', right: 'Move right', sprint: 'Sprint',
+      pass: 'Pass · defending: tap to tackle, hold to close down and win it · keeper: throw',
+      shoot: 'Shoot · defending: hold to close down and go for the ball, a teammate presses too · keeper: driven kick',
+      curve: 'Curve shot (hold with Shoot)', lob: 'Lofted pass, cross · slide tackle · keeper: long kick',
+      through: 'Through ball · defending: keeper comes out (tap or hold) · keeper: throw into space', switch: 'Switch player' };
     var kt = el('table', 'set keys');
     R11.Input.BINDABLE.forEach(function (a) {
       var tr = el('tr'); tr.appendChild(el('td', 'k', LABELS[a] || a));
