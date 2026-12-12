@@ -1,6 +1,6 @@
-/* Rival Eleven 1.4.0: the 55 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
+/* Rival Eleven 1.5.0: the 55 scripts of the game in the order of its index.html (three.js among them: MIT License, three.LICENSE.txt), then the offline part of this folder. */
 window.R11 = window.R11 || {};
-window.R11.BUILD = "1.4.0-012b15760b84b66e";
+window.R11.BUILD = "1.5.0-75fc7f791abfda64";
 void 0,
 /**
  * @license
@@ -506,8 +506,8 @@ window.CONFIG = {
   cushion_chest_y: { value: 1.05, min: 0.8, max: 1.4, step: 0.05 },
   cushion_ball_ease: { value: 0.05, min: 0, max: 0.2, step: 0.01 },
   beaten_lean: { value: 0.3, min: 0, max: 1, step: 0.05 },
-  p_easy_strength: { value: 0.8, min: 0, max: 1, step: 0.01 },
-  p_normal_strength: { value: 0.85, min: 0, max: 1, step: 0.005 },
+  p_easy_strength: { value: 0.9, min: 0, max: 1, step: 0.01 },
+  p_normal_strength: { value: 1, min: 0, max: 1, step: 0.005 },
   p_hard_strength: { value: 1, min: 0, max: 1, step: 0.01 },
   p_floor_press_rate: { value: 0.25, min: 0.1, max: 3, step: 0.05 },
   p_floor_slide_rate: { value: 0.05, min: 0, max: 2, step: 0.05 },
@@ -706,11 +706,11 @@ window.CONFIG = {
   p_easy_pass_reach: { value: 0.4, min: 0.4, max: 0.82, step: 0.01 },
   p_easy_pass_chase: { value: 0.2, min: 0, max: 1, step: 0.05 },
   p_easy_pass_press2: { value: 0, min: 0, max: 1, step: 1 },
-  p_def_easy_strength: { value: 0.71, min: 0, max: 1, step: 0.01 },
-  p_def_normal_strength: { value: 0.77, min: 0, max: 1, step: 0.005 },
-  p_def_hard_strength: { value: 0.77, min: 0, max: 1, step: 0.01 },
+  p_def_easy_strength: { value: 0.74, min: 0, max: 1, step: 0.01 },
+  p_def_normal_strength: { value: 0.8, min: 0, max: 1, step: 0.005 },
+  p_def_hard_strength: { value: 0.83, min: 0, max: 1, step: 0.01 },
   p_easy_press_hold: { value: 1, min: 0, max: 1, step: 0.05 },
-  p_normal_press_hold: { value: 1, min: 0, max: 1, step: 0.05 },
+  p_normal_press_hold: { value: 0.25, min: 0, max: 1, step: 0.05 },
   p_hard_press_hold: { value: 0, min: 0, max: 1, step: 0.05 },
   p_easy_press_noise: { value: 0, min: 0, max: 1, step: 0.05 },
   p_normal_press_noise: { value: 0, min: 0, max: 1, step: 0.05 },
@@ -739,12 +739,12 @@ window.CONFIG = {
   p_easy_cpu_slide: { value: 1, min: 0, max: 1, step: 0.05 },
   p_normal_cpu_slide: { value: 0.75, min: 0, max: 1, step: 0.05 },
   p_hard_cpu_slide: { value: 0.85, min: 0, max: 1, step: 0.05 },
-  p_easy_shot_xg: { value: 0.02, min: 0.01, max: 0.1, step: 0.005 },
-  p_normal_shot_xg: { value: 0.018, min: 0.01, max: 0.1, step: 0.001 },
-  p_hard_shot_xg: { value: 0.02, min: 0.01, max: 0.1, step: 0.005 },
-  p_easy_shot_bonus: { value: 0.3, min: 0, max: 0.5, step: 0.01 },
+  p_easy_shot_xg: { value: 0.015, min: 0.01, max: 0.1, step: 0.005 },
+  p_normal_shot_xg: { value: 0.01, min: 0.01, max: 0.1, step: 0.001 },
+  p_hard_shot_xg: { value: 0.01, min: 0.01, max: 0.1, step: 0.005 },
+  p_easy_shot_bonus: { value: 0.25, min: 0, max: 0.5, step: 0.01 },
   p_normal_shot_bonus: { value: 0.4, min: 0, max: 0.5, step: 0.01 },
-  p_hard_shot_bonus: { value: 0.3, min: 0, max: 0.5, step: 0.01 },
+  p_hard_shot_bonus: { value: 0.45, min: 0, max: 0.5, step: 0.01 },
   p_box_runs: { value: 1, min: 0, max: 1, step: 1 },
   p_box_run_men: { value: 3, min: 1, max: 3, step: 1 },
   p_box_run_time: { value: 3.2, min: 1, max: 8, step: 0.1 },
@@ -759,11 +759,11 @@ window.CONFIG = {
   p_normal_press_slow: { value: 0.9, min: 0.3, max: 1, step: 0.05 },
   p_hard_press_slow: { value: 1, min: 0.3, max: 1, step: 0.05 },
   p_easy_shot_floor_d: { value: 99, min: 10, max: 99, step: 1 },
-  p_normal_shot_floor_d: { value: 27, min: 10, max: 99, step: 1 },
-  p_hard_shot_floor_d: { value: 27, min: 10, max: 99, step: 1 },
+  p_normal_shot_floor_d: { value: 24, min: 10, max: 99, step: 1 },
+  p_hard_shot_floor_d: { value: 33, min: 10, max: 99, step: 1 },
   p_easy_shot_floor_far: { value: 99, min: 10, max: 99, step: 1 },
-  p_normal_shot_floor_far: { value: 34, min: 10, max: 99, step: 1 },
-  p_hard_shot_floor_far: { value: 34, min: 10, max: 99, step: 1 },
+  p_normal_shot_floor_far: { value: 52, min: 10, max: 99, step: 1 },
+  p_hard_shot_floor_far: { value: 44, min: 10, max: 99, step: 1 },
   defend_assist_on: { value: 1, min: 0, max: 1, step: 1 },
   defend_assist_range: { value: 25, min: 5, max: 60, step: 1 },
   defend_assist_cone: { value: 70, min: 20, max: 180, step: 2.5 },
@@ -801,12 +801,12 @@ window.CONFIG = {
   p_hard_pass_body: { value: 0.38, min: 0.2, max: 0.42, step: 0.01 },
   p_hard_pass_react: { value: 0.3, min: 0, max: 1, step: 0.01 },
   p_hard_pass_reach: { value: 0.7, min: 0.4, max: 0.82, step: 0.01 },
-  p_easy_shot_react: { value: 0.4, min: 0, max: 1, step: 0.05 },
-  p_normal_shot_react: { value: 0.4, min: 0, max: 1, step: 0.05 },
-  p_hard_shot_react: { value: 0.3, min: 0, max: 1, step: 0.05 },
-  p_easy_shot_body: { value: 0.2, min: 0, max: 0.42, step: 0.01 },
-  p_normal_shot_body: { value: 0.2, min: 0, max: 0.42, step: 0.01 },
-  p_hard_shot_body: { value: 0.3, min: 0, max: 0.42, step: 0.01 },
+  p_easy_shot_react: { value: 0.2, min: 0, max: 1, step: 0.05 },
+  p_normal_shot_react: { value: 0.2, min: 0, max: 1, step: 0.05 },
+  p_hard_shot_react: { value: 0.05, min: 0, max: 1, step: 0.05 },
+  p_easy_shot_body: { value: 0.3, min: 0, max: 0.42, step: 0.01 },
+  p_normal_shot_body: { value: 0.3, min: 0, max: 0.42, step: 0.01 },
+  p_hard_shot_body: { value: 0.35, min: 0, max: 0.42, step: 0.01 },
   p_shot_body_torso: { value: 0.3, min: 0.2, max: 0.42, step: 0.01 },
   p_easy_person_duel: { value: 1.5, min: 0.5, max: 2, step: 0.01 },
   p_normal_person_duel: { value: 1.3, min: 0.5, max: 2, step: 0.01 },
@@ -869,7 +869,7 @@ window.CONFIG = {
   sound_home_pan: { value: 0.15, min: 0, max: 0.9, step: 0.05 },
   sound_goal_lead_db: { value: 0.5, min: 0, max: 3, step: 0.25 },
   sound_goal_lead_max_db: { value: 1, min: 0, max: 6, step: 0.5 },
-  sound_goal_hold_s: { value: 3.2, min: 1.5, max: 4, step: 0.1 },
+  sound_goal_hold_s: { value: 5, min: 1.5, max: 5.5, step: 0.1 },
   sound_goal_applause_db: { value: -12, min: -20, max: -6, step: 1 },
   sound_lead_db: { value: 0, min: 0, max: 2, step: 0.25 },
   sound_ring_db: { value: -2.5, min: -6, max: 0, step: 0.5 },
@@ -887,6 +887,20 @@ window.CONFIG = {
   sound_build_lift_lu: { value: 2.5, min: 0, max: 5, step: 0.25 },
   sound_shelf_bed_only: { value: 1, min: 0, max: 1, step: 1 },
   sound_excited_out_rise_s: { value: 0.2, min: 0.02, max: 0.5, step: 0.01 },
+  sound_build_swell_s: { value: 1, min: 0, max: 2, step: 0.05 },
+  sound_build_swell_keep: { value: 0, min: 0, max: 1, step: 1 },
+  sound_hold_lift: { value: 1, min: 0, max: 1, step: 1 },
+  sound_body_lift_share: { value: 1, min: 0, max: 1, step: 0.05 },
+  sound_goal_net_top_db: { value: -6, min: -12, max: 0, step: 0.5 },
+  sound_goal_hold_db: { value: 1.25, min: 0, max: 4, step: 0.25 },
+  sound_goal_hold_at_s: { value: 0.6, min: 0, max: 3, step: 0.1 },
+  sound_goal_hold_tau_s: { value: 1.2, min: 0.2, max: 4, step: 0.1 },
+  sound_settle_db: { value: 4, min: 0, max: 10, step: 0.5 },
+  sound_settle_after_s: { value: 8, min: 4, max: 20, step: 0.5 },
+  sound_settle_excite: { value: 0.05, min: 0, max: 0.45, step: 0.05 },
+  sound_settle_in_s: { value: 1.5, min: 0.1, max: 10, step: 0.1 },
+  sound_settle_out_s: { value: 0.4, min: 0.05, max: 5, step: 0.05 },
+  sound_restart_side: { value: 1, min: 0, max: 1, step: 1 },
   hud_clear_on: { value: 1, min: 0, max: 1, step: 1 },
   hud_clear_pad: { value: 6, min: 0, max: 30, step: 1 },
   hud_clear_head_m: { value: 0.35, min: 0, max: 1, step: 0.05 },
@@ -896,13 +910,191 @@ window.CONFIG = {
   hud_hint_gap: { value: 8, min: 0, max: 40, step: 1 },
   hud_hint_top: { value: 180, min: 60, max: 400, step: 10 },
   hud_hint_settle_s: { value: 0.5, min: 0, max: 3, step: 0.1 },
+  mates_on: { value: 1, min: 0, max: 1, step: 1 },
+  mates_keep: { value: 1.2, min: 0, max: 4, step: 0.1 },
+  mates_keep_gain: { value: 0.4, min: 0, max: 2, step: 0.05 },
+  mates_spot_keep: { value: 0.5, min: 0, max: 2, step: 0.05 },
+  mates_lane_drop: { value: 0.5, min: 0, max: 1, step: 0.05 },
+  mates_lane_drop_t: { value: 0.3, min: 0, max: 2, step: 0.05 },
+  mates_time_cost: { value: 1.5, min: 0, max: 3, step: 0.05 },
+  mates_reach_max: { value: 2.5, min: 0.5, max: 9, step: 0.1 },
+  mates_reach_ahead: { value: 3.5, min: 0.5, max: 9, step: 0.1 },
+  mates_near_men: { value: 3, min: 0, max: 6, step: 1 },
+  mates_spacing: { value: 7, min: 3, max: 15, step: 0.5 },
+  mates_short_min: { value: 8, min: 4, max: 14, step: 0.5 },
+  mates_short_max: { value: 14, min: 8, max: 20, step: 0.5 },
+  mates_short_lane: { value: 0.8, min: 0.3, max: 1, step: 0.05 },
+  mates_ahead_min: { value: 10, min: 5, max: 20, step: 0.5 },
+  mates_ahead_max: { value: 20, min: 10, max: 30, step: 0.5 },
+  mates_ahead_men: { value: 2, min: 1, max: 2, step: 1 },
+  mates_ahead_lane: { value: 0.6, min: 0.3, max: 1, step: 0.05 },
+  mates_sprint_from: { value: 5, min: 0, max: 15, step: 0.5 },
+  mates_stamina_min: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  mates_brake: { value: 4, min: 1, max: 9, step: 0.25 },
+  mates_shape_lead: { value: 0.5, min: 0, max: 1.5, step: 0.05 },
+  mates_shape_sprint: { value: 12, min: 4, max: 20, step: 0.5 },
+  mates_shape_stamina: { value: 0.55, min: 0, max: 1, step: 0.05 },
+  mates_lead_smooth: { value: 0.3, min: 0, max: 1.5, step: 0.05 },
+  mates_shape_lane: { value: 1, min: 0, max: 1, step: 1 },
+  mates_shape_shift: { value: 4, min: 0, max: 8, step: 0.5 },
+  mates_go: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_min: { value: 8, min: 4, max: 15, step: 0.5 },
+  mates_go_max: { value: 15, min: 8, max: 25, step: 0.5 },
+  mates_go_gain: { value: 5, min: 0, max: 12, step: 0.5 },
+  mates_go_room: { value: 3, min: 0, max: 8, step: 0.5 },
+  mates_go_room_w: { value: 0.25, min: 0, max: 1, step: 0.05 },
+  mates_go_time: { value: 3.5, min: 0.5, max: 5, step: 0.1 },
+  mates_go_after: { value: 2.2, min: 0.3, max: 4, step: 0.1 },
+  mates_partner: { value: 1, min: 0, max: 1, step: 1 },
+  mates_partner_gap: { value: 2.5, min: 1, max: 5, step: 0.1 },
+  mates_cover_reach: { value: 65, min: 40, max: 105, step: 1 },
+  mates_def_pace: { value: 1, min: 0, max: 1, step: 1 },
+  mates_runs: { value: 1, min: 0, max: 1, step: 1 },
+  mates_run_men: { value: 1, min: 1, max: 2, step: 1 },
+  mates_run_hold: { value: 0.6, min: 0, max: 2, step: 0.05 },
+  mates_run_settle: { value: 0.3, min: 0, max: 1.5, step: 0.05 },
+  mates_run_lane: { value: 0.5, min: 0, max: 1, step: 0.05 },
+  mates_run_time: { value: 2.5, min: 1, max: 5, step: 0.1 },
+  mates_run_rest: { value: 1, min: 0, max: 4, step: 0.1 },
+  mates_overlap: { value: 1, min: 0, max: 1, step: 1 },
+  mates_overlap_wide: { value: 6, min: 2, max: 10, step: 0.5 },
+  mates_overlap_ahead: { value: 10, min: 4, max: 16, step: 0.5 },
+  mates_overlap_time: { value: 4, min: 1, max: 8, step: 0.25 },
+  mates_overlap_from: { value: 15, min: 5, max: 30, step: 1 },
+  mates_go_near: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_play: { value: 0.5, min: 0, max: 1.5, step: 0.05 },
+  mates_go_tau: { value: 1, min: 0, max: 2, step: 0.05 },
+  mates_go_rmin: { value: 4, min: 1, max: 8, step: 0.5 },
+  mates_go_rmax: { value: 10, min: 4, max: 15, step: 0.5 },
+  mates_go_lane: { value: 0.6, min: 0.3, max: 1, step: 0.05 },
+  mates_go_past: { value: 0.4, min: 0, max: 2, step: 0.05 },
+  mates_go_fwd: { value: 0.3, min: 0, max: 0.5, step: 0.01 },
+  mates_go_stay: { value: 0.8, min: 0, max: 2, step: 0.05 },
+  mates_go_on: { value: 0.8, min: 0, max: 2, step: 0.05 },
+  mates_go_first: { value: 2, min: 0, max: 8, step: 0.5 },
+  mates_go_late: { value: 0.8, min: 0, max: 5, step: 0.1 },
+  mates_short_men: { value: 2, min: 1, max: 2, step: 1 },
+  mates_ahead_view: { value: 0, min: 0, max: 1, step: 1 },
+  mates_ahead_fan: { value: 60, min: 30, max: 90, step: 5 },
+  mates_job_tau: { value: 0.6, min: 0, max: 1.5, step: 0.05 },
+  mates_near_r: { value: 12, min: 0, max: 20, step: 0.5 },
+  mates_near_max: { value: 2, min: 1, max: 6, step: 1 },
+  mates_shape_near: { value: 1, min: 0, max: 1, step: 1 },
+  mates_shift_rate: { value: 4, min: 0, max: 12, step: 0.5 },
+  mates_lead_run: { value: 1, min: 0, max: 1, step: 1 },
+  mates_pace_tau: { value: 0.6, min: 0, max: 1.5, step: 0.05 },
+  mates_pace_jump: { value: 1.5, min: 0, max: 5, step: 0.1 },
+  mates_pace_max: { value: 4, min: 2, max: 9, step: 0.5 },
+  mates_pace_near: { value: 3, min: 0, max: 8, step: 0.5 },
+  mates_shape_ease: { value: 4, min: 0, max: 8, step: 0.5 },
+  mates_shape_ease_v: { value: 9, min: 0, max: 9, step: 0.25 },
+  mates_turn_easy: { value: 1, min: 0, max: 1, step: 1 },
+  mates_flip_hold: { value: 0.35, min: 0, max: 1, step: 0.05 },
+  mates_clear_d: { value: 7, min: 0, max: 12, step: 0.5 },
+  mates_ov_wait: { value: 1, min: 0, max: 3, step: 0.1 },
+  mates_run_keep2: { value: 1, min: 0, max: 1, step: 1 },
+  mates_run_fail: { value: 1, min: 0.2, max: 3, step: 0.1 },
+  mates_run_grace: { value: 0.4, min: 0, max: 1.5, step: 0.05 },
+  mates_run_gap: { value: 2.5, min: 0, max: 6, step: 0.1 },
+  mates_run_view: { value: 1, min: 0, max: 1, step: 1 },
+  mates_run_after: { value: 1, min: 0, max: 3, step: 0.1 },
+  mates_throw: { value: 1, min: 0, max: 1, step: 1 },
+  mates_throw_in: { value: 10, min: 5, max: 16, step: 0.5 },
+  mates_go_run: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_fmin: { value: 5, min: 3, max: 20, step: 0.5 },
+  mates_go_fmax: { value: 9, min: 6, max: 25, step: 0.5 },
+  mates_go_fan: { value: 50, min: 20, max: 90, step: 5 },
+  mates_go_gain2: { value: 3.5, min: 0, max: 10, step: 0.5 },
+  mates_go_fwd2: { value: 0.15, min: 0, max: 0.5, step: 0.01 },
+  mates_go_pastb: { value: 0.6, min: 0, max: 3, step: 0.05 },
+  mates_go_open: { value: 1.5, min: 0, max: 4, step: 0.1 },
+  mates_go_olane: { value: 0.75, min: 0.3, max: 1, step: 0.05 },
+  mates_go_late2: { value: 1.5, min: 0, max: 5, step: 0.1 },
+  mates_go_late_from: { value: 0.2, min: 0, max: 2, step: 0.1 },
+  mates_go_late_cut: { value: 2, min: 0.5, max: 9, step: 0.1 },
+  mates_go_follow: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_brake: { value: 7, min: 0, max: 9, step: 0.25 },
+  mates_go_rest: { value: 3, min: 0, max: 6, step: 1 },
+  mates_go_dm: { value: 1, min: 0, max: 1, step: 1 },
+  mates_diag: { value: 1, min: 0, max: 1, step: 1 },
+  mates_diag_min: { value: 10, min: 4, max: 16, step: 0.5 },
+  mates_diag_max: { value: 15, min: 6, max: 22, step: 0.5 },
+  mates_diag_lead: { value: 1.2, min: 0, max: 1.5, step: 0.05 },
+  mates_diag_lane: { value: 0.6, min: 0.3, max: 1, step: 0.05 },
+  mates_diag_open: { value: 1.5, min: 0, max: 4, step: 0.1 },
+  mates_plant_v: { value: 3.5, min: 0, max: 8, step: 0.25 },
+  mates_plant_deg: { value: 100, min: 60, max: 180, step: 5 },
+  mates_go_carry: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_carry_min: { value: 5, min: 2, max: 10, step: 0.5 },
+  mates_go_turn: { value: 100, min: 60, max: 180, step: 5 },
+  mates_go_room2: { value: 3, min: 1.5, max: 6, step: 0.5 },
+  mates_go_ret: { value: 0.9, min: 0, max: 2, step: 0.05 },
+  mates_go_ret_min: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  mates_go_sprint2: { value: 7, min: 0, max: 15, step: 0.5 },
+  mates_go_at: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_vp: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_vp_r: { value: 8, min: 2, max: 20, step: 0.5 },
+  mates_go_square: { value: 1, min: 0, max: 1, step: 1 },
+  mates_go_dmin: { value: 4, min: 0, max: 10, step: 0.5 },
+  mates_go_dm_x: { value: -99, min: -99, max: 30, step: 1 },
+  mates_diag_far: { value: 20, min: 0, max: 26, step: 0.5 },
+  mates_diag_ahead: { value: 3, min: 0, max: 10, step: 0.5 },
+  mates_diag_go: { value: 1, min: 0, max: 1, step: 1 },
+  mates_diag_plus: { value: 1, min: 0, max: 1, step: 1 },
+  mates_diag_from: { value: 0, min: -5, max: 99, step: 0.5 },
+  mates_ahead_any: { value: 0, min: 0, max: 1, step: 1 },
+  mates_ahead_shut: { value: 1.5, min: 0, max: 4, step: 0.1 },
+  mates_cpress: { value: 0, min: 0, max: 4, step: 0.25 },
+  mates_cpress_range: { value: 10, min: 3, max: 25, step: 0.5 },
+  mates_flip_stagger: { value: 0.3, min: 0, max: 1, step: 0.05 },
+  mates_plant_more: { value: 1, min: 0, max: 1, step: 1 },
+  pick_go_bonus: { value: 0.8, min: 0, max: 3, step: 0.05 },
+  pass_s_offside: { value: 1, min: 0, max: 1, step: 1 },
+  pick_run_bonus: { value: 0.8, min: 0, max: 3, step: 0.05 },
+  through_run_dir: { value: 1, min: 0, max: 1, step: 1 },
+  through_run_keep: { value: 1, min: 0, max: 1, step: 1 },
+  pick_view_aspect: { value: 1.6, min: 1, max: 2.5, step: 0.05 },
+  pick_run_view: { value: 0.4, min: 0, max: 2, step: 0.05 },
+  pass_go_lead: { value: 1, min: 0, max: 1, step: 1 },
+  pass_go_over: { value: 4, min: 0, max: 10, step: 0.5 },
+  pass_go_max: { value: 10, min: 2, max: 20, step: 0.5 },
+  pass_go_lane: { value: 0.6, min: 0, max: 1, step: 0.05 },
+  pass_go_early: { value: 0, min: -0.3, max: 0.5, step: 0.05 },
+  pass_go_acc: { value: 1, min: 0.5, max: 1.2, step: 0.05 },
+  through_lead_run: { value: 1, min: 0, max: 1, step: 1 },
+  through_run_all: { value: 0, min: 0, max: 1, step: 1 },
+  through_run_lane: { value: 0.5, min: 0, max: 1, step: 0.05 },
+  lead_run_meet: { value: 1.2, min: 0.3, max: 4, step: 0.1 },
+  lead_run_early: { value: 0.1, min: -0.3, max: 0.5, step: 0.05 },
+  lead_run_watch: { value: 1, min: 0, max: 1, step: 1 },
+  lead_run_margin: { value: 0.1, min: -1, max: 1, step: 0.05 },
+  lead_run_room: { value: 6, min: 0, max: 15, step: 0.5 },
+  pick_go_lag: { value: 0.3, min: 0, max: 0.8, step: 0.05 },
+  pick_ahead_bonus: { value: 1.5, min: 0, max: 3, step: 0.05 },
+  pick_ahead_sector: { value: 22.5, min: 5, max: 55, step: 0.5 },
+  pick_ahead_min: { value: 4, min: 0, max: 15, step: 0.5 },
+  pick_ahead_lane: { value: 0.75, min: 0, max: 1, step: 0.05 },
+  through_behind: { value: 1, min: 0, max: 1, step: 1 },
+  through_behind_gap: { value: 1.5, min: 0, max: 6, step: 0.5 },
+  through_behind_max: { value: 22, min: 10, max: 30, step: 1 },
+  through_behind_from: { value: 12, min: 0, max: 30, step: 1 },
+  through_behind_room: { value: 8, min: 2, max: 20, step: 1 },
+  through_no_back: { value: 1, min: 0, max: 1, step: 1 },
+  through_run_only: { value: 1, min: 0, max: 1, step: 1 },
+  pick_go_lane: { value: 0, min: 0, max: 1, step: 0.05 },
+  p_easy_mates_cover_reach: { value: 65, min: 40, max: 105, step: 1 },
+  p_normal_mates_cover_reach: { value: 40, min: 40, max: 105, step: 1 },
+  p_hard_mates_cover_reach: { value: 65, min: 40, max: 105, step: 1 },
+  p_easy_clear_in: { value: 4, min: 0, max: 15, step: 0.5 },
+  p_normal_clear_in: { value: 4, min: 0, max: 15, step: 0.5 },
+  p_hard_clear_in: { value: 0, min: 0, max: 15, step: 0.5 },
 };
 ;
 (function (R11) {
   'use strict';
 
   R11.CODE_ID = 'rivaleleven';
-  R11.VERSION = '1.4.0';
+  R11.VERSION = '1.5.0';
 
   R11.tune = new Proxy({}, {
     get: function (_, k) {
@@ -1971,7 +2163,11 @@ window.CONFIG = {
     var b = m.ball;
     var rq = o.assist && !o.through && o.receiver >= 0 ? m.players[o.receiver] : null;
     if (rq && rq.off) rq = null;
-    if (rq) target = meetPoint(m, b.pos, rq, 'pass', o.hold);
+    var goOn = rq && o.goUx !== undefined && o.goUz !== undefined && cfg('pass_go_lead', 0) >= 0.5;
+    var gl = goOn ? goLead(m, p, rq, b.pos, o.goUx, o.goUz, o.goLen, o.hold) : null;
+    if (goOn) { o.goX = gl ? gl.x : undefined; o.goZ = gl ? gl.z : undefined; o.goT = m.t; }
+    if (gl) target = gl;
+    else if (rq) target = meetPoint(m, b.pos, rq, 'pass', o.hold);
     gTarget.x = target.x; gTarget.z = target.z;
     var dx = target.x - b.pos.x, dz = target.z - b.pos.z, d = Math.sqrt(dx * dx + dz * dz) || 0.1;
     var arrive = o.arrive !== undefined ? o.arrive : rq ? assistArrive(rq, d) : arriveFor(d);
@@ -2043,12 +2239,46 @@ window.CONFIG = {
     }
     return tRun >= 0;
   }
-  var thS = { found: false, arr: 0, ux: 0, uz: 0 };
-  function throughSearch(m, p, runner) {
+  function runOnOk(m, p, q, from, px, pz, v0, laneMin, margin, early, accK) {
+    var dx = px - from.x, dz = pz - from.z, d = Math.sqrt(dx * dx + dz * dz) || 0.1;
+    var rr = cfg('lead_run_room', 6), ox = px + dx / d * rr, oz = pz + dz / d * rr;
+    if (Math.abs(ox) > P.HALF_L - 1 || Math.abs(oz) > P.HALF_W - 1) return false;
+    var ex = px - q.pos.x, ez = pz - q.pos.z, el = Math.sqrt(ex * ex + ez * ez);
+    var v = el > 0.05 ? Math.max(0, (q.vel.x * ex + q.vel.z * ez) / el) : 0, top = R11.Player.topSpeed(q, true);
+    var tq = runT(el, v, top, Math.max(0.5, T.player_accel * (accK === undefined ? RUN_ACC : accK))), tb = ballTime(d, v0);
+    if (tq > tb - (early === undefined ? cfg('lead_run_early', 0.1) : early)) return false;
+    for (var i = 0; i < m.players.length; i++) {
+      var o = m.players[i]; if (o.team === q.team || o.off) continue;
+      if (reachT(o, px, pz, 1) <= Math.max(tq, tb) + margin) return false;
+    }
+    goPt.x = px; goPt.z = pz;
+    return R11.Team.laneOpen(m, from, goPt, p.team, v0) >= laneMin;
+  }
+
+  var thS = { found: false, arr: 0, ux: 0, uz: 0, behind: false, x: 0, z: 0 };
+  function throughSearch(m, p, runner, rux, ruz) {
     var b = m.ball, rv = runner.vel, rs = M.len2(rv.x, rv.z), ux, uz;
-    if (rs > 1.5) { ux = rv.x / rs; uz = rv.z / rs; } else { ux = m.attackSide(runner.team); uz = 0; }
+    var rl = rux === undefined || ruz === undefined || cfg('through_run_dir', 0) < 0.5 ? 0 : M.len2(rux, ruz);
+    if (rl > 0.5) { ux = rux / rl; uz = ruz / rl; }
+    else if (rs > 1.5) { ux = rv.x / rs; uz = rv.z / rs; } else { ux = m.attackSide(runner.team); uz = 0; }
     var arr0 = cfg('through_assist_arrive', 10), up = cfg('through_assist_arrive_up', 4), margin = cfg('through_assist_margin', 0.25), Lmax = cfg('through_assist_lead_max', 16);
-    thS.found = false; thS.arr = arr0; thS.ux = ux; thS.uz = uz;
+    thS.found = false; thS.arr = arr0; thS.ux = ux; thS.uz = uz; thS.behind = false;
+    var bx = behindX(m, p, runner, ux);
+    if (bx !== null) {
+      var side = m.attackSide(runner.team), LmB = Math.max(Lmax, cfg('through_behind_max', 22));
+      for (var bi = 0; bi * 2 <= up + 1e-6 && !thS.found; bi++) {
+        var arrB = arr0 + bi * 2;
+        for (var LB = 3; LB <= LmB; LB += 1) {
+          lead.x = runner.pos.x + ux * LB; lead.z = runner.pos.z + uz * LB;
+          P.clampIn(lead, 3);
+          if (side * lead.x < bx) continue;
+          var bdx = lead.x - b.pos.x, bdz = lead.z - b.pos.z, bdd = Math.sqrt(bdx * bdx + bdz * bdz) || 0.1;
+          var bv0 = M.clamp(B.groundSpeedFor(bdd, arrB), T.pass_speed_min, T.pass_speed_max);
+          if (runnerFirst(m, p, runner, b.pos.x, b.pos.z, bdx / bdd, bdz / bdd, bv0, margin, bdd) && runOnOk(m, p, runner, b.pos, lead.x, lead.z, bv0, cfg('through_run_lane', 0.5), cfg('lead_run_margin', margin))) { thS.found = true; thS.arr = arrB; thS.behind = true; break; }
+        }
+      }
+      if (thS.found) { thS.x = lead.x; thS.z = lead.z; return thS; }
+    }
     for (var ai = 0; ai * 2 <= up + 1e-6 && !thS.found; ai++) {
       var arr = arr0 + ai * 2;
       for (var L = 3; L <= Lmax; L += 1) {
@@ -2056,18 +2286,65 @@ window.CONFIG = {
         P.clampIn(lead, 3);
         var dx = lead.x - b.pos.x, dz = lead.z - b.pos.z, dd = Math.sqrt(dx * dx + dz * dz) || 0.1;
         var v0 = M.clamp(B.groundSpeedFor(dd, arr), T.pass_speed_min, T.pass_speed_max);
-        if (runnerFirst(m, p, runner, b.pos.x, b.pos.z, dx / dd, dz / dd, v0, margin, dd)) { thS.found = true; thS.arr = arr; break; }
+        if (runnerFirst(m, p, runner, b.pos.x, b.pos.z, dx / dd, dz / dd, v0, margin, dd)) { thS.found = true; thS.arr = arr; thS.x = lead.x; thS.z = lead.z; break; }
       }
     }
     return thS;
   }
-  function throughLead(m, p, runner) { return throughSearch(m, p, runner).found; }
+  function behindX(m, p, runner, ux) {
+    if (cfg('through_behind', 0) < 0.5 || !R11.Rules || !R11.Rules.secondLastX) return null;
+    var side = m.attackSide(runner.team);
+    if (side * ux < 0.35) return null;
+    var line = R11.Rules.secondLastX(m, 1 - runner.team, side), rx = side * (runner.pos.x + runner.vel.x * 0.15), bxr = side * m.ball.pos.x;
+    if (m.o.offside !== false && rx > 0.05 && rx > bxr + 0.05 && rx > line + T.offside_margin) return null;
+    if (side * runner.pos.x < line - cfg('through_behind_from', 12)) return null;
+    var gap = cfg('through_behind_gap', 1.5);
+    if (line + gap > P.HALF_L - cfg('through_behind_room', 8)) return null;
+    return line + gap;
+  }
+
+  function throughLead(m, p, runner, rux, ruz) { return throughSearch(m, p, runner, rux, ruz).found; }
+
+  function runT(L, v, top, a) {
+    if (v >= top) return L / top;
+    var tA = (top - v) / a, dA = v * tA + 0.5 * a * tA * tA;
+    return L <= dA ? (-v + Math.sqrt(v * v + 2 * a * L)) / a : tA + (L - dA) / top;
+  }
+  var goPt = { x: 0, z: 0 }, GO_BACK = [1, 0.6, 0.3], RUN_ACC = 0.75;
+  function goLead(m, p, q, from, ux, uz, len, hold) {
+    var ul = Math.sqrt(ux * ux + uz * uz);
+    if (!(ul > 0.5) || q.isGK) return null;
+    ux /= ul; uz /= ul;
+    var accK = cfg('pass_go_acc', 1), top = R11.Player.topSpeed(q, true), v = Math.max(0, q.vel.x * ux + q.vel.z * uz), a = Math.max(0.5, T.player_accel * accK);
+    var Lmax = Math.min(Math.max(0, len || 0) + cfg('pass_go_over', 4), cfg('pass_go_max', 10)), best = 0, early = cfg('pass_go_early', 0);
+    for (var L = 0.5; L <= Lmax + 1e-6; L += 0.5) {
+      var px = q.pos.x + ux * L, pz = q.pos.z + uz * L;
+      if (Math.abs(px) > P.HALF_L - 1.5 || Math.abs(pz) > P.HALF_W - 1.5) break;
+      var dx = px - from.x, dz = pz - from.z, d = Math.sqrt(dx * dx + dz * dz) || 0.1;
+      var v0 = M.clamp(B.groundSpeedFor(d, assistArrive(q, d)) * firmGain(hold), T.pass_speed_min, T.pass_speed_max);
+      if (runT(L, v, top, a) <= ballTime(d, v0) - early) best = L; else break;
+    }
+    var margin = cfg('through_assist_margin', 0.25);
+    for (var i = 0; i < GO_BACK.length; i++) {
+      var Lk = best * GO_BACK[i];
+      if (Lk < 1) break;
+      goPt.x = q.pos.x + ux * Lk; goPt.z = q.pos.z + uz * Lk;
+      var ex = goPt.x - from.x, ez = goPt.z - from.z, ed = Math.sqrt(ex * ex + ez * ez) || 0.1;
+      var w0 = M.clamp(B.groundSpeedFor(ed, assistArrive(q, ed)) * firmGain(hold), T.pass_speed_min, T.pass_speed_max);
+      var gx = goPt.x, gz = goPt.z;
+      if (runOnOk(m, p, q, from, gx, gz, w0, cfg('pass_go_lane', 0.6), cfg('lead_run_margin', margin), early, accK)) return { x: gx, z: gz };
+    }
+    return null;
+  }
   function assistedThrough(m, p, runner, o) {
-    var S = throughSearch(m, p, runner), found = S.found, arr = S.arr, ux = S.ux, uz = S.uz;
+    var S = throughSearch(m, p, runner, o.runUx, o.runUz), found = S.found, arr = S.arr, ux = S.ux, uz = S.uz;
     var r;
+    o.leadX = undefined; o.leadZ = undefined; o.leadT = m.t; o.behind = !!(found && S.behind);
     if (found) {
       var best = { x: lead.x, z: lead.z }, extra = (o.hold || 0) * T.through_hold_lead;
       best.x += ux * extra; best.z += uz * extra; P.clampIn(best, 3);
+      var bp = m.ball.pos, lx = best.x - bp.x, lz = best.z - bp.z, ll = Math.sqrt(lx * lx + lz * lz) || 0.1;
+      if ((S.behind || cfg('through_run_all', 0) >= 0.5) && runOnOk(m, p, runner, bp, best.x, best.z, M.clamp(B.groundSpeedFor(ll, arr) * firmGain(o.hold), T.pass_speed_min, T.pass_speed_max), cfg('through_run_lane', 0.5), cfg('lead_run_margin', cfg('through_assist_margin', 0.25)))) { o.leadX = best.x; o.leadZ = best.z; }
       r = ground(m, p, best, { first: o.first, arrive: arr, assist: true, hold: o.hold, through: true });
       r.target = best;
       return r;
@@ -2277,7 +2554,8 @@ window.CONFIG = {
   }
 
   R11.Kicks = { ground: ground, through: through, lofted: lofted, shot: shot, clear: clear, header: header,
-    pressure: pressure, ballTime: ballTime, meetPoint: meetPoint, crossing: crossing, throughLead: throughLead };
+    pressure: pressure, ballTime: ballTime, meetPoint: meetPoint, crossing: crossing, throughLead: throughLead,
+    goLead: goLead, throughSearch: throughSearch };
 })(window.R11 = window.R11 || {});
 ;
 (function (R11) {
@@ -10428,8 +10706,10 @@ window.CONFIG = {
     return d;
   }
 
+  var CONF = null;
   function cfg(k, d) {
-    var c = window.CONFIG && window.CONFIG[k];
+    var C = CONF || (CONF = window.CONFIG || null);
+    var c = C && C[k];
     if (c === undefined || c === null) return d;
     return typeof c === 'object' ? c.value : c;
   }
@@ -10478,6 +10758,8 @@ window.CONFIG = {
     br.phase = have ? 'attack' : 'defend';
     if (prevPhase && prevPhase !== br.phase) br.switchT = m.t;
     br.mood = mood(m, team);
+    var mates = matesOn(m, team), goPid = -1;
+    if (mates) { goStep(m, team, br, side, owner); if (br.go) goPid = br.go.pid; }
 
     var bx = b.pos.x, bz = b.pos.z;
     if (!owner && b.pos.y > 1.2) { var n = R11.Match.samples(m); for (var i = 0; i < n; i++) if (m.samples[i].y < 0.5) { bx = m.samples[i].x; bz = m.samples[i].z; break; } }
@@ -10503,6 +10785,7 @@ window.CONFIG = {
       absent = m.t - (br.personEngT === undefined ? -1e9 : br.personEngT) > cfg('ai_person_absent_after', 0.4);
     }
     br.personAbsent = absent;
+    var partnerOn = mates && cfg('mates_partner', 0) >= 0.5;
     var prevChaser = br.chaser, prevPresser = br.presser, keepT = 1e9, keepD = 1e9;
     var chaseKeep = cfg('ai_chase_keep', 0.25), pressKeep = cfg('ai_press_keep', 1.0);
     var ids = [], costs = [];
@@ -10512,6 +10795,7 @@ window.CONFIG = {
       var busy = busyFor(m, p);
       if (!owner) {
         if (b.lastKick && b.lastKick.by === p.id && m.t - b.lastKick.t < 0.8) continue;
+        if (p.id === goPid) continue;
         R11.Match.intercept(m, p, 0.9, icpt);
         var tt = icpt.t + busy;
         if (busy > cfg('ai_chase_busy_max', 99)) tt += cfg('ai_chase_busy_cost', 0);
@@ -10521,7 +10805,7 @@ window.CONFIG = {
         if (tt < bestT) { second = best; secondT = bestT; best = p; bestT = tt; }
         else if (tt < secondT) { second = p; secondT = tt; }
       } else if (owner.team !== team) {
-        if (absent && p === hp) continue;
+        if ((absent || partnerOn) && p === hp) continue;
         var d = pressCost(p, owner, side) + busy * 6;
         if (p.id === prevPresser && busy <= 0 && PL.canPlay(p)) keepD = d;
         ids.push(p.id); costs.push(d);
@@ -10543,12 +10827,27 @@ window.CONFIG = {
     br.chaser2 = second && secondT < bestT + 0.6 ? second.id : -1;
     var inHands = owner && m.gkHold && m.gkHold.pid === owner.id && !m.gkHold.released;
     br.presser = closestToCarrier && !inHands ? closestToCarrier.id : -1;
+    if (mates) {
+      br.partner = false;
+      if (partnerOn && hp && !hp.off && !absent && !inHands && br.presser >= 0) br.partner = pressCost(hp, owner, side) + busyFor(m, hp) * 6 <= cd + pressKeep;
+    }
     var trap = owner && owner.team !== team && (Math.abs(owner.pos.z) > P.HALF_W - 9 || R11.lvCapped(m, team, 'double_press') > 0.5 || br.mood > 0.25 || easyPress2(m, team) ||
       matesCfg(m, team, 'mates_double', 0) >= 0.5);
     br.cover = cover ? cover.id : -1;
     br.counter = !!(owner && owner.team !== team && cover && !inHands && br.switchT !== undefined && m.t - br.switchT < matesCfg(m, team, 'mates_counter', cfg('ai_counter_time', 0)) &&
       M.dist2(cover.pos, owner.pos) < cfg('ai_counter_range', 12) && -side * (cover.pos.x - b.pos.x) > -1);
     br.press2 = (trap && cover && !inHands && cvd < 14) || br.counter ? cover.id : -1;
+    br.cpress = false;
+    if (mates && owner && owner.team !== team && !inHands && br.press2 < 0 && br.switchT !== undefined && m.t - br.switchT < cfg('mates_cpress', 0)) {
+      var cpq = null, cpd = cfg('mates_cpress_range', 10);
+      for (k = 0; k < ids.length; k++) {
+        var qc = players[ids[k]];
+        if (qc.id === br.presser || (hp && qc.id === hp.id)) continue;
+        var dqc = M.dist2(qc.pos, owner.pos) + busyFor(m, qc) * 6;
+        if (dqc < cpd) { cpd = dqc; cpq = qc; }
+      }
+      if (cpq) { br.press2 = cpq.id; br.cpress = true; }
+    }
     br.second = false;
     if (owner && owner.team !== team && !inHands && br.press2 < 0 && cfg('ai_second_press', 1) >= 0.5) {
       for (k = 0; k < ids.length; k++) {
@@ -10575,6 +10874,11 @@ window.CONFIG = {
       }
     }
 
+    var leadX = 0;
+    if (mates && owner && owner.team === team && m.phase === 'play') {
+      if (cfg('mates_lead_run', 0) >= 0.5) { var memL = matesMem(br); if (memL.ancT !== m.t) ancRun(m, memL, owner); leadX = Math.max(0, side * memL.avx) * cfg('mates_shape_lead', 0); }
+      else leadX = Math.max(0, side * owner.vel.x) * cfg('mates_shape_lead', 0);
+    }
     for (i = 0; i < players.length; i++) {
       p = players[i]; if (p.team !== team || p.off) continue;
       var slot = tm.slots[p.slot];
@@ -10587,6 +10891,7 @@ window.CONFIG = {
         tx += (rx - tx) * (slot.line === 3 ? 0.18 : slot.line === 2 ? 0.22 : 0.08);
         tz = slot.z * compact * (slot.wide && br.phase === 'attack' ? 1.32 : 1) + shiftZ;
         if (br.phase === 'attack') {
+          if (leadX > 0) tx += leadX;
           if (slot.tags.indexOf('overlap') >= 0 && Math.sign(slot.z) === Math.sign(rz) && rx > -10) tx += 12;
           if (slot.line === 3) tx = Math.max(tx, br.offLine - (slot.tags.indexOf('drop') >= 0 ? 7 : 1.2));
           if (slot.line === 3) tx = Math.min(tx, br.offLine - 0.8);
@@ -10606,7 +10911,8 @@ window.CONFIG = {
         p.target.x = wx; p.target.z = wz; p.targetHold = false;
       }
     }
-    supportAndRuns(m, team, br, side, owner);
+    if (mates) { matesAttack(m, team, br, side, owner); throwJobs(m, team, br, side); targetPace(m, team, br); }
+    else supportAndRuns(m, team, br, side, owner);
   }
 
   var cand = M.v2();
@@ -10694,6 +11000,977 @@ window.CONFIG = {
     return true;
   }
 
+  var D2R = Math.PI / 180;
+  var JX = [], JZ = [];
+  var MEN = [];
+  var USED = {};
+  var SX = [], SZ = [], SW = [], SK = [];
+  var CHZ = [], CHW = [], BZ = [], CUT = [];
+  var spt = { x: 0, z: 0 }, apt = { x: 0, z: 0 };
+  var SHORT_ANG = [90, -90, 115, -115, 140, -140, 165, -165];
+  var AHEAD_ANG = [0, 20, -20, 40, -40, 60, -60];
+  var BESIDE_ANG = [80, -80, 100, -100];
+  var GK_ANG = [45, -45, 70, -70, 95, -95];
+  var GO_ANG = [0, 25, -25, 50, -50, 70, -70];
+  var GO_ANG2 = [0, 30, -30, 60, -60, 90, -90];
+  var FWD_DZ = [0, -4, 4, -8, 8];
+  var GO_NEAR = [0, 30, -30, 60, -60, 90, -90, 120, -120, 150, -150, 180];
+  var JNEAR = 0;
+
+  function matesOn(m, team) {
+    var h = m.human;
+    return !!(h && h.team >= 0 && team === h.team && !(m.o && m.o.levels) && cfg('mates_on', 0) >= 0.5);
+  }
+
+  function matesMem(br) {
+    return br.matesMem || (br.matesMem = { logN: -1, phase0: '', roles: {}, tr: {}, rest: {}, ov: null, fwdZ: {}, tgt: {}, goX0: 0, goZ0: 0, goGot: false,
+      goSx: 0, goSz: 0, goSpot: false, off0: 0, offT: -1, stepUp: 0, avx: 0, avz: 0, ancId: -1, ancT: -1,
+      goMk: -1, goNx: 0, goNz: 0, shZ: {}, runT: -1e9, after: {}, ovRest: {}, ovEnd: -1e9, thr: null,
+      goRecvT: -1 });
+  }
+
+  function ancRun(m, mem, owner) {
+    var ka = mem.ancId === owner.id && m.t - mem.ancT < 0.35 ? 1 - Math.exp(-(m.t - mem.ancT) / Math.max(0.01, cfg('mates_lead_smooth', 0.3))) : 1;
+    mem.avx += (owner.vel.x - mem.avx) * ka; mem.avz += (owner.vel.z - mem.avz) * ka; mem.ancId = owner.id; mem.ancT = m.t;
+  }
+
+  function oppNear(m, x, z, team) {
+    var best = 99;
+    for (var i = 0; i < m.players.length; i++) {
+      var q = m.players[i]; if (q.team === team || q.off) continue;
+      var dx = q.pos.x - x, dz = q.pos.z - z, d = dx * dx + dz * dz;
+      if (d < best) best = d;
+    }
+    return best < 99 ? Math.sqrt(best) : 99;
+  }
+
+  function spaced(x, z, ax, az, gap) {
+    var g2 = gap * gap, dx = x - ax, dz = z - az;
+    if (dx * dx + dz * dz < g2) return false;
+    for (var i = 0; i < JX.length; i++) { dx = x - JX[i]; dz = z - JZ[i]; if (dx * dx + dz * dz < g2) return false; }
+    return true;
+  }
+
+  var TV = { m: null, t: -1, acc: 0, v: {} };
+  function timeTo(m, p, x, z, vx, vz) {
+    vx = vx || 0; vz = vz || 0;
+    if (TV.m !== m || TV.t !== m.t) { TV.m = m; TV.t = m.t; TV.acc = T.player_accel; for (var k in TV.v) delete TV.v[k]; }
+    var v = TV.v[p.id];
+    if (v === undefined) v = TV.v[p.id] = PL.topSpeed(p, p.stamina > cfg('mates_stamina_min', 0.3));
+    var dx = x - p.pos.x, dz = z - p.pos.z, c = dx * dx + dz * dz, t;
+    if (vx === 0 && vz === 0) t = Math.sqrt(c) / v;
+    else {
+      var a = vx * vx + vz * vz - v * v, b = 2 * (dx * vx + dz * vz);
+      t = a < -1e-6 ? (-b - Math.sqrt(Math.max(0, b * b - 4 * a * c))) / (2 * a) : 9;
+      if (!(t >= 0) || t > 9) t = 9;
+    }
+    var mx = dx + vx * t, mz = dz + vz * t, ml = Math.sqrt(mx * mx + mz * mz);
+    var along = ml > 0.5 ? (p.vel.x * mx + p.vel.z * mz) / ml : p.speed;
+    t += 0.5 * Math.max(0, v - Math.max(0, along)) / TV.acc + busyFor(m, p);
+    if (p.speed > 2 && ml > 1) t += (1 - along / p.speed) * 0.2;
+    return Math.min(t, 9);
+  }
+
+  function isRest(slot) { return (slot.line === 1 && slot.tags.indexOf('overlap') < 0) || (slot.line === 2 && slot.tags.indexOf('hold') >= 0); }
+
+  function setJob(sups, q, x, z, role, t0) {
+    sups[q.id] = { x: x, z: z, role: role, t0: t0 };
+    USED[q.id] = 1; JX.push(x); JZ.push(z); nearCount(x, z);
+  }
+
+  function nearCount(x, z) {
+    var r = cfg('mates_near_r', 0), dx = x - JAX, dz = z - JAZ;
+    if (r > 0 && dx * dx + dz * dz < r * r) JNEAR++;
+  }
+
+  function crowdOk(x, z) {
+    var r = cfg('mates_near_r', 0), dx = x - JAX, dz = z - JAZ;
+    return !(r > 0 && dx * dx + dz * dz < r * r && JNEAR >= cfg('mates_near_max', 2));
+  }
+
+  var PA = { m: null, t: -1, base: 0, per: 0, min: 0, max: 0 };
+  function passSpeed(m, len) {
+    if (PA.m !== m || PA.t !== m.t) { var T2 = R11.tune; PA.base = T2.pass_arrive_base; PA.per = T2.pass_arrive_per_m; PA.min = T2.pass_arrive_min; PA.max = T2.pass_arrive_max; PA.m = m; PA.t = m.t; }
+    return R11.Ball.groundSpeedFor(len, M.clamp(PA.base + len * PA.per, PA.min, PA.max));
+  }
+
+  var qpt = { x: 0, z: 0 };
+  function lanePred(m, a, b, team, tau, v0) {
+    if (!(tau > 0)) return laneFast(m, a, b, team, v0);
+    var worst = 0, o = lnO;
+    var len = M.dist2(a, b) || 1;
+    var speed = v0 || passSpeed(m, len);
+    var tbMax = -1;
+    for (var i = 0; i < m.players.length; i++) {
+      var q = m.players[i]; if (q.team === team || q.off) continue;
+      qpt.x = q.pos.x + q.vel.x * tau; qpt.z = q.pos.z + q.vel.z * tau;
+      M.segDist(qpt, a, b, o);
+      if (o.t <= 0.02) continue;
+      var threat;
+      if (o.d < 1.0) threat = 1;
+      else {
+        var tq = 0.28 + (o.d - 0.8) / 6.8;
+        if (tbMax < 0) tbMax = R11.Kicks.ballTime(len, speed);
+        if (tq >= tbMax + 0.2 + 1e-6) continue;
+        var tb = R11.Kicks.ballTime(o.t * len, speed);
+        threat = M.clamp((tb - tq + 0.2) / 0.45, 0, 1);
+      }
+      if (threat > worst) { worst = threat; if (worst >= 1) return 0; }
+    }
+    return 1 - worst;
+  }
+
+  function roomPred(m, x, z, team, tau) {
+    var best = 1e9;
+    for (var i = 0; i < m.players.length; i++) {
+      var q = m.players[i]; if (q.team === team || q.off) continue;
+      var dx = q.pos.x + q.vel.x * tau - x, dz = q.pos.z + q.vel.z * tau - z, d = dx * dx + dz * dz;
+      if (d < best) best = d;
+    }
+    return best < 1e9 ? Math.sqrt(best) : 99;
+  }
+
+  function laneJob(m, a, b, team) {
+    var tau = cfg('mates_job_tau', 0);
+    return tau > 0 ? lanePred(m, a, b, team, tau) : laneFast(m, a, b, team);
+  }
+  function roomJob(m, x, z, team) {
+    var tau = cfg('mates_job_tau', 0);
+    return tau > 0 ? roomPred(m, x, z, team, tau) : oppNear(m, x, z, team);
+  }
+
+  function addSpot(x, z, w, kid) { SX.push(x); SZ.push(z); SW.push(w); SK.push(kid); }
+
+  function goStep(m, team, br, side, owner) {
+    var mem = matesMem(br), ps = m.players, b = m.ball, lk = b.lastKick, g = br.go || null, i;
+    if (mem.logN < 0 || mem.logN > m.log.length) mem.logN = m.log.length;
+    var open = mem.phase0 === 'play';
+    if (cfg('mates_go', 0) < 0.5) g = null;
+    else {
+      for (i = mem.logN; i < m.log.length; i++) {
+        var e = m.log[i];
+        if (e.type !== 'kick' || !(e.pid >= 0)) continue;
+        var kp = ps[e.pid];
+        if (!kp || kp.team !== team) continue;
+        if (g && (e.pid === g.recv || e.pid === g.pid)) g = null;
+        if (!open || kp.isGK || !(e.kind === 'pass' || e.kind === 'through' || e.kind === 'lob')) continue;
+        var d = kp.act && kp.act.type === e.kind ? kp.act.data : null;
+        if (d && d.setPiece) continue;
+        var mineK = !!(lk && lk.by === kp.id && lk.t === e.t);
+        var rid = mineK ? lk.receiver : d ? d.receiver : -1, rc = typeof rid === 'number' && rid >= 0 ? ps[rid] : null;
+        if (!rc || rc.off || rc.isGK || rc.team !== team || rc.id === kp.id) continue;
+        g = { pid: kp.id, recv: rc.id, t0: e.t, until: e.t + cfg('mates_go_time', 2.5), x: kp.pos.x, z: kp.pos.z };
+        mem.goX0 = mineK && lk.from ? lk.from.x : kp.pos.x; mem.goZ0 = mineK && lk.from ? lk.from.z : kp.pos.z;
+        mem.goGot = false; mem.goSpot = false;
+        mem.goMk = -1;
+        for (var j = 0, bd = 1e9; j < ps.length; j++) { var oq = ps[j]; if (oq.team === team || oq.off) continue; var od = M.dist2sq(oq.pos, kp.pos); if (od < bd) { bd = od; mem.goMk = oq.id; } }
+      }
+    }
+    mem.logN = m.log.length; mem.phase0 = m.phase;
+    if (g) {
+      var gp = ps[g.pid], gr = ps[g.recv];
+      if (m.phase !== 'play' || !gp || gp.off || !gr || gr.off || m.t >= g.until) g = null;
+      else if (owner && owner.team !== team) g = null;
+      else if (!owner && b.lastTeam === 1 - team) g = null;
+      else if (owner && owner.id !== g.recv) g = null;
+      else if (!owner && mem.goGot) g = null;
+      else if (owner && !mem.goGot) { mem.goGot = true; mem.goRecvT = m.t; g.until = Math.min(g.until, m.t + cfg('mates_go_after', 1.5)); }
+    }
+    br.go = g;
+  }
+
+  function matesAttack(m, team, br, side, owner) {
+    br.supports = br.supports || {}; br.runs = br.runs || {};
+    var mem = matesMem(br), sups = br.supports, runs = br.runs, ps = m.players, b = m.ball, h = m.human, lk = b.lastKick, k, i, q;
+    for (k in sups) delete sups[k];
+    for (k in USED) delete USED[k];
+    JX.length = 0; JZ.length = 0; MEN.length = 0;
+    br.matesT = m.t;
+    var play = m.phase === 'play', mine = !!(owner && owner.team === team);
+    if (mine) br.ownT = m.t;
+    var keepFlight = play && br.phase === 'attack' && br.ownT !== undefined && m.t - br.ownT < T.ai_run_keep;
+    if (mem.offT >= 0 && m.t - mem.offT > 0.05 && m.t - mem.offT < 0.35) mem.stepUp = M.clamp(-(br.offLine - mem.off0) / (m.t - mem.offT), 0, 6);
+    else mem.stepUp = 0;
+    mem.off0 = br.offLine; mem.offT = m.t;
+    var anc = null, ax = 0, az = 0, avx = 0, avz = 0, ancT = 0;
+    if (play && mine) {
+      anc = owner; ax = owner.pos.x; az = owner.pos.z;
+      if (mem.ancT !== m.t) ancRun(m, mem, owner);
+      avx = mem.avx; avz = mem.avz;
+    }
+    else if (play && !owner && lk && lk.pass && lk.team === team && lk.receiver >= 0 && ps[lk.receiver] && !ps[lk.receiver].off) {
+      anc = ps[lk.receiver]; R11.Match.intercept(m, anc, 0.9, icpt); ax = icpt.x; az = icpt.z; ancT = icpt.t;
+    }
+    JAX = ax; JAZ = az; JNEAR = 0;
+    if (play && mine) boxRuns(m, team, br, side, owner);
+    for (k in runs) {
+      var r0 = runs[k];
+      if (r0.timed) continue;
+      if (!(play && mine) && !keepFlight) { delete runs[k]; continue; }
+      if (!r0.box && m.t - r0.t0 > 3.2) delete runs[k];
+    }
+    if (!anc) { timedEnd(m, br, mem); mem.ov = null; for (k in mem.roles) delete mem.roles[k]; return; }
+    var gk = !!anc.isGK, gap = cfg('mates_spacing', 7);
+    var a5x = M.clamp(ax + avx * 0.5, -P.HALF_L + 1, P.HALF_L - 1), a5z = M.clamp(az + avz * 0.5, -P.HALF_W + 1, P.HALF_W - 1);
+    var a8x = M.clamp(ax + avx * 0.8, -P.HALF_L + 1, P.HALF_L - 1), a8z = M.clamp(az + avz * 0.8, -P.HALF_W + 1, P.HALF_W - 1);
+    for (i = 0; i < ps.length; i++) {
+      q = ps[i];
+      if (q.team !== team || q.off || q.isGK || q.id === anc.id || q.id === h.pid) continue;
+      if (runs[q.id] && !runs[q.id].timed) continue;
+      MEN.push(q);
+    }
+    var pressed = oppNear(m, ax, az, team) < 3;
+    if (br.go && !gk) {
+      if (cfg('mates_go_run', 0) >= 0.5) goRun(m, team, br, side, mem, sups, ax, az, a5x, a5z, ancT);
+      else if (cfg('mates_go_near', 0) >= 0.5) goNear(m, team, br, side, mem, sups, ax, az, a5x, a5z, ancT);
+      else goJob(m, team, br, side, mem, sups, ax, az, a5x, a5z, gap);
+    }
+    GOSEG.on = false;
+    var gq = br.go && br.go.fwd && sups[br.go.pid] && sups[br.go.pid].role === 'go' ? ps[br.go.pid] : null;
+    if (gq && cfg('mates_diag_go', 0) >= 0.5) {
+      var gg = br.go, gcm = Math.max(3, cfg('mates_go_carry_min', 5));
+      GOSEG.on = true; GOSEG.a.x = gq.pos.x; GOSEG.a.z = gq.pos.z; GOSEG.b.x = gg.x + (gg.ux || 0) * gcm; GOSEG.b.z = gg.z + (gg.uz || 0) * gcm;
+    }
+    RUN_START = false;
+    var trig = !gk && mine && owner.id === h.pid && runTrigger(m, team, br, side, owner);
+    timedKeep(m, team, br, side, mem, owner, trig);
+    if (!gk) overlapJob(m, team, br, side, mem, sups, owner, ax, az, avx, avz);
+    JVX = mine ? avx : 0; JVZ = mine ? avz : 0; JAX = ax; JAZ = az; JGAP = gap;
+    shortJob(m, team, br, side, mem, sups, ax, az, a5x, a5z, gk);
+    var nAhead = !gk && side * ax > -17.5 && !pressed ? Math.max(1, Math.round(cfg('mates_ahead_men', 2))) : 1;
+    if (!gk && cfg('mates_diag', 0) >= 0.5) {
+      var dl = cfg('mates_diag_lead', 0.8), adx = M.clamp(ax + avx * dl, -P.HALF_L + 1, P.HALF_L - 1), adz = M.clamp(az + avz * dl, -P.HALF_W + 1, P.HALF_W - 1);
+      diagJob(m, team, br, side, mem, sups, ax, az, adx, adz);
+      if (cfg('mates_diag_plus', 0) < 0.5) nAhead--;
+    }
+    else delete mem.roles.diag;
+    aheadJob(m, team, br, side, mem, sups, ax, az, a8x, a8z, gk, nAhead);
+    if (cfg('mates_runs', 0) >= 0.5) { if (trig && RUN_START) timedStart(m, team, br, side, mem, owner); }
+    else if (mine) oldRuns(m, team, br, side, owner);
+    if (!gk) lineSpots(m, team, br, side, mem, ax, az, gap);
+  }
+
+  function goJob(m, team, br, side, mem, sups, ax, az, a5x, a5z, gap) {
+    var g = br.go, p = m.players[g.pid];
+    if (!p || p.off || MEN.indexOf(p) < 0 || USED[p.id]) return;
+    var rest = isRest(m.teams[team].slots[p.slot]), base = side > 0 ? 0 : Math.PI;
+    var rxp = m.owner === g.recv ? a5x : ax, rzp = m.owner === g.recv ? a5z : az;
+    apt.x = rxp; apt.z = rzp;
+    var lim = br.offLine - 0.8, krx = side * mem.goX0, need = 0.75;
+    SX.length = SZ.length = SW.length = SK.length = 0;
+    var i, r, x, z, room, lane, w;
+    var g1 = cfg('mates_go_min', 8), g2 = cfg('mates_go_max', 15), tries = rest ? [5.5, 8] : [g1 + (g2 - g1) * 0.2, g1 + (g2 - g1) * 0.8];
+    var ox = rest ? p.pos.x : mem.goX0, oz = rest ? p.pos.z : mem.goZ0, left = g.until - m.t + 0.5;
+    var nr = (rest ? SHORT_ANG.length : GO_ANG.length) * tries.length, nR = rest ? 0 : GO_ANG2.length * 2;
+    for (var pass = 0; pass < 3; pass++) {
+      var na = pass === 0 ? (mem.goSpot ? 1 : 0) : pass === 1 ? nr : nR;
+      for (var a = 0; a < na; a++) {
+        if (pass === 0) { x = mem.goSx; z = mem.goSz; }
+        else if (pass === 1) {
+          var ang = base + (rest ? SHORT_ANG[a % SHORT_ANG.length] : GO_ANG[a % GO_ANG.length]) * D2R;
+          r = tries[Math.floor(a / (rest ? SHORT_ANG.length : GO_ANG.length))];
+          x = ox + Math.cos(ang) * r; z = oz + Math.sin(ang) * r;
+        } else {
+          var angR = base + GO_ANG2[a % GO_ANG2.length] * D2R, rR = a < GO_ANG2.length ? 9 : 13;
+          x = rxp + Math.cos(angR) * rR; z = rzp + Math.sin(angR) * rR;
+        }
+        if (Math.abs(x) > P.HALF_L - 2 || Math.abs(z) > P.HALF_W - 2) continue;
+        var rx = side * x;
+        if (rest ? rx > side * rxp - 1 : (rx < krx + cfg('mates_go_gain', 5) || rx > lim)) continue;
+        var dr = Math.sqrt((x - rxp) * (x - rxp) + (z - rzp) * (z - rzp));
+        if (dr < (rest ? 5 : 7) || dr > 25 || !spaced(x, z, ax, az, gap)) continue;
+        if (pass > 0 && timeTo(m, p, x, z) > left) continue;
+        room = oppNear(m, x, z, team);
+        if (room < cfg('mates_go_room', 3)) continue;
+        spt.x = x; spt.z = z; lane = laneFast(m, apt, spt, team);
+        if (lane < need) continue;
+        if (m.owner === g.recv) { var c0 = m.players[g.recv]; lane = Math.min(lane, laneFast(m, c0.pos, spt, team)); if (lane < need) continue; }
+        w = lane * 3 + Math.min(room, 10) * cfg('mates_go_room_w', 0.25) + (rx - krx) * 0.04 - timeTo(m, p, x, z) * cfg('mates_time_cost', 0.8) + (pass === 0 ? cfg('mates_spot_keep', 0.5) : 0);
+        addSpot(x, z, w, -1);
+      }
+    }
+    var bi = -1;
+    for (i = 0; i < SX.length; i++) if (bi < 0 || SW[i] > SW[bi]) bi = i;
+    if (bi >= 0) { mem.goSx = SX[bi]; mem.goSz = SZ[bi]; mem.goSpot = true; }
+    else if (!mem.goSpot) {
+      mem.goSx = rest ? p.pos.x : side * Math.min(krx + cfg('mates_go_min', 8), lim); mem.goSz = rest ? p.pos.z : mem.goZ0; mem.goSpot = true;
+    }
+    g.x = mem.goSx; g.z = mem.goSz;
+    setJob(sups, p, g.x, g.z, 'go', g.t0);
+  }
+
+  function goNear(m, team, br, side, mem, sups, ax, az, a5x, a5z, ancT, safe) {
+    var g = br.go, p = m.players[g.pid];
+    if (!p || p.off || MEN.indexOf(p) < 0 || USED[p.id]) return;
+    var rest = !!safe || isRest(m.teams[team].slots[p.slot]), base = side > 0 ? 0 : Math.PI, has = m.owner === g.recv;
+    var rxp = has ? a5x : ax, rzp = has ? a5z : az;
+    apt.x = rxp; apt.z = rzp;
+    var tPlay = (has ? 0 : Math.max(0, ancT)) + cfg('mates_go_play', 0.5), tau = Math.min(tPlay, cfg('mates_go_tau', 1));
+    var vS = PL.topSpeed(p, p.stamina > cfg('mates_stamina_min', 0.3));
+    var R = M.clamp(vS * tPlay * 0.8, cfg('mates_go_rmin', 4), cfg('mates_go_rmax', 8));
+    var lim = br.offLine - 0.8, need = cfg('mates_go_lane', 0.6), prx = side * p.pos.x, rcx = side * rxp, krx = side * mem.goX0, onW = cfg('mates_go_on', 0);
+    var mk = mem.goMk >= 0 ? m.players[mem.goMk] : null, mkx = mk && !mk.off ? side * (mk.pos.x + mk.vel.x * tau) : 1e9;
+    var nG = GO_NEAR.length, nA = 1 + nG * 2 + (mem.goSpot ? 1 : 0), bi = -1, bw = -1e9, fx = 0, fz = 0, fw = -1e9;
+    var first = rest ? 0 : cfg('mates_go_first', 0), ui = -1, uw = -1e9, ux = 0, uz = 0, lateW = cfg('mates_go_late', 0);
+    for (var a = 0; a < nA; a++) {
+      var x, z, kept = a === nA - 1 && mem.goSpot;
+      if (a === 0) { x = p.pos.x; z = p.pos.z; }
+      else if (kept) { x = mem.goSx; z = mem.goSz; }
+      else { var k = a - 1, ang = base + GO_NEAR[k % nG] * D2R, r = k < nG ? R * 0.6 : R; x = p.pos.x + Math.cos(ang) * r; z = p.pos.z + Math.sin(ang) * r; }
+      if (Math.abs(x) > P.HALF_L - 2 || Math.abs(z) > P.HALF_W - 2) continue;
+      var rx = side * x;
+      if (rest ? rx > rcx - 1 : rx > lim) continue;
+      var dr = Math.sqrt((x - rxp) * (x - rxp) + (z - rzp) * (z - rzp));
+      if (dr < 6 || dr > 28) continue;
+      var late = a > 0 && !kept ? timeTo(m, p, x, z) - tPlay : 0;
+      if (lateW > 0 ? late > 1.5 : late > 0.4) continue;
+      var room = roomPred(m, x, z, team, tau);
+      if (room < 2) continue;
+      spt.x = x; spt.z = z;
+      var lane = lanePred(m, apt, spt, team, tau);
+      var w = lane * 3 + Math.min(room, 8) * 0.2 + M.clamp(rx - prx, -4, 8) * cfg('mates_go_fwd', 0.08) + (rx > mkx + 1 ? cfg('mates_go_past', 0.4) : 0) + (rx >= krx + 2 ? onW : 0);
+      if (lateW > 0 && late > 0) w -= late * lateW;
+      if (kept) w += cfg('mates_spot_keep', 0.5);
+      if (a === 0) w -= cfg('mates_go_stay', 0.3);
+      if (w > fw) { fw = w; fx = x; fz = z; }
+      if (lane < need) continue;
+      if (w > bw) { bw = w; bi = a; mem.goNx = x; mem.goNz = z; }
+      if (first > 0 && rx >= krx + first && w > uw) { uw = w; ui = a; ux = x; uz = z; }
+    }
+    if (ui >= 0) { mem.goSx = ux; mem.goSz = uz; mem.goSpot = true; }
+    else if (bi >= 0) { mem.goSx = mem.goNx; mem.goSz = mem.goNz; mem.goSpot = true; }
+    else if (fw > -1e9) { mem.goSx = fx; mem.goSz = fz; mem.goSpot = true; }
+    else if (!mem.goSpot) { mem.goSx = p.pos.x; mem.goSz = p.pos.z; mem.goSpot = true; }
+    g.x = mem.goSx; g.z = mem.goSz;
+    setJob(sups, p, g.x, g.z, 'go', g.t0);
+  }
+
+  function runDist(v, t, vTop, a) {
+    if (v >= vTop) return vTop * t;
+    var tA = (vTop - v) / a;
+    return t <= tA ? v * t + 0.5 * a * t * t : v * tA + 0.5 * a * tA * tA + vTop * (t - tA);
+  }
+  var VP = { on: false, x: 0, z: 0 }, vpO = { t: 0, d: 0 };
+  function vpSet(m, team, side, rx, rz) {
+    VP.on = false;
+    if (cfg('mates_go_vp', 0) < 0.5 || oppNear(m, rx, rz, team) > cfg('mates_go_vp_r', 8)) return;
+    var dx = side * P.HALF_L - rx, dz = -rz * 0.6, d = Math.sqrt(dx * dx + dz * dz) || 1, gap = T.ai_contain_gap;
+    VP.on = true; VP.x = rx + dx / d * gap; VP.z = rz + dz / d * gap;
+  }
+  function vpThreat(m, a, b) {
+    M.segDist(VP, a, b, vpO);
+    if (vpO.t <= 0.02) return 0;
+    if (vpO.d < 1.0) return 1;
+    var len = M.dist2(a, b) || 1, tq = 0.28 + (vpO.d - 0.8) / 6.8, tb = R11.Kicks.ballTime(vpO.t * len, passSpeed(m, len));
+    return M.clamp((tb - tq + 0.2) / 0.45, 0, 1);
+  }
+
+  var RUN_FAN = [0, 25, -25, 50, -50, 75, -75], RUN_RCV = [0, 35, -35, 65, -65];
+  var RUN_FAN3 = [0, 25, -25, 50, -50, 75, -75, 76, -76], RUN_RCV3 = [0, 35, -35, 65, -65, 90, -90];
+  function goRun(m, team, br, side, mem, sups, ax, az, a5x, a5z, ancT) {
+    var g = br.go, p = m.players[g.pid];
+    if (!p || p.off || MEN.indexOf(p) < 0 || USED[p.id]) return;
+    var ps = m.players, prx = side * p.pos.x, has = m.owner === g.recv, i;
+    var rxp = has ? a5x : ax, rzp = has ? a5z : az, rcx = side * rxp;
+    var sl0 = m.teams[team].slots[p.slot], dm = cfg('mates_go_dm', 0) >= 0.5 && sl0.line === 2 && sl0.tags.indexOf('hold') >= 0;
+    if (dm && Math.min(rcx, side * m.ball.pos.x) < cfg('mates_go_dm_x', -99)) dm = false;
+    var safe = isRest(sl0) && !dm, deeper = 0, back = 0;
+    if (!safe) {
+      var bx = Math.min(rcx, side * m.ball.pos.x);
+      for (i = 0; i < ps.length; i++) {
+        var q = ps[i]; if (q.team !== team || q.off || q.isGK || q.id === p.id) continue;
+        var qx = side * q.pos.x;
+        if (qx < prx) deeper++;
+        if (qx < bx) back++;
+      }
+      safe = deeper === 0 || back < cfg('mates_go_rest', 3) + (dm ? 1 : 0);
+    }
+    g.safe = safe; g.fwd = !safe; g.carry = false;
+    if (safe) { g.ux = 0; g.uz = 0; goNear(m, team, br, side, mem, sups, ax, az, a5x, a5z, ancT, true); return; }
+    apt.x = rxp; apt.z = rzp;
+    var retS = cfg('mates_go_ret', 0), tPlay;
+    if (retS > 0) tPlay = has ? Math.max(cfg('mates_go_ret_min', 0.3), mem.goRecvT + retS - m.t) : Math.max(0, ancT) + retS;
+    else tPlay = (has ? 0 : Math.max(0, ancT)) + cfg('mates_go_play', 0.5);
+    var tauMax = cfg('mates_go_tau', 1);
+    var lim = br.offLine - 0.8, krx = side * mem.goX0, gain = cfg('mates_go_gain2', 3.5), base = side > 0 ? 0 : Math.PI;
+    var fan = cfg('mates_go_fan', 50) / 75, r1 = cfg('mates_go_fmin', 5), r2 = cfg('mates_go_fmax', 9);
+    var wF = cfg('mates_go_fwd2', 0.15), wP = cfg('mates_go_pastb', 0.6), wL = cfg('mates_go_late2', 1.5), keepW = cfg('mates_spot_keep', 0.5);
+    var lateFrom = cfg('mates_go_late_from', 0.2), lateCut = cfg('mates_go_late_cut', 2);
+    var wO = cfg('mates_go_open', 1.5), oLane = cfg('mates_go_olane', 0.75);
+    var carry = cfg('mates_go_carry', 0) >= 0.5, cx0 = carry ? p.pos.x : mem.goX0, cz0 = carry ? p.pos.z : mem.goZ0;
+    var vS = p.speed, turnC = carry && vS > 3 ? Math.cos(cfg('mates_go_turn', 100) * D2R) : -2, roomCut = carry ? cfg('mates_go_room2', 1.5) : 1.5;
+    var goAt = cfg('mates_go_at', 0) >= 0.5, vRun = PL.topSpeed(p, false), accR = T.player_accel * 0.75;
+    vpSet(m, team, side, rxp, rzp);
+    var sq = cfg('mates_go_square', 0) >= 0.5, RF = sq ? RUN_FAN3 : RUN_FAN, RR = sq ? RUN_RCV3 : RUN_RCV, dMin = goAt ? cfg('mates_go_dmin', 0) : 0;
+    var nF = RF.length, nR = RR.length, nA = nF * 3 + nR * 2 + (mem.goSpot ? 1 : 0), bw = -1e9, bx2 = 0, bz2 = 0;
+    for (var a = 0; a < nA; a++) {
+      var x, z, kept = mem.goSpot && a === nA - 1;
+      if (kept) { x = mem.goSx; z = mem.goSz; }
+      else if (a < nF * 3) { var fa = RF[a % nF], angF = base + (fa === 76 || fa === -76 ? fa / 76 * 75 : fa * fan) * D2R, rF = r1 + (r2 - r1) * 0.5 * Math.floor(a / nF); x = cx0 + Math.cos(angF) * rF; z = cz0 + Math.sin(angF) * rF; }
+      else { var b2 = a - nF * 3, ra2 = RR[b2 % nR], angR = base + ra2 * D2R, rR = Math.abs(ra2) > 80 ? (b2 < nR ? 9 : 12) : (b2 < nR ? 7 : 11); x = rxp + Math.cos(angR) * rR; z = rzp + Math.sin(angR) * rR; }
+      if (side * x > lim) x = side * lim;
+      if (Math.abs(x) > P.HALF_L - 2 || Math.abs(z) > P.HALF_W - 2.5) continue;
+      var rx = side * x;
+      if (rx < krx + gain) continue;
+      if (turnC > -2) { var hx = x - p.pos.x, hz = z - p.pos.z, hl = Math.sqrt(hx * hx + hz * hz); if (hl > 0.5 && hx * p.vel.x + hz * p.vel.z < turnC * hl * vS) continue; }
+      var dr = Math.sqrt((x - rxp) * (x - rxp) + (z - rzp) * (z - rzp));
+      if (dr < 5 || dr > 28) continue;
+      var tt = timeTo(m, p, x, z), tEval = Math.max(tPlay, Math.min(tt, tPlay + 1)), tau = Math.min(tEval, tauMax);
+      if (!kept && tt > tPlay + lateCut) continue;
+      var jx = x, jz = z;
+      if (goAt) {
+        tau = Math.min(tPlay, tauMax);
+        var wx2 = x - p.pos.x, wz2 = z - p.pos.z, wl2 = Math.sqrt(wx2 * wx2 + wz2 * wz2);
+        if (wl2 > 0.5) { var ra = Math.min(wl2, runDist(Math.max(0, (p.vel.x * wx2 + p.vel.z * wz2) / wl2), tPlay, vRun, accR)); jx = p.pos.x + wx2 / wl2 * ra; jz = p.pos.z + wz2 / wl2 * ra; }
+      }
+      if (dMin > 0 && (jx - rxp) * (jx - rxp) + (jz - rzp) * (jz - rzp) < dMin * dMin) continue;
+      var room = roomPred(m, jx, jz, team, tau);
+      if (room < roomCut) continue;
+      spt.x = jx; spt.z = jz;
+      var lane = lanePred(m, apt, spt, team, tau);
+      if (VP.on) lane = Math.min(lane, 1 - vpThreat(m, apt, spt));
+      var w = lane * 3 + Math.min(room, 8) * 0.2 + Math.min(rx - krx, 12) * wF + (rx > rcx + 1 ? wP : 0) - Math.max(0, tt - tPlay - lateFrom) * wL + (lane >= oLane && room >= 3 ? wO : 0);
+      if (kept) w += keepW;
+      if (w > bw) { bw = w; bx2 = x; bz2 = z; }
+    }
+    if (bw > -1e9) { mem.goSx = bx2; mem.goSz = bz2; mem.goSpot = true; }
+    else if (!mem.goSpot) {
+      mem.goSx = side * Math.min(krx + r1, lim); mem.goSz = mem.goZ0; mem.goSpot = true;
+    }
+    g.x = mem.goSx; g.z = mem.goSz;
+    var ex = g.x - p.pos.x, ez = g.z - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
+    var cm = carry ? cfg('mates_go_carry_min', 5) : 0;
+    if (cm > 0 && el < cm) {
+      var cux, cuz;
+      if (el > 0.5) { cux = ex / el; cuz = ez / el; } else if (vS > 1) { cux = p.vel.x / vS; cuz = p.vel.z / vS; } else { cux = side; cuz = 0; }
+      var nx = p.pos.x + cux * cm, nz = p.pos.z + cuz * cm;
+      if (side * nx > lim) nx = side * lim;
+      nx = M.clamp(nx, -P.HALF_L + 2, P.HALF_L - 2); nz = M.clamp(nz, -P.HALF_W + 2.5, P.HALF_W - 2.5);
+      g.x = mem.goSx = nx; g.z = mem.goSz = nz; g.carry = true;
+      ex = g.x - p.pos.x; ez = g.z - p.pos.z; el = Math.sqrt(ex * ex + ez * ez);
+    }
+    g.ux = el > 0.5 ? ex / el : 0; g.uz = el > 0.5 ? ez / el : 0;
+    setJob(sups, p, g.x, g.z, 'go', g.t0);
+  }
+
+  var pickOut = { q: null, i: -1 }, JVX = 0, JVZ = 0, JAX = 0, JAZ = 0, JGAP = 7;
+  function pickJob(m, team, rm, kind) {
+    var slots = m.teams[team].slots, wT = cfg('mates_time_cost', 0.8), gain = cfg('mates_keep_gain', 0.4), reach = kind === 1 ? cfg('mates_reach_ahead', 3.5) : cfg('mates_reach_max', 2.5);
+    var holder = rm ? m.players[rm.id] : null, keep = !!rm && m.t - rm.t0 < cfg('mates_keep', 1.2);
+    if (holder && (MEN.indexOf(holder) < 0 || USED[holder.id] || !jobFits(slots[holder.slot], kind))) { holder = null; keep = false; }
+    var bq = null, bi = -1, bv = -1e9, i;
+    for (i = 0; i < SX.length; i++) SOK[i] = spaced(SX[i], SZ[i], JAX, JAZ, JGAP) && crowdOk(SX[i], SZ[i]) ? 1 : 0;
+    for (var j = 0; j < MEN.length; j++) {
+      var q = MEN[j], sl = slots[q.slot];
+      if (USED[q.id] || !jobFits(sl, kind) || (keep && q !== holder)) continue;
+      if (PICK_BEHIND !== null && m.attackSide(team) * (q.pos.x - JAX) < -PICK_BEHIND) continue;
+      var extra = (q === holder ? gain : 0) + (kind === 0 && sl.tags.indexOf('hold') >= 0 ? 0.3 : 0);
+      for (i = 0; i < SX.length; i++) {
+        if (!SOK[i] || (SK[i] >= 0 && SK[i] !== q.id)) continue;
+        var tt = timeTo(m, q, SX[i], SZ[i], JVX, JVZ);
+        if (tt > reach) continue;
+        var v = SW[i] + (SK[i] === q.id ? cfg('mates_spot_keep', 0.5) : 0) - wT * tt + extra;
+        if (v > bv) { bv = v; bq = q; bi = i; }
+      }
+    }
+    if (!bq) return null;
+    pickOut.q = bq; pickOut.i = bi;
+    return pickOut;
+  }
+  var SOK = [];
+  var PICK_BEHIND = null;
+  function jobFits(sl, kind) {
+    if (kind === 0) return sl.line === 1 || sl.line === 2;
+    return (sl.line === 2 && sl.tags.indexOf('hold') < 0) || (sl.line === 3 && sl.tags.indexOf('drop') >= 0) || sl.role === 'AM';
+  }
+
+  function laneKept(m, rm, lane) {
+    if (lane >= cfg('mates_lane_drop', 0.5)) { rm.badT = -1; return true; }
+    if (rm.badT < 0) rm.badT = m.t;
+    return m.t - rm.badT < cfg('mates_lane_drop_t', 0.3);
+  }
+
+  function keptSpot(m, team, mem, key, rm, axp, azp, side, ax, minRoom, behind, lim, noDrop) {
+    var x = axp + rm.ox, z = azp + rm.oz;
+    if (lim !== undefined && side * x > lim) x = side * lim;
+    if (Math.abs(x) > P.HALF_L - 1.5 || Math.abs(z) > P.HALF_W - 1.5) return rm;
+    spt.x = x; spt.z = z;
+    var lane = laneJob(m, apt, spt, team);
+    if (noDrop) { rm.badT = -1; var room0 = roomJob(m, x, z, team); if (room0 >= minRoom) addSpot(x, z, lane * 3 + Math.min(room0, 8) * 0.12, rm.id); return rm; }
+    if (!laneKept(m, rm, lane)) { delete mem.roles[key]; return null; }
+    if (rm.badT >= 0 || (behind && side * x > side * ax + 0.5)) return rm;
+    var room = roomJob(m, x, z, team);
+    if (room >= minRoom) addSpot(x, z, lane * 3 + Math.min(room, 8) * 0.12, rm.id);
+    return rm;
+  }
+
+  function jobEnd(m, team, mem, sups, key, rm, kind, role, axp, azp) {
+    var pick = SX.length ? pickJob(m, team, rm, kind) : null;
+    if (!pick) {
+      var hq = rm ? m.players[rm.id] : null;
+      var kx = axp + (rm ? rm.ox : 0), kz = azp + (rm ? rm.oz : 0), kOk = cfg('mates_diag_plus', 0) < 0.5 || spaced(kx, kz, JAX, JAZ, JGAP);
+      if (hq && kOk && m.t - rm.t0 < cfg('mates_keep', 1.2) && MEN.indexOf(hq) >= 0 && !USED[hq.id]) setJob(sups, hq, kx, kz, role, rm.t0);
+      return;
+    }
+    var q = pick.q, x0 = SX[pick.i], z0 = SZ[pick.i];
+    if (!rm || rm.id !== q.id) rm = mem.roles[key] = { id: q.id, t0: m.t, ox: 0, oz: 0, badT: -1 };
+    rm.ox = x0 - axp; rm.oz = z0 - azp;
+    setJob(sups, q, x0, z0, role, rm.t0);
+  }
+
+  function shortJob(m, team, br, side, mem, sups, ax, az, a5x, a5z, gk) {
+    var rm = mem.roles.short || null, base = side > 0 ? 0 : Math.PI;
+    var r1 = cfg('mates_short_min', 8), r2 = cfg('mates_short_max', 14), need = cfg('mates_short_lane', 0.8);
+    var two = !gk && Math.round(cfg('mates_short_men', 1)) >= 2, rm1 = two ? mem.roles.short1 || null : null;
+    if (!two) delete mem.roles.short1;
+    if (gk) { r1 += 2; r2 += 4; }
+    apt.x = a5x; apt.z = a5z;
+    SX.length = SZ.length = SW.length = SK.length = 0;
+    if (rm) rm = keptSpot(m, team, mem, 'short', rm, a5x, a5z, side, ax, 2.5, !gk);
+    if (rm1) rm1 = keptSpot(m, team, mem, 'short1', rm1, a5x, a5z, side, ax, 2.5, true);
+    var angs = gk ? GK_ANG : SHORT_ANG, rA = r1 + 0.5, rB = r2 - 1, nA = angs.length * 2;
+    for (var a = 0; a < nA; a++) {
+      var ang = base + angs[a % angs.length] * D2R, r = a < angs.length ? rA : rB, x = a5x + Math.cos(ang) * r, z = a5z + Math.sin(ang) * r;
+      if (Math.abs(x) > P.HALF_L - 1.5 || Math.abs(z) > P.HALF_W - 1.5) continue;
+      if (!gk && side * x > side * ax + 0.5) continue;
+      if (!spaced(x, z, ax, az, JGAP)) continue;
+      var room = roomJob(m, x, z, team);
+      if (room < 3.5) continue;
+      spt.x = x; spt.z = z;
+      var lane = laneJob(m, apt, spt, team);
+      if (lane < need) continue;
+      addSpot(x, z, lane * 3 + Math.min(room, 8) * 0.12, -1);
+    }
+    nearSpots(m, team, 0, a5x, a5z, rA, rB);
+    for (var i = 0; i < NX.length; i++) {
+      var nx = NX[i], nz = NZ[i];
+      if (Math.abs(nx) > P.HALF_L - 1.5 || Math.abs(nz) > P.HALF_W - 1.5) continue;
+      if (!gk && side * nx > side * ax + 0.5) continue;
+      if (!spaced(nx, nz, ax, az, JGAP)) continue;
+      var room2 = roomJob(m, nx, nz, team);
+      if (room2 < 3.5) continue;
+      spt.x = nx; spt.z = nz;
+      var lane2 = laneJob(m, apt, spt, team);
+      if (lane2 < need) continue;
+      addSpot(nx, nz, lane2 * 3 + Math.min(room2, 8) * 0.12, -1);
+    }
+    jobEnd(m, team, mem, sups, 'short', rm, 0, 'short', a5x, a5z);
+    if (two) jobEnd(m, team, mem, sups, 'short1', rm1, 0, 'short', a5x, a5z);
+  }
+
+  var NX = [], NZ = [];
+  function nearSpots(m, team, kind, cx, cz, r1, r2) {
+    var slots = m.teams[team].slots, side = m.attackSide(team), base = side > 0 ? 0 : Math.PI, n = Math.round(cfg('mates_near_men', 3)), i, j;
+    NX.length = 0; NZ.length = 0; NEAR.length = 0;
+    for (i = 0; i < MEN.length; i++) {
+      var q = MEN[i];
+      if (USED[q.id] || !jobFits(slots[q.slot], kind)) continue;
+      var dx = q.pos.x - cx, dz = q.pos.z - cz, d = Math.sqrt(dx * dx + dz * dz);
+      if (d > r2 + (kind === 1 ? 15 : 6) || d < 1 || (kind === 1 && side * (q.pos.x - m.ball.pos.x) < 0)) continue;
+      NEAR.push(q); NEARD[q.id] = d;
+    }
+    NEAR.sort(function (a, b) { return NEARD[a.id] - NEARD[b.id] || a.id - b.id; });
+    for (i = 0; i < Math.min(n, NEAR.length); i++) {
+      var p = NEAR[i], ex = p.pos.x - cx, ez = p.pos.z - cz, el = NEARD[p.id];
+      if (kind === 1) {
+        var ang = Math.atan2(ez, ex), off = M.angDiff(base, ang), lim = cfg('mates_ahead_fan', 60) * D2R;
+        if (Math.abs(off) > lim) { ang = base + (off > 0 ? lim : -lim); ex = Math.cos(ang) * el; ez = Math.sin(ang) * el; }
+      }
+      var k = M.clamp(el, r1, r2) / el, bx = cx + ex * k, bz = cz + ez * k, ux = -ez / el, uz = ex / el;
+      for (j = -1; j <= 1; j++) { NX.push(bx + ux * 3 * j); NZ.push(bz + uz * 3 * j); }
+    }
+  }
+  var NEAR = [], NEARD = {};
+
+  var DIAG_ANG = [30, -30, 45, -45, 60, -60], DIAG_R = [0, 0.5, 1];
+  function diagJob(m, team, br, side, mem, sups, ax, az, a8x, a8z) {
+    var base = side > 0 ? 0 : Math.PI, i, lim = br.offLine - 1, arx = side * ax;
+    var r1 = cfg('mates_diag_min', 10), r2 = cfg('mates_diag_max', 15), need = cfg('mates_diag_lane', 0.6), wOpen = cfg('mates_diag_open', 1.5);
+    var far = cfg('mates_diag_far', 0), ahd = cfg('mates_diag_ahead', 0);
+    DG.ahead = ahd; DG.a8rx = side * a8x;
+    apt.x = a8x; apt.z = a8z;
+    SX.length = SZ.length = SW.length = SK.length = 0;
+    var rm = mem.roles.diag || null;
+    if (rm) rm = keptSpot(m, team, mem, 'diag', rm, a8x, a8z, side, ax, 2.5, false, lim);
+    var nD = DIAG_ANG.length * DIAG_R.length;
+    for (var a = 0; a < nD; a++) {
+      var ang = base + DIAG_ANG[a % DIAG_ANG.length] * D2R, r = r1 + (r2 - r1) * DIAG_R[Math.floor(a / DIAG_ANG.length)];
+      diagSpot(m, team, side, ax, az, a8x + Math.cos(ang) * r, a8z + Math.sin(ang) * r, a8x, a8z, r1, r2, lim, arx, need, wOpen, false);
+    }
+    if (far > r2 + 0.5) for (var af = 0; af < DIAG_ANG.length * 2; af++) {
+      var angF = base + DIAG_ANG[af % DIAG_ANG.length] * D2R, rF = af < DIAG_ANG.length ? (r2 + far) / 2 : far;
+      diagSpot(m, team, side, ax, az, a8x + Math.cos(angF) * rF, a8z + Math.sin(angF) * rF, a8x, a8z, r1, far, lim, arx, need, wOpen, true);
+    }
+    nearSpots(m, team, 1, a8x, a8z, r1, r2);
+    for (i = 0; i < NX.length; i++) diagSpot(m, team, side, ax, az, NX[i], NZ[i], a8x, a8z, r1, r2, lim, arx, need, wOpen, false);
+    var dfrom = cfg('mates_diag_from', 99);
+    PICK_BEHIND = dfrom < 99 ? dfrom : null;
+    if (PICK_BEHIND !== null && rm) { var hq0 = m.players[rm.id]; if (hq0 && side * (hq0.pos.x - ax) < -dfrom) { delete mem.roles.diag; rm = null; } }
+    jobEnd(m, team, mem, sups, 'diag', rm, 1, 'ahead', a8x, a8z);
+    PICK_BEHIND = null;
+    var dr = mem.roles.diag;
+    if (dr && sups[dr.id] && sups[dr.id].role === 'ahead') sups[dr.id].diag = true;
+  }
+  var DG = { ahead: 0, a8rx: 0 }, GOSEG = { on: false, a: { x: 0, z: 0 }, b: { x: 0, z: 0 } }, sgO = { t: 0, d: 0 }, sgP = { x: 0, z: 0 };
+  function diagSpot(m, team, side, ax, az, x, z, a8x, a8z, r1, r2, lim, arx, need, wOpen, openOnly) {
+    if (side * x > lim) x = side * lim;
+    if (Math.abs(x) > P.HALF_L - 2 || Math.abs(z) > P.HALF_W - 2) return;
+    var dA = Math.sqrt((x - a8x) * (x - a8x) + (z - a8z) * (z - a8z));
+    if (dA < r1 - 1.5 || dA > r2 + 1.5 || side * (x - ax) < 3) return;
+    if (DG.ahead > 0 && side * x - DG.a8rx < DG.ahead) return;
+    var off = Math.abs(Math.atan2(z - a8z, side * (x - a8x))) / D2R;
+    if (off < 20 || off > 70) return;
+    if (!spaced(x, z, ax, az, JGAP)) return;
+    if (GOSEG.on) { sgP.x = x; sgP.z = z; M.segDist(sgP, GOSEG.a, GOSEG.b, sgO); if (sgO.d < JGAP) return; }
+    var room = roomJob(m, x, z, team);
+    if (room < 2.5) return;
+    spt.x = x; spt.z = z;
+    var lane = laneJob(m, apt, spt, team);
+    if (openOnly && lane < need) return;
+    addSpot(x, z, lane * 2.5 + (lane >= need ? wOpen : 0) + Math.min(room, 8) * 0.15 + (side * x - arx) * 0.04, -1);
+  }
+
+  function aheadJob(m, team, br, side, mem, sups, ax, az, a8x, a8z, gk, n) {
+    if (n < 1) { delete mem.roles.ahead0; delete mem.roles.ahead1; return; }
+    var base = side > 0 ? 0 : Math.PI, i, k;
+    var r1 = cfg('mates_ahead_min', 10), r2 = cfg('mates_ahead_max', 20), need = cfg('mates_ahead_lane', 0.6), lim = br.offLine - 1;
+    apt.x = a8x; apt.z = a8z;
+    SX.length = SZ.length = SW.length = SK.length = 0;
+    var arx = side * ax, near = !gk && arx > br.offLine - 10, rA = r1 + 1, rB = (r1 + r2) / 2 + 1;
+    var rms = [mem.roles.ahead0 || null, n > 1 ? mem.roles.ahead1 || null : null];
+    if (n < 2) delete mem.roles.ahead1;
+    var aheadAny = cfg('mates_ahead_any', 0) >= 0.5, aheadShut = cfg('mates_ahead_shut', 1.5);
+    for (k = 0; k < 2; k++) if (rms[k]) rms[k] = keptSpot(m, team, mem, 'ahead' + k, rms[k], a8x, a8z, side, ax, 2.5, false, lim, aheadAny);
+    var fanK = cfg('mates_ahead_fan', 60) / 60;
+    var nA = AHEAD_ANG.length * 2, nB = near ? BESIDE_ANG.length * 2 : 0;
+    var view = cfg('mates_ahead_view', 0) >= 0.5 && R11.Control && R11.Control.onPicture;
+    for (var a = 0; a < nA + nB; a++) {
+      var x, z;
+      if (a < nA) { var ang = base + AHEAD_ANG[a % AHEAD_ANG.length] * fanK * D2R, r = a < AHEAD_ANG.length ? rA : rB; x = a8x + Math.cos(ang) * r; z = a8z + Math.sin(ang) * r; }
+      else { var b2 = a - nA, angB = base + BESIDE_ANG[b2 % BESIDE_ANG.length] * D2R, rr = b2 < BESIDE_ANG.length ? 8 : 12; x = a8x + Math.cos(angB) * rr; z = a8z + Math.sin(angB) * rr; }
+      if (side * x > lim) x = side * lim;
+      if (Math.abs(x) > P.HALF_L - 2 || Math.abs(z) > P.HALF_W - 2) continue;
+      var dA = Math.sqrt((x - a8x) * (x - a8x) + (z - a8z) * (z - a8z));
+      if (dA < (near ? 6 : r1) || dA > r2 || side * (x - ax) < (near ? -2 : 3)) continue;
+      if (!spaced(x, z, ax, az, JGAP)) continue;
+      if (view && !R11.Control.onPicture(m, x, z, 1.5)) continue;
+      var room = roomJob(m, x, z, team);
+      if (room < 3) continue;
+      spt.x = x; spt.z = z;
+      var lane = laneJob(m, apt, spt, team);
+      if (lane < need && !aheadAny) continue;
+      var rx = side * x, past = 0;
+      if (rx < br.offLine - 2) for (i = 0; i < m.players.length; i++) { var o = m.players[i]; if (o.team !== team && !o.off && !o.isGK && side * o.pos.x < rx) past++; }
+      addSpot(x, z, lane * 2.5 + Math.min(room, 8) * 0.15 + (rx - arx) * 0.04 + (past >= 4 ? 0.4 : 0) - (lane < need ? aheadShut : 0), -1);
+    }
+    nearSpots(m, team, 1, a8x, a8z, near ? 6 : rA, rB + 2);
+    for (i = 0; i < NX.length; i++) {
+      var nx = NX[i], nz = NZ[i];
+      if (side * nx > lim) nx = side * lim;
+      var dN = Math.sqrt((nx - a8x) * (nx - a8x) + (nz - a8z) * (nz - a8z));
+      if (Math.abs(nx) > P.HALF_L - 2 || Math.abs(nz) > P.HALF_W - 2 || side * (nx - ax) < (near ? -2 : 3) || dN < (near ? 6 : r1) || dN > r2) continue;
+      if (!spaced(nx, nz, ax, az, JGAP)) continue;
+      if (view && !R11.Control.onPicture(m, nx, nz, 1.5)) continue;
+      var room2 = roomJob(m, nx, nz, team);
+      if (room2 < 3) continue;
+      spt.x = nx; spt.z = nz;
+      var lane2 = laneJob(m, apt, spt, team);
+      if (lane2 < need && !aheadAny) continue;
+      var rx2 = side * nx, past2 = 0;
+      if (rx2 < br.offLine - 2) for (var i2 = 0; i2 < m.players.length; i2++) { var o2 = m.players[i2]; if (o2.team !== team && !o2.off && !o2.isGK && side * o2.pos.x < rx2) past2++; }
+      addSpot(nx, nz, lane2 * 2.5 + Math.min(room2, 8) * 0.15 + (rx2 - arx) * 0.04 + (past2 >= 4 ? 0.4 : 0) - (lane2 < need ? aheadShut : 0), -1);
+    }
+    for (k = 0; k < n; k++) jobEnd(m, team, mem, sups, 'ahead' + k, rms[k], 1, 'ahead', a8x, a8z);
+  }
+
+  function overlapJob(m, team, br, side, mem, sups, owner, ax, az, avx, avz) {
+    var ps = m.players, h = m.human, ov = mem.ov, slots = m.teams[team].slots, i;
+    var ovWait = cfg('mates_ov_wait', 0);
+    if (cfg('mates_overlap', 0) < 0.5 || !owner || owner.team !== team || owner.id !== h.pid) { if (ov && ovWait > 0) mem.ovRest[ov.id] = m.t + ovWait; mem.ov = null; return; }
+    var rz = side * az, arx = side * ax, sz = rz > 0 ? 1 : -1;
+    if (ov) {
+      var fp = ps[ov.id];
+      if (Math.abs(az) < 9 || ov.spell !== owner.gotBallAt || ov.sz !== sz || m.t - ov.t0 > cfg('mates_overlap_time', 4) || !fp || fp.off || MEN.indexOf(fp) < 0 || USED[fp.id]) {
+        if (ovWait > 0) mem.ovRest[ov.id] = m.t + ovWait;
+        ov = mem.ov = null;
+      }
+    }
+    if (!ov) {
+      if (side * avx <= 2 || Math.abs(az) <= 12 || arx <= -17.5) return;
+      if (ovWait > 0 && br.switchT !== undefined && m.t - br.switchT < ovWait) return;
+      var fb = null;
+      for (i = 0; i < MEN.length; i++) { var sl = slots[MEN[i].slot]; if (!USED[MEN[i].id] && sl.tags.indexOf('overlap') >= 0 && (sl.z > 0 ? 1 : -1) === sz) { fb = MEN[i]; break; } }
+      if (!fb || side * (fb.pos.x - ax) > -3 || side * (fb.pos.x - ax) < -cfg('mates_overlap_from', 15)) return;
+      if (ovWait > 0 && mem.ovRest[fb.id] > m.t) return;
+      var back = 0;
+      for (i = 0; i < ps.length; i++) { var o = ps[i]; if (o.team !== team || o.off || o.isGK || o === fb || o === owner) continue; if (side * o.pos.x < arx - 1) back++; }
+      if (back < 3) return;
+      ov = mem.ov = { id: fb.id, t0: m.t, spell: owner.gotBallAt, sz: sz };
+    }
+    var p = ps[ov.id], wm = T.ai_wide_margin;
+    var tz = M.clamp(rz + sz * cfg('mates_overlap_wide', 6), -P.HALF_W + wm, P.HALF_W - wm);
+    var tx = Math.min(side * (ax + avx * 0.5) + cfg('mates_overlap_ahead', 10), br.offLine - 1);
+    if (tx - arx < 2) { mem.ov = null; return; }
+    tx = Math.min(tx, side * p.pos.x + 8);
+    setJob(sups, p, side * tx, side * tz, 'overlap', ov.t0);
+  }
+
+  function runTrigger(m, team, br, side, owner) {
+    CHZ.length = 0; CHW.length = 0; RUN_START = false;
+    var settled = m.t - (owner.gotBallAt || m.t) >= cfg('mates_run_settle', 0.3), faceA = Math.abs(M.angDiff(owner.facing, side > 0 ? 0 : Math.PI));
+    var startOk = settled && faceA <= 70 * D2R && side * owner.pos.x >= -20 && oppNear(m, owner.pos.x, owner.pos.z, team) >= 2.5;
+    var keepOk = cfg('mates_run_keep2', 0) >= 0.5 ? faceA <= 100 * D2R && side * owner.pos.x >= -25 : startOk;
+    if (!keepOk) return false;
+    var ps = m.players, i, j;
+    BZ.length = 0; CUT.length = 0;
+    for (i = 0; i < ps.length; i++) { var o = ps[i]; if (o.team === team || o.off || o.isGK) continue; CUT.push(o); }
+    CUT.sort(function (a, b) { return side * b.pos.x - side * a.pos.x || a.id - b.id; });
+    for (i = 0; i < Math.min(4, CUT.length); i++) BZ.push(CUT[i].pos.z);
+    BZ.sort(function (a, b) { return a - b; });
+    if (!BZ.length) return false;
+    var lim = P.HALF_W - 5, line = br.offLine, nz = BZ.length;
+    for (j = -1; j < nz; j++) {
+      var z = j < 0 ? BZ[0] - 5 : j === nz - 1 ? BZ[nz - 1] + 5 : (BZ[j + 1] - BZ[j] >= 7 ? (BZ[j] + BZ[j + 1]) / 2 : NaN);
+      if (!(Math.abs(z) <= lim)) continue;
+      var bx = Math.min(line + 7, P.HALF_L - 6), bz = z * 0.85;
+      if (bx < line + 3) continue;
+      var room = oppNear(m, side * bx, bz, team);
+      if (room < 4) continue;
+      var tx = side * (line - 6), dxl = side * (line - 1) - owner.pos.x, dzl = z - owner.pos.z, fr = (tx - owner.pos.x) / (dxl || 1e-6);
+      if (side * dxl < 6 || !(fr > 0)) continue;
+      apt.x = owner.pos.x; apt.z = owner.pos.z; spt.x = owner.pos.x + dxl * fr; spt.z = owner.pos.z + dzl * fr;
+      var len = Math.sqrt(dxl * dxl + dzl * dzl), v0 = R11.Ball.groundSpeedFor(len, cfg('through_assist_arrive', 10));
+      var lane = laneFast(m, apt, spt, team, v0);
+      if (lane < cfg('mates_run_lane', 0.5)) continue;
+      CHZ.push(z); CHW.push(lane * 2 + Math.min(room, 10) * 0.1 - Math.abs(z) * 0.02);
+    }
+    RUN_START = startOk && CHZ.length > 0;
+    return CHZ.length > 0;
+  }
+  var RUN_START = false;
+
+  function runHold(mem) { return cfg('mates_run_hold', 0.6) + Math.min(1.2, mem.stepUp * 0.3); }
+
+  function timedKeep(m, team, br, side, mem, owner, trig) {
+    var runs = br.runs, ps = m.players, lk = m.ball.lastKick, hold = runHold(mem), line = br.offLine, j;
+    var keep2 = cfg('mates_run_keep2', 0) >= 0.5, grace = keep2 ? cfg('mates_run_grace', 0) : 0, failS = keep2 ? cfg('mates_run_fail', 1) : 0.4;
+    for (var k in mem.tr) {
+      var tr = mem.tr[k], id = +k, p = ps[id];
+      var toHim = !!(lk && lk.pass && lk.team === team && lk.receiver === id);
+      var gone = !p || p.off || !!USED[id] || (!toHim && MEN.indexOf(p) < 0), soft = false;
+      if (!gone && !toHim && (!owner || owner.team !== team || owner.id !== m.human.pid)) {
+        var lost = owner ? owner.team !== team : m.ball.lastTeam !== team;
+        if (lost || !(grace > 0)) gone = true;
+        else { if (!(tr.awayT >= 0)) tr.awayT = m.t; if (m.t - tr.awayT >= grace) { gone = true; soft = true; } }
+      } else if (!gone && !toHim) {
+        tr.awayT = -1;
+        if (trig) tr.failT = -1; else if (tr.failT < 0) tr.failT = m.t;
+        if (tr.failT >= 0 && m.t - tr.failT >= failS) { gone = true; soft = true; }
+      }
+      if (gone) {
+        delete mem.tr[k]; if (runs[k] && runs[k].timed) delete runs[k]; mem.rest[k] = m.t + cfg('mates_run_rest', 1);
+        if (keep2 && soft && cfg('mates_run_after', 0) > 0) mem.after[k] = { until: m.t + cfg('mates_run_after', 0), z: side * p.pos.z + tr.lat * 4 };
+        continue;
+      }
+      var rx = side * p.pos.x, x, z;
+      if (toHim) { x = Math.min(line + 6, P.HALF_L - 4); z = tr.chZ * 0.85; }
+      else {
+        if (trig) {
+          var bj = -1, bd = 6;
+          for (j = 0; j < CHZ.length; j++) { var dz = Math.abs(side * CHZ[j] - tr.chZ); if (dz < bd) { bd = dz; bj = j; } }
+          if (bj >= 0) tr.chZ = side * CHZ[bj];
+        }
+        if (tr.stage === 'set' && (rx <= line - 4 || m.t - tr.setT > 1.2)) { tr.stage = 'go'; tr.t0 = m.t; }
+        if (tr.stage === 'go' && rx >= line - hold - 1.5) { tr.stage = 'hold'; tr.holdT = m.t; tr.holdZ = side * p.pos.z; }
+        if (tr.stage !== 'set' && m.t - tr.t0 > cfg('mates_run_time', 2.5)) { tr.stage = 'set'; tr.setT = m.t; }
+        if (tr.stage === 'set') { x = line - 5; z = tr.chZ - tr.lat * 3; }
+        else if (tr.stage === 'go') { x = line - hold; z = tr.chZ; }
+        else { x = line - hold; z = tr.holdZ + tr.lat * Math.min(6, 3 * (m.t - tr.holdT)); }
+        x = Math.min(x, line - hold);
+      }
+      z = M.clamp(z, -P.HALF_W + 3, P.HALF_W - 3);
+      USED[id] = 1; JX.push(side * x); JZ.push(side * z); nearCount(side * x, side * z);
+      var ux = 8, uz = -0.15 * tr.chZ, ul = Math.sqrt(ux * ux + uz * uz);
+      tr.ux = side * ux / ul; tr.uz = side * uz / ul;
+      runs[k] = { x: side * x, z: side * z, t0: tr.t0, timed: true, ux: tr.ux, uz: tr.uz };
+    }
+  }
+
+  function timedStart(m, team, br, side, mem, owner) {
+    var nOn = 0, fwdOn = false, ps = m.players, slots = m.teams[team].slots, k, i, j;
+    for (k in mem.tr) { nOn++; if (slots[ps[+k].slot].line === 3) fwdOn = true; }
+    var max = Math.round(cfg('mates_run_men', 1)) + (side * owner.pos.x > 0 ? 1 : 0), line = br.offLine, hold = runHold(mem);
+    var wT = cfg('mates_time_cost', 0.8), keep2 = cfg('mates_run_keep2', 0) >= 0.5, view = keep2 && cfg('mates_run_view', 0) >= 0.5;
+    while (nOn < max) {
+      if (keep2 && m.t - mem.runT < cfg('mates_run_gap', 0)) return;
+      var bq = null, bz = 0, bv = -1e9;
+      for (i = 0; i < MEN.length; i++) {
+        var q = MEN[i], sl = slots[q.slot];
+        if (USED[q.id] || mem.tr[q.id] || (mem.rest[q.id] && mem.rest[q.id] > m.t)) continue;
+        if (!(sl.line === 3 || (sl.line === 2 && (sl.tags.indexOf('run') >= 0 || sl.tags.indexOf('box') >= 0)))) continue;
+        if (view && !runSeen(m, q)) continue;
+        for (j = 0; j < CHZ.length; j++) {
+          var taken = false;
+          for (k in mem.tr) if (Math.abs(mem.tr[k].chZ - side * CHZ[j]) < 4) taken = true;
+          if (taken) continue;
+          var v = CHW[j] - wT * 0.5 * timeTo(m, q, side * (line - hold), CHZ[j]) + (fwdOn && sl.line === 2 ? 0.5 : 0);
+          if (v > bv) { bv = v; bq = q; bz = CHZ[j]; }
+        }
+      }
+      if (!bq) return;
+      var cz = side * bz, rzq = side * bq.pos.z, lat = cz > rzq ? 1 : -1;
+      var ux = 8, uz = -0.15 * cz, ul = Math.sqrt(ux * ux + uz * uz);
+      var tr = mem.tr[bq.id] = { stage: side * bq.pos.x > line - 4 ? 'set' : 'go', t0: m.t, setT: m.t, holdT: m.t, holdZ: rzq, chZ: cz, lat: lat, failT: -1,
+        ux: side * ux / ul, uz: side * uz / ul, awayT: -1 };
+      USED[bq.id] = 1; nOn++; mem.runT = m.t; delete mem.after[bq.id];
+      if (slots[bq.slot].line === 3) fwdOn = true;
+      var x = tr.stage === 'set' ? line - 5 : line - hold, z = tr.stage === 'set' ? cz - lat * 3 : cz;
+      br.runs[bq.id] = { x: side * Math.min(x, line - hold), z: side * M.clamp(z, -P.HALF_W + 3, P.HALF_W - 3), t0: tr.t0, timed: true, ux: tr.ux, uz: tr.uz };
+      JX.push(br.runs[bq.id].x); JZ.push(br.runs[bq.id].z); nearCount(br.runs[bq.id].x, br.runs[bq.id].z);
+    }
+  }
+
+  function runSeen(m, q) {
+    var b = m.ball.pos;
+    if (R11.Control && R11.Control.onPicture && R11.Control.onPicture(m, q.pos.x, q.pos.z, 1)) return true;
+    var dx = q.pos.x - b.x, dz = q.pos.z - b.z;
+    return dx * dx + dz * dz <= 625 && (q.pos.z * b.z >= 0 || Math.abs(dz) < 12);
+  }
+
+  function timedEnd(m, br, mem) {
+    for (var k in mem.tr) { delete mem.tr[k]; if (br.runs[k] && br.runs[k].timed) delete br.runs[k]; mem.rest[k] = m.t + cfg('mates_run_rest', 1); }
+  }
+
+  function oldRuns(m, team, br, side, owner) {
+    var ps = m.players, rx = side * owner.pos.x;
+    for (var i = 0; i < ps.length; i++) {
+      var q = ps[i]; if (q.team !== team || q.off || q.isGK) continue;
+      var slot = m.teams[team].slots[q.slot];
+      if (slot.line !== 3 && !(slot.tags.indexOf('overlap') >= 0 && rx > 5)) continue;
+      var run = br.runs[q.id];
+      if (run && (run.box || run.timed)) continue;
+      if (run && m.t - run.t0 > 3.2) { delete br.runs[q.id]; continue; }
+      if (run) continue;
+      var nearLine = Math.abs(side * q.pos.x - br.offLine) < 3;
+      if (nearLine && rx > -20 && m.rng.next() < 0.07) {
+        var tz = M.clamp(q.pos.z + (m.rng.next() - 0.5) * 10, -P.HALF_W + 4, P.HALF_W - 4);
+        br.runs[q.id] = { x: side * Math.min(br.offLine + 14, P.HALF_L - 8), z: tz, t0: m.t };
+      }
+    }
+  }
+
+  var THROW_LINE = [-7, -10, 7, 10], THROW_IN = [-5, -2, 2, 5];
+  function throwJobs(m, team, br, side) {
+    var mem = matesMem(br), r = m.restart, ps = m.players, h = m.human, sups = br.supports || (br.supports = {});
+    if (cfg('mates_throw', 0) < 0.5 || m.phase !== 'stopped' || !r || r.type !== 'throwin' || r.team !== team) { mem.thr = null; return; }
+    var sgn = r.z > 0 ? 1 : -1, tx = r.x, tz = sgn * P.HALF_W, i, j, a;
+    if (!mem.thr || mem.thr.r !== r) mem.thr = { r: r, ids: [-1, -1], t0: m.t };
+    var th = mem.thr, used0 = -1;
+    apt.x = tx; apt.z = tz;
+    for (var kind = 0; kind < 2; kind++) {
+      var bx = 0, bz = 0, bw = -1e9, list = kind === 0 ? THROW_LINE : THROW_IN, inn = kind === 0 ? 2.5 : cfg('mates_throw_in', 10);
+      for (a = 0; a < list.length; a++) {
+        var x = tx + side * list[a], z = tz - sgn * inn;
+        if (Math.abs(x) > P.HALF_L - 2) continue;
+        if (kind === 1 && used0 >= 0 && Math.sqrt((x - sups[used0].x) * (x - sups[used0].x) + (z - sups[used0].z) * (z - sups[used0].z)) < 6) continue;
+        spt.x = x; spt.z = z;
+        var w = laneFast(m, apt, spt, team) * 3 + Math.min(oppNear(m, x, z, team), 8) * 0.15 + side * (x - tx) * 0.03;
+        if (w > bw) { bw = w; bx = x; bz = z; }
+      }
+      if (bw <= -1e9) continue;
+      var bq = null, bt = 1e9, hold = th.ids[kind] >= 0 ? ps[th.ids[kind]] : null, ht = 1e9;
+      for (i = 0; i < ps.length; i++) {
+        var q = ps[i];
+        if (q.team !== team || q.off || q.isGK || q.id === r.taker || q.id === h.pid || sups[q.id]) continue;
+        var tt = timeTo(m, q, bx, bz);
+        if (q === hold) ht = tt;
+        if (tt < bt) { bt = tt; bq = q; }
+      }
+      if (hold && ht < 1e9 && ht < bt + 1.5) { bq = hold; bt = ht; }
+      if (!bq) continue;
+      th.ids[kind] = bq.id;
+      for (j = 0; j < 2; j++) if (j !== kind && th.ids[j] === bq.id) th.ids[j] = -1;
+      sups[bq.id] = { x: bx, z: bz, role: 'throw', t0: th.t0 };
+      bq.target.x = bx; bq.target.z = bz; bq.targetHold = false;
+      if (kind === 0) used0 = bq.id;
+    }
+  }
+
+  function lineSpots(m, team, br, side, mem, ax, az, gap) {
+    var slots = m.teams[team].slots, i, j, shift = cfg('mates_shape_lane', 0) >= 0.5 ? cfg('mates_shape_shift', 4) : 0;
+    apt.x = ax; apt.z = az;
+    for (i = 0; i < MEN.length; i++) {
+      var q = MEN[i], sl = slots[q.slot];
+      if (USED[q.id]) continue;
+      var af = mem.after[q.id];
+      if (af) { if (af.until > m.t) { q.target.x = side * (br.offLine - runHold(mem) - 1); q.target.z = side * M.clamp(af.z, -P.HALF_W + 3, P.HALF_W - 3); continue; } delete mem.after[q.id]; }
+      if (mem.ov && sl.wide && sl.line >= 2 && (sl.z > 0 ? 1 : -1) === mem.ov.sz && q.id !== mem.ov.id) { shiftTo(m, mem, q, q.target.z, -0.5 * q.target.z); continue; }
+      if (sl.line !== 3) { if (shift > 0) shapeLane(m, team, mem, q, ax, az, shift); continue; }
+      var z0 = q.target.z, kz = mem.fwdZ[q.id] || 0, bz = z0, bw = -1e9, near0 = nearHim(q.target.x, z0);
+      for (j = 0; j < FWD_DZ.length; j++) {
+        var z = M.clamp(z0 + side * FWD_DZ[j], -P.HALF_W + T.ai_wide_margin, P.HALF_W - T.ai_wide_margin);
+        if (!spaced(q.target.x, z, ax, az, gap)) continue;
+        if (j > 0 && !near0 && nearHim(q.target.x, z)) continue;
+        spt.x = q.target.x; spt.z = z;
+        var w = laneFast(m, apt, spt, team) + Math.min(oppNear(m, spt.x, z, team), 6) * 0.05 - Math.abs(FWD_DZ[j]) * 0.01 + (FWD_DZ[j] === kz ? 0.15 : 0);
+        if (w > bw) { bw = w; bz = z; mem.fwdZ[q.id] = FWD_DZ[j]; }
+      }
+      shiftTo(m, mem, q, z0, bz - z0);
+    }
+  }
+
+  function shapeLane(m, team, mem, q, ax, az, shift) {
+    var dx = q.target.x - ax, dz = q.target.z - az;
+    if (dx * dx + dz * dz > 625) { shiftTo(m, mem, q, q.target.z, 0); return; }
+    var z0 = q.target.z, kz = mem.fwdZ[q.id] || 0, bz = z0, bw = -1e9, bk = 0, near0 = nearHim(q.target.x, z0);
+    for (var j = -1; j <= 1; j++) {
+      var z = M.clamp(z0 + shift * j, -P.HALF_W + T.ai_wide_margin, P.HALF_W - T.ai_wide_margin);
+      if (j !== 0 && !spaced(q.target.x, z, ax, az, 5)) continue;
+      if (j !== 0 && !near0 && nearHim(q.target.x, z)) continue;
+      spt.x = q.target.x; spt.z = z;
+      var w = laneFast(m, apt, spt, team) + Math.min(oppNear(m, spt.x, z, team), 6) * 0.05 + (j === kz ? 0.15 : 0) - Math.abs(j) * 0.02;
+      if (w > bw) { bw = w; bz = z; bk = j; }
+    }
+    mem.fwdZ[q.id] = bk; shiftTo(m, mem, q, z0, bz - z0);
+  }
+
+  function nearHim(x, z) {
+    var r = cfg('mates_shape_near', 0) >= 0.5 ? cfg('mates_near_r', 0) : 0, dx = x - JAX, dz = z - JAZ;
+    return r > 0 && dx * dx + dz * dz < r * r;
+  }
+
+  function shiftTo(m, mem, q, z0, dz) {
+    var rate = cfg('mates_shift_rate', 0);
+    if (rate > 0) {
+      var s = mem.shZ[q.id] || (mem.shZ[q.id] = { dz: 0, t: -1 }), dt = m.t - s.t;
+      var cur = dt > 0 && dt < 0.15 ? s.dz : dt <= 0 ? s.dz : 0, step = rate * (dt > 0 && dt < 0.15 ? dt : 0.1);
+      dz = cur + M.clamp(dz - cur, -step, step);
+      s.dz = dz; s.t = m.t;
+    }
+    q.target.z = M.clamp(z0 + dz, -P.HALF_W + T.ai_wide_margin, P.HALF_W - T.ai_wide_margin);
+  }
+
+  function targetPace(m, team, br) {
+    var mem = matesMem(br), ps = m.players;
+    var tau = cfg('mates_pace_tau', 0), jump = cfg('mates_pace_jump', 0), vmax = cfg('mates_pace_max', 9);
+    for (var i = 0; i < ps.length; i++) {
+      var p = ps[i]; if (p.team !== team || p.off || p.isGK) continue;
+      var tv = mem.tgt[p.id] || (mem.tgt[p.id] = { x: p.target.x, z: p.target.z, t: m.t, vx: 0, vz: 0 });
+      var dt = m.t - tv.t;
+      if (m.phase === 'play' && dt > 0.05 && dt < 0.35) {
+        if (tau > 0 || jump > 0) {
+          var mx = p.target.x - tv.x, mz = p.target.z - tv.z, k = tau > 0 ? 1 - Math.exp(-dt / tau) : 1, vx = 0, vz = 0;
+          if (!(jump > 0 && mx * mx + mz * mz > jump * jump)) { vx = mx / dt; vz = mz / dt; }
+          tv.vx += (vx - tv.vx) * k; tv.vz += (vz - tv.vz) * k;
+          var vl = Math.sqrt(tv.vx * tv.vx + tv.vz * tv.vz);
+          if (vl > vmax) { tv.vx *= vmax / vl; tv.vz *= vmax / vl; }
+        } else { tv.vx = M.clamp((p.target.x - tv.x) / dt, -9, 9); tv.vz = M.clamp((p.target.z - tv.z) / dt, -9, 9); }
+      }
+      else { tv.vx = 0; tv.vz = 0; }
+      tv.x = p.target.x; tv.z = p.target.z; tv.t = m.t;
+    }
+  }
+
   function laneOpen(m, a, b, team, v0) {
     var worst = 0, o = {};
     var len = M.dist2(a, b) || 1;
@@ -10714,7 +11991,31 @@ window.CONFIG = {
     return 1 - worst;
   }
 
-  R11.Team = { plan: plan, laneOpen: laneOpen, mood: mood };
+  var lnO = { t: 0, d: 0 };
+  function laneFast(m, a, b, team, v0) {
+    var worst = 0, o = lnO;
+    var len = M.dist2(a, b) || 1;
+    var speed = v0 || passSpeed(m, len);
+    var tbMax = -1;
+    for (var i = 0; i < m.players.length; i++) {
+      var q = m.players[i]; if (q.team === team || q.off) continue;
+      M.segDist(q.pos, a, b, o);
+      if (o.t <= 0.02) continue;
+      var threat;
+      if (o.d < 1.0) threat = 1;
+      else {
+        var tq = 0.28 + (o.d - 0.8) / 6.8;
+        if (tbMax < 0) tbMax = R11.Kicks.ballTime(len, speed);
+        if (tq >= tbMax + 0.2 + 1e-6) continue;
+        var tb = R11.Kicks.ballTime(o.t * len, speed);
+        threat = M.clamp((tb - tq + 0.2) / 0.45, 0, 1);
+      }
+      if (threat > worst) { worst = threat; if (worst >= 1) return 0; }
+    }
+    return 1 - worst;
+  }
+
+  R11.Team = { plan: plan, laneOpen: laneOpen, mood: mood, matesOn: matesOn, laneFast: laneFast, lanePred: lanePred, targetPace: targetPace };
 })(window.R11 = window.R11 || {});
 ;
 (function (R11) {
@@ -10726,8 +12027,10 @@ window.CONFIG = {
 
   function sharp(m, p) { return R11.levelOf(m, p.team); }
 
+  var CONF = null;
   function cfg(k, d) {
-    var c = window.CONFIG && window.CONFIG[k];
+    var C = CONF || (CONF = window.CONFIG || null);
+    var c = C && C[k];
     if (c === undefined || c === null) return d;
     return typeof c === 'object' ? c.value : c;
   }
@@ -10744,6 +12047,7 @@ window.CONFIG = {
   }
   function matesLv(m, p) { var lv = personLv(m); return lv >= 0 && p.team === m.human.team ? lv : -1; }
   function cpuLv(m, p) { return R11.dialS(m, p.team) >= 0 ? R11.levelOf(m, p.team) : -1; }
+  function matesHere(m, p) { return matesLv(m, p) >= 0 && !!(R11.Team && R11.Team.matesOn && R11.Team.matesOn(m, p.team)); }
 
   function goTo(p, x, z, urgency, stopDist) {
     var dx = x - p.pos.x, dz = z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz), it = p.intent;
@@ -10809,6 +12113,7 @@ window.CONFIG = {
     if (m.phase === 'stopped' || m.phase === 'kickoff') {
       var r = m.restart;
       if (r && r.type === 'throwin' && p.id === r.taker && !p.throwHold && cfg('ai_throwin_jog', 0) > 0) runTo(p, p.target.x, p.target.z, cfg('ai_throwin_jog', 0), false, cfg('ai_throwin_brake', 2.5), 0.3);
+      else if (r && r.type === 'throwin' && br.supports && br.supports[p.id] && br.supports[p.id].role === 'throw' && matesHere(m, p)) goTo(p, p.target.x, p.target.z, 0.95, 0.3);
       else goTo(p, p.target.x, p.target.z, r && p.id === r.taker ? 0.9 : 0.6, 0.3);
       if (p.targetHold && M.dist2(p.pos, p.target) < 0.9) { it.face = true; it.faceX = p.targetFaceX; it.faceZ = p.targetFaceZ; }
       if (r && r.type === 'throwin' && p.id === r.taker && p.throwHold && !p.act && !takerIsHuman(m, r)) throwAim(m, p, r);
@@ -10825,6 +12130,8 @@ window.CONFIG = {
     if (m.owner === p.id) { carrier(m, p, dt); return; }
     if (p.act) {
       if (p.act.type === 'tackle' && p.act.data && p.act.data.ai) { tackleStep(m, p); return; }
+      var sg = br.supports && br.supports[p.id];
+      if (p.act.done && PL.KICKS[p.act.type] && sg && sg.role === 'go' && br.go && br.go.pid === p.id && cfg('mates_go_follow', 0) >= 0.5 && matesHere(m, p)) { jobRun(m, p, br, sg); return; }
       it.want = Math.min(it.want, 0.4); return;
     }
 
@@ -10838,18 +12145,138 @@ window.CONFIG = {
         return;
       }
     }
+    var mates = matesHere(m, p);
     if (attacking) {
       var run = br.runs && br.runs[p.id];
-      if (run) { goTo(p, run.x, run.z, 1); it.sprint = true; return; }
+      if (run) {
+        if (mates && run.timed) { mateRun(m, p, run.x, run.z, 0, 0, 0, cfg('mates_sprint_from', 5), 0.3); clearWay(m, p); return; }
+        goTo(p, run.x, run.z, 1); it.sprint = true; if (mates) clearWay(m, p); return;
+      }
       var sup = br.supports && br.supports[p.id];
-      if (sup) { goTo(p, sup.x, sup.z, 0.75); return; }
+      if (sup) {
+        if (mates && sup.role) { jobRun(m, p, br, sup); clearWay(m, p); return; }
+        goTo(p, sup.x, sup.z, 0.75); return;
+      }
+      if (mates) { shapeRun(m, p, br); clearWay(m, p); return; }
       goTo(p, p.target.x, p.target.z, urgencyFor(p), 0.8);
       return;
     }
+    if (mates && br.partner && br.presser === p.id) { partnerPress(m, p, dt); return; }
     if (br.presser === p.id || br.press2 === p.id || br.humanPresser === p.id) { press(m, p, dt, br.presser === p.id || br.humanPresser === p.id); return; }
     if (br.cover === p.id && coverRun(m, p)) return;
     if (mark(m, p)) return;
+    if (mates && cfg('mates_def_pace', 0) >= 0.5) { shapeRun(m, p, br); return; }
     goTo(p, p.target.x, p.target.z, urgencyFor(p), 0.8);
+  }
+
+  function mateRun(m, p, x, z, vx, vz, fullFrom, sprintFrom, stopD, stamMin, brake) {
+    var it = p.intent, dx = x - p.pos.x, dz = z - p.pos.z, d = Math.sqrt(dx * dx + dz * dz);
+    var spr = d > sprintFrom && p.stamina > (stamMin === undefined ? cfg('mates_stamina_min', 0.3) : stamMin);
+    var run = PL.topSpeed(p, false), top = spr ? PL.topSpeed(p, true) : run;
+    var close = d > stopD ? Math.sqrt(2 * (brake || cfg('mates_brake', 4)) * (d - stopD)) : 0;
+    if (d < fullFrom) close = Math.min(close, run * 0.6 * d / fullFrom);
+    close = Math.min(close, top);
+    var wx = vx + (d > 1e-6 ? dx / d * close : 0), wz = vz + (d > 1e-6 ? dz / d * close : 0), wl = Math.sqrt(wx * wx + wz * wz);
+    if (spr && p.speed > 3 && cfg('mates_turn_easy', 0) >= 0.5 && wx * p.vel.x + wz * p.vel.z < 0) { spr = false; top = run; }
+    if (wl > top) { wx *= top / wl; wz *= top / wl; wl = top; }
+    if (wl < 0.05) { it.mx = 0; it.mz = 0; it.want = 0; it.sprint = false; return d; }
+    var pv = cfg('mates_plant_v', 0);
+    if (pv > 0 && p.speed > pv && (wx * p.vel.x + wz * p.vel.z) < Math.cos(cfg('mates_plant_deg', 100) * D2R) * wl * p.speed) {
+      it.mx = p.vel.x / p.speed; it.mz = p.vel.z / p.speed; it.want = 0; it.sprint = false; return d;
+    }
+    steerAt(p, wx, wz, spr, run, top);
+    return d;
+  }
+
+  function plantCheck(m, p) {
+    var pv = cfg('mates_plant_v', 0), it = p.intent;
+    if (!(pv > 0) || p.speed <= pv || !(it.want > 0.05) || cfg('mates_plant_more', 0) < 0.5 || !matesHere(m, p)) return false;
+    if (it.mx * p.vel.x + it.mz * p.vel.z >= Math.cos(cfg('mates_plant_deg', 100) * D2R) * p.speed * Math.sqrt(it.mx * it.mx + it.mz * it.mz)) return false;
+    it.mx = p.vel.x / p.speed; it.mz = p.vel.z / p.speed; it.want = 0; it.sprint = false;
+    return true;
+  }
+
+  function steerAt(p, vx, vz, sprint, run, sprTop) {
+    var it = p.intent, vl = Math.sqrt(vx * vx + vz * vz);
+    if (vl < 0.05) { it.want = 0; return; }
+    it.mx = vx / vl; it.mz = vz / vl;
+    it.sprint = sprint && vl > run * 0.9;
+    it.want = M.clamp(vl / (it.sprint ? sprTop : run), 0, 1);
+  }
+
+  function clearWay(m, p) {
+    var dMax = cfg('mates_clear_d', 0), h = m.human, c = m.owner >= 0 ? m.players[m.owner] : null;
+    if (!(dMax > 0) || !c || c.team !== p.team || !h || c.id !== h.pid || c.speed < 2) return;
+    var ux = c.vel.x / c.speed, uz = c.vel.z / c.speed, rx = p.pos.x - c.pos.x, rz = p.pos.z - c.pos.z;
+    var along = rx * ux + rz * uz, lat = -rx * uz + rz * ux;
+    if (along < 0 || along > dMax || Math.abs(lat) > 1.6) return;
+    var it = p.intent, top = PL.topSpeed(p, it.sprint), vx = it.mx * it.want * top, vz = it.mz * it.want * top;
+    var back = vx * ux + vz * uz;
+    if (back < 0) { vx -= back * ux; vz -= back * uz; }
+    var sd = lat >= 0 ? 1 : -1;
+    vx += -uz * sd * 3; vz += ux * sd * 3;
+    steer(p, vx, vz, it.sprint);
+  }
+
+  function jobRun(m, p, br, sup) {
+    var c = m.owner >= 0 ? m.players[m.owner] : null, side = m.attackSide(p.team);
+    var vx = 0, vz = 0, mem = br.matesMem;
+    if (sup.role !== 'go' && sup.role !== 'throw' && c && c.team === p.team) {
+      if (cfg('mates_lead_run', 0) >= 0.5 && mem && mem.ancId === c.id) { vx = mem.avx; vz = mem.avz; } else { vx = c.vel.x; vz = c.vel.z; }
+    }
+    var dt = Math.max(0, m.t - (br.matesT || m.t)), x = sup.x + vx * dt, z = sup.z + vz * dt;
+    var lim = (br.offLine || 0) - 0.8;
+    if (side * x > lim) { x = side * lim; if (side * vx > 0) vx = 0; }
+    var near = cfg('mates_pace_near', 0);
+    if (near > 1 && (vx || vz)) { var ex = x - p.pos.x, ez = z - p.pos.z, k = M.clamp((Math.sqrt(ex * ex + ez * ez) - 1) / (near - 1), 0, 1); vx *= k; vz *= k; }
+    var goF = sup.role === 'go' && br.go && br.go.fwd, sprFrom = goF && cfg('mates_go_carry', 0) >= 0.5 ? cfg('mates_go_sprint2', 5) : cfg('mates_sprint_from', 5);
+    mateRun(m, p, x, z, vx, vz, 0, sprFrom, 0.4, undefined, goF ? cfg('mates_go_brake', 0) : 0);
+  }
+
+  function shapeRun(m, p, br) {
+    var tv = br.matesMem && br.matesMem.tgt ? br.matesMem.tgt[p.id] : null, vx = tv ? tv.vx : 0, vz = tv ? tv.vz : 0;
+    var dt = Math.max(0, m.t - (br.matesT || m.t)), tx = p.target.x + vx * dt, tz = p.target.z + vz * dt;
+    var hold = cfg('mates_flip_hold', 0);
+    var stg = cfg('mates_flip_stagger', 0);
+    if (hold > 0 && stg > 0) { var fbx = m.ball.pos.x - p.pos.x, fbz = m.ball.pos.z - p.pos.z; hold += stg * M.clamp((Math.sqrt(fbx * fbx + fbz * fbz) - 15) / 20, 0, 1); }
+    if (hold > 0 && br.switchT !== undefined && m.t - br.switchT < hold && p.speed > 3 && (tx - p.pos.x) * p.vel.x + (tz - p.pos.z) * p.vel.z < 0) {
+      steer(p, p.vel.x * 0.92, p.vel.z * 0.92, false);
+      return;
+    }
+    var near = cfg('mates_pace_near', 0), ex = tx - p.pos.x, ez = tz - p.pos.z, ed = Math.sqrt(ex * ex + ez * ez);
+    if (near > 1) { var k = M.clamp((ed - 1) / (near - 1), 0, 1); vx *= k; vz *= k; }
+    var ease = cfg('mates_shape_ease', 0), ev = cfg('mates_shape_ease_v', 1.5);
+    if (ease > 0 && ed < ease && vx * vx + vz * vz < ev * ev) { goTo(p, tx, tz, urgencyFor(p), 0.8); plantCheck(m, p); return; }
+    mateRun(m, p, tx, tz, vx, vz, 4, cfg('mates_shape_sprint', 8), 0.8, cfg('mates_shape_stamina', cfg('mates_stamina_min', 0.3)));
+  }
+
+  function partnerPress(m, p, dt) {
+    var c = m.owner >= 0 ? m.players[m.owner] : null, h = m.human, me = h && h.pid >= 0 ? m.players[h.pid] : null;
+    press(m, p, dt, false);
+    if (!c || !me || me.off || p.act) return;
+    var gw = p.pressGate;
+    if (gw && gw.goT >= 0 && m.t - gw.goT < cfg('ai_commit_go', 0.8)) return;
+    var side = m.attackSide(p.team), gx = -side * P.HALF_L, gpt = { x: gx, z: 0 };
+    var hisGoalSide = -side * (me.pos.x - c.pos.x) > 0.4 || M.dist2(me.pos, gpt) < M.dist2(c.pos, gpt) - 0.8;
+    if (!hisGoalSide) return;
+    var dx = gx - c.pos.x, dz = -c.pos.z * 0.6, d = Math.sqrt(dx * dx + dz * dz) || 1, ux = dx / d, uz = dz / d;
+    var nx = -uz, nz = ux;
+    var vAcross = c.vel.x * nx + c.vel.z * nz, hisAcross = (me.pos.x - c.pos.x) * nx + (me.pos.z - c.pos.z) * nz;
+    var myAcross = (p.pos.x - c.pos.x) * nx + (p.pos.z - c.pos.z) * nz, s;
+    if (Math.abs(vAcross) > 1) { s = vAcross > 0 ? 1 : -1; if (hisAcross * s > 0.8) s = -s; }
+    else if (Math.abs(hisAcross) > 0.5) s = hisAcross > 0 ? -1 : 1;
+    else if (p.partnerOn === c.id && m.t - p.partnerT < 0.25) s = p.partnerS;
+    else s = Math.abs(myAcross) > 0.3 ? (myAcross > 0 ? 1 : -1) : ((-c.pos.z * nz) >= 0 ? 1 : -1);
+    p.partnerOn = c.id; p.partnerT = m.t; p.partnerS = s;
+    var gap = cfg('mates_partner_gap', 2.5);
+    var tx = c.pos.x + nx * s * gap + ux * 0.8 + c.vel.x * 0.25, tz = c.pos.z + nz * s * gap + uz * 0.8 + c.vel.z * 0.25;
+    var ex = tx - p.pos.x, ez = tz - p.pos.z, el = Math.sqrt(ex * ex + ez * ez), close = Math.min(el * 2.4, 7.5);
+    var dist = M.dist2(p.pos, c.pos), it = p.intent;
+    steer(p, c.vel.x + (el > 0.01 ? ex / el * close : 0), c.vel.z + (el > 0.01 ? ez / el * close : 0), el > 3);
+    it.face = true; it.faceX = c.pos.x - p.pos.x; it.faceZ = c.pos.z - p.pos.z;
+    it.jockey = dist < 3.5 && c.speed < 4;
+    if (it.jockey) it.sprint = false;
+    plantCheck(m, p);
   }
 
   function urgencyFor(p) {
@@ -11034,11 +12461,13 @@ window.CONFIG = {
         var fb = bd < 2.5;
         it.jockey = true; it.face = true; it.faceX = (fb ? b.pos.x : c.pos.x) - p.pos.x; it.faceZ = (fb ? b.pos.z : c.pos.z) - p.pos.z; it.sprint = false;
       }
+      plantCheck(m, p);
     } else {
       var lead = 0.25 + Math.min(bd, 8) * 0.03;
       var tx = b.pos.x + b.vel.x * lead, tz = b.pos.z + b.vel.z * lead;
       var fx = tx - p.pos.x, fz = tz - p.pos.z, fl = Math.sqrt(fx * fx + fz * fz) || 1;
       steer(p, fx / fl * 9 + c.vel.x * 0.3, fz / fl * 9 + c.vel.z * 0.3, true);
+      plantCheck(m, p);
     }
     if (p.act) return;
     if (p.beatenUntil && m.t < p.beatenUntil) return;
@@ -11182,7 +12611,7 @@ window.CONFIG = {
     var c = m.owner >= 0 ? m.players[m.owner] : null; if (!c) return false;
     var side = m.attackSide(p.team), gx = -side * P.HALF_L;
     var dx = gx - c.pos.x, dz = -c.pos.z * 0.4, d = Math.sqrt(dx * dx + dz * dz) || 1;
-    if (d > 40) return false;
+    if (d > (matesHere(m, p) ? cfg(pKey(matesLv(m, p), 'mates_cover_reach'), cfg('mates_cover_reach', 40)) : 40)) return false;
     var tx = c.pos.x + dx / d * 7 + c.vel.x * 0.6, tz = c.pos.z + dz / d * 7 + c.vel.z * 0.6;
     goTo(p, tx, tz, 1, 0.3);
     p.intent.face = true; p.intent.faceX = c.pos.x - p.pos.x; p.intent.faceZ = c.pos.z - p.pos.z;
@@ -11437,7 +12866,13 @@ window.CONFIG = {
       var tx = side * (P.HALF_L - m.rng.range(5, 11));
       PL.startAction(p, 'cross', { target: { x: tx, z: tz }, curl: (p.pos.z > 0 ? 1 : -1) * side * 3 });
     } else if (o.k === 'clear') {
-      PL.startAction(p, 'clear', { dirX: side, dirZ: (p.pos.z >= 0 ? 1 : -1) * m.rng.range(0.6, 1.3) });
+      var cz = (p.pos.z >= 0 ? 1 : -1) * m.rng.range(0.6, 1.3);
+      var ccl = cpuLv(m, p), cin = ccl >= 0 ? cfg(pKey(ccl, 'clear_in'), 0) : 0;
+      if (cin > 0) {
+        var sMax = M.clamp((P.HALF_W - cin - Math.abs(m.ball.pos.z)) / 42, 0, 0.95), czMax = sMax / Math.sqrt(1 - sMax * sMax);
+        if (Math.abs(cz) > czMax) cz = (cz > 0 ? 1 : -1) * czMax;
+      }
+      PL.startAction(p, 'clear', { dirX: side, dirZ: cz });
     }
   }
 
@@ -13143,7 +14578,12 @@ window.CONFIG = {
     var lk = m.ball.lastKick;
     if (!owner && lk && lk.team === h.team && lk.receiver >= 0 && lk.pass && m.t - lk.t < 3) {
       var rc = m.players[lk.receiver];
-      if (rc && !rc.off && !rc.isGK && h.lastReceiverKick !== lk.t) { h.lastReceiverKick = lk.t; setPid(m, h, rc.id, true); return; }
+      if (rc && !rc.off && !rc.isGK && h.lastReceiverKick !== lk.t) {
+        h.lastReceiverKick = lk.t;
+        var kp = lk.by >= 0 ? m.players[lk.by] : null;
+        h.passData = kp && kp.act && kp.act.type === lk.type && kp.act.data ? kp.act.data : null;
+        setPid(m, h, rc.id, true); return;
+      }
     }
     if (input && input.switchPressed) { var s = switchTarget(m, h, input); if (s) setPid(m, h, s.id); return; }
     var cur = h.pid >= 0 ? m.players[h.pid] : null;
@@ -13300,6 +14740,7 @@ window.CONFIG = {
     var toHim = lk && lk.team === p.team && lk.pass && lk.receiver === p.id && m.t - lk.t < 4;
     var queued = p.queued && p.queued.t === h.queuedT && m.t - p.queued.t < 0.9;
     if (m.owner < 0 && (toHim || queued)) {
+      if (toHim && leadRunOn(m, p, h, lk, it)) return;
       var ox = p.pos.x - b.pos.x, oz = p.pos.z - b.pos.z, ol = Math.sqrt(ox * ox + oz * oz) || 1;
       if (R11.AI.chaseRun && (b.vel.x * ox + b.vel.z * oz) / ol <= cfg('ai_chase_ease_coming', 2)) { looseRun(m, p, it); return; }
       R11.Match.intercept(m, p, 0.9, icpt);
@@ -13315,6 +14756,36 @@ window.CONFIG = {
     it.face = true;
     var c = m.owner >= 0 ? m.players[m.owner] : null, fx = c ? c.pos.x : b.pos.x, fz = c ? c.pos.z : b.pos.z;
     it.faceX = fx - p.pos.x; it.faceZ = fz - p.pos.z;
+  }
+
+  function leadRunOn(m, p, h, lk, it) {
+    var d = h.passData, b = m.ball, gx, gz;
+    if (!d || d.receiver !== p.id) return false;
+    var early;
+    if (d.goX !== undefined && d.goT === lk.t && cfg('pass_go_lead', 0) >= 0.5) { gx = d.goX; gz = d.goZ; early = cfg('pass_go_early', 0); }
+    else if (d.leadX !== undefined && d.leadT === lk.t && cfg('through_lead_run', 0) >= 0.5) { gx = d.leadX; gz = d.leadZ; early = cfg('lead_run_early', 0.1); }
+    else return false;
+    var hs = M.len2(b.vel.x, b.vel.z);
+    if (hs < 1) return false;
+    var vx = b.vel.x / hs, vz = b.vel.z / hs, along = (gx - b.pos.x) * vx + (gz - b.pos.z) * vz;
+    if (along < 0.5) return false;
+    gx = b.pos.x + vx * along; gz = b.pos.z + vz * along;
+    var ex = gx - p.pos.x, ez = gz - p.pos.z, el = Math.sqrt(ex * ex + ez * ez);
+    if (el < cfg('lead_run_meet', 1.2)) return false;
+    var bl = along;
+    var tMe = 0.12 + el / PL.topSpeed(p, true), tBall = R11.Kicks.ballTime(bl, hs);
+    if (tMe > tBall - early) return false;
+    if (cfg('lead_run_watch', 0) >= 0.5) {
+      var tGet = Math.max(tMe, tBall), mg = cfg('lead_run_margin', 0.1);
+      for (var i = 0; i < m.players.length; i++) {
+        var o = m.players[i]; if (o === p || o.off || (o.team === p.team && (o.isGK || o.id === lk.by))) continue;
+        R11.Match.intercept(m, o, 0.9, icpt2);
+        if (icpt2.t <= tGet + (o.team === p.team ? 0 : mg)) return false;
+      }
+    }
+    it.mx = ex / el; it.mz = ez / el; it.want = 1; it.sprint = true;
+    it.face = true; it.faceX = b.pos.x - p.pos.x; it.faceZ = b.pos.z - p.pos.z;
+    return true;
   }
 
   function idleChaser(m, p) {
@@ -13368,7 +14839,7 @@ window.CONFIG = {
 
   function aimDir(p, input, out) {
     var o = out || { x: 0, z: 0, scr: false };
-    o.firm = false; o.off = false;
+    o.firm = false; o.off = false; o.go = false; o.run = false; o.fwd = false;
     var l = M.len2(input.mx, input.mz);
     if (l > 0.2) { o.x = input.mx / l; o.z = input.mz / l; o.scr = true; return o; }
     o.x = Math.cos(p.facing); o.z = Math.sin(p.facing); o.scr = false;
@@ -13392,7 +14863,7 @@ window.CONFIG = {
     if (!(hs > 0)) hs = 1;
     cam.cx = tx * T.camera_follow_x; cam.cy = T.camera_height * hs; cam.cz = P.HALF_W + T.camera_back;
     var fx = tx - cam.cx, fy = -cam.cy, fz = tz * T.view_cam_track_z - 2.5 - cam.cz, fl = Math.sqrt(fx * fx + fy * fy + fz * fz) || 1;
-    cam.fx = fx / fl; cam.fy = fy / fl; cam.fz = fz / fl;
+    cam.fx = fx / fl; cam.fy = fy / fl; cam.fz = fz / fl; cam.fl = fl;
     var rx = -cam.fz, rz = cam.fx, rl = Math.sqrt(rx * rx + rz * rz) || 1;
     cam.rx = rx / rl; cam.rz = rz / rl;
     cam.ux = -cam.rz * cam.fy; cam.uy = cam.rz * cam.fx - cam.rx * cam.fz; cam.uz = cam.rx * cam.fy;
@@ -13410,11 +14881,54 @@ window.CONFIG = {
     return Math.atan2(scrO.v - v0, scrO.u - u0);
   }
 
+  function onPicture(m, x, z, margin) {
+    camSet(m);
+    camUV(x, z, scrO);
+    var hh = Math.max(1, cfg('view_cam_lens_m', 17)) / 2, hw = hh * cfg('pick_view_aspect', 1.6), mg = margin || 0, fl = cam.fl || 1;
+    return Math.abs(scrO.u) * fl <= hw - mg && Math.abs(scrO.v) * fl <= hh - mg * 0.5;
+  }
+
   var pickOk = null;
+  var pickOneLook = false;
   function offsideNow(m, q, side, line, bx) {
     var v = side * (q.pos.x + q.vel.x * 0.15);
     return v > 0.05 && v > bx + 0.05 && v > line + T.offside_margin;
   }
+
+  function goMan(m, p) { return cfg('pick_go_bonus', 0) > 0 ? goPasser(m, p) : null; }
+  function goPasser(m, p) {
+    if (!personOn(m) || p.id !== m.human.pid) return null;
+    var g = m.teams[p.team].brain.go;
+    if (!g || g.recv !== p.id || !(m.t < g.until) || g.pid === p.id) return null;
+    var q = g.pid >= 0 ? m.players[g.pid] : null;
+    return q && !q.off && !q.isGK && q.team === p.team && P.onPitch(q.pos) ? q : null;
+  }
+  var goR = { ux: 0, uz: 0, len: 0 };
+  function goRun(m, q) {
+    if (cfg('pass_go_lead', 0) < 0.5) return null;
+    var g = m.teams[q.team].brain.go;
+    if (!g || g.pid !== q.id) return null;
+    var dx = g.x - q.pos.x, dz = g.z - q.pos.z, dl = Math.sqrt(dx * dx + dz * dz);
+    var gl = typeof g.ux === 'number' && typeof g.uz === 'number' ? M.len2(g.ux, g.uz) : 0;
+    if (gl > 0.5) { goR.ux = g.ux / gl; goR.uz = g.uz / gl; goR.len = isFinite(dl) ? dl : 0; return goR; }
+    if (isFinite(dl) && dl >= 1) { goR.ux = dx / dl; goR.uz = dz / dl; goR.len = dl; return goR; }
+    if (q.speed > 2) { goR.ux = q.vel.x / q.speed; goR.uz = q.vel.z / q.speed; goR.len = 0; return goR; }
+    return null;
+  }
+  function timedRun(m, q) {
+    if (!personOn(m) || q.id === m.human.pid || q.team !== m.human.team) return null;
+    var rs = m.teams[q.team].brain.runs, r = rs ? rs[q.id] : null;
+    return r && r.timed && typeof r.ux === 'number' && typeof r.uz === 'number' && (r.ux !== 0 || r.uz !== 0) ? r : null;
+  }
+  function throughLeadFor(m, p, q) {
+    var r = cfg('through_run_dir', 0) >= 0.5 ? timedRun(m, q) : null;
+    return r ? R11.Kicks.throughLead(m, p, q, r.ux, r.uz) : R11.Kicks.throughLead(m, p, q);
+  }
+  function runDirInto(m, q, data) {
+    var r = q && cfg('through_run_dir', 0) >= 0.5 ? timedRun(m, q) : null;
+    if (r) { data.runUx = r.ux; data.runUz = r.uz; }
+  }
+  function goRunOf(m, p, q) { return p && q && goPasser(m, p) === q ? goRun(m, q) : null; }
 
   function receiverFor(m, p, dir, maxD, ahead, minD, loft, cone1) {
     var side = m.attackSide(p.team), lo = minD === undefined ? 3 : minD;
@@ -13423,9 +14937,15 @@ window.CONFIG = {
     if (scr) { camSet(m); camUV(p.pos.x, p.pos.z, scrO); u0 = scrO.u; v0 = scrO.v; aS = Math.atan2(-dir.z, dir.x); }
     var firmV = !!dir.firm && !loft ? cfg('pass_assist_arrive', 9.5) : 0;
     var offC = !!dir.off && m.o.offside !== false ? cfg('pick_offside_cost', 3) : 0;
-    var line = offC ? R11.Rules.secondLastX(m, 1 - p.team, side) : 0, bxr = side * m.ball.pos.x;
+    var looks2 = cone1 === undefined, goQ = dir.go && looks2 ? goMan(m, p) : null, goB = goQ ? cfg('pick_go_bonus', 0) : 0;
+    var goLag = goQ && !loft ? cfg('pick_go_lag', 0) : 0, goFwd = false, anyFwd = false, goS = -1e9, goLn = goQ && !loft ? cfg('pick_go_lane', 0) : 0;
+    var runB = dir.run && looks2 && personOn(m) ? cfg('pick_run_bonus', 0) : 0, offOn = m.o.offside !== false;
+    var runV = runB > 0 ? cfg('pick_run_view', 0) : 0;
+    var fwdB = dir.fwd && scr && looks2 && !loft && personOn(m) ? cfg('pick_ahead_bonus', 0) : 0;
+    var fwdSec = fwdB > 0 ? cfg('pick_ahead_sector', 22.5) : 0, fwdMin = cfg('pick_ahead_min', 4), fwdLane = cfg('pick_ahead_lane', 0.75);
+    var line = offC || (offOn && (goQ || runB > 0 || fwdB > 0)) ? R11.Rules.secondLastX(m, 1 - p.team, side) : 0, bxr = side * m.ball.pos.x;
     for (var pass = 0; pass < 2; pass++) {
-      if (pass === 1 && cone1 !== undefined) break;
+      if (pass === 1 && (cone1 !== undefined || pickOneLook)) break;
       var cone = cone1 !== undefined ? cone1 : pass === 0 ? T.pass_pick_cone : T.pass_pick_wide, best = null, bs = -1e9, bestOn = null, bsOn = -1e9;
       for (var i = 0; i < m.players.length; i++) {
         var q = m.players[i]; if (q.team !== p.team || q.off || q.id === p.id || (loft && q.isGK)) continue;
@@ -13442,17 +14962,38 @@ window.CONFIG = {
             if (as < ang) ang = as;
           }
         }
+        if (q === goQ && goLag > 0) {
+          var lx = q.pos.x - q.vel.x * goLag, lz = q.pos.z - q.vel.z * goLag, ldx = lx - p.pos.x, ldz = lz - p.pos.z, ld = Math.sqrt(ldx * ldx + ldz * ldz);
+          if (ld > 0.5) {
+            var angL = Math.acos(M.clamp((ldx * dir.x + ldz * dir.z) / ld, -1, 1)) * 180 / Math.PI;
+            if (scr) { camUV(lx, lz, scrO); var asL = Math.abs(M.angDiff(aS, Math.atan2(scrO.v - v0, scrO.u - u0))) * 180 / Math.PI; if (asL < floorS) asL = floorS; if (asL < angL) angL = asL; if (asL < as) as = asL; }
+            if (angL < ang) ang = angL;
+          }
+        }
         if (ang > cone) continue;
+        var ln = loft ? 0 : R11.Team.laneOpen(m, p.pos, q.pos, p.team, firmV > 0 ? R11.Ball.groundSpeedFor(d, firmV) : undefined);
         var s = loft ? -ang / loftA + freeAt(m, q) * T.loft_pick_open
-          : -ang / T.pass_pick_angle - d / T.pass_pick_dist + R11.Team.laneOpen(m, p.pos, q.pos, p.team, firmV > 0 ? R11.Ball.groundSpeedFor(d, firmV) : undefined) * T.pass_pick_open;
-        if (ahead) s += M.clamp(side * q.vel.x, 0, 8) * 0.15;
+          : -ang / T.pass_pick_angle - d / T.pass_pick_dist + ln * T.pass_pick_open;
+        var inSec = fwdB > 0 && pass === 0 && as <= fwdSec && !q.isGK && !(offOn && offsideNow(m, q, side, line, bxr));
+        var fwdQ = inSec && side * dx >= fwdMin && ln >= fwdLane;
+        if (q === goQ && inSec) goFwd = !fwdQ;
+        if (fwdQ && q !== goQ) anyFwd = true;
+        if (fwdQ) s += fwdB;
+        var tr = runB > 0 ? timedRun(m, q) : null;
+        if (tr && offOn && offsideNow(m, q, side, line, bxr)) tr = null;
+        if (ahead) s += M.clamp(tr ? Math.max(side * q.vel.x, side * tr.ux * PL.topSpeed(q, true)) : side * q.vel.x, 0, 8) * 0.15;
+        if (tr) { s += runB; if (pass === 0 && runV > 0 && onPicture(m, q.pos.x, q.pos.z, 1)) s += runV; }
+        if (q === goQ && !(offOn && offsideNow(m, q, side, line, bxr)) && !(goLn > 0 && ln < goLn)) s += goB;
         if (q.isGK) s -= 1.5;
         if (scr) s -= angP * 0.001;
         var off = offC > 0 && offsideNow(m, q, side, line, bxr);
         if (off) s -= offC;
+        if (q === goQ) goS = s;
         if (s > bs) { bs = s; best = q; }
         if (!off && s > bsOn) { bsOn = s; bestOn = q; }
       }
+      if (goFwd && anyFwd && goS + fwdB > bsOn) { bsOn = goS + fwdB; bestOn = goQ; if (bsOn > bs) { bs = bsOn; best = goQ; } }
+      goFwd = false; anyFwd = false;
       if (bestOn) return bestOn;
       if (best) return best;
     }
@@ -13604,6 +15145,8 @@ window.CONFIG = {
     } else {
       d.receiver = nd.receiver; d.target = nd.target;
       if (nd.curl !== undefined) d.curl = nd.curl;
+      if (nd.runUx !== undefined || d.runUx !== undefined) { d.runUx = nd.runUx; d.runUz = nd.runUz; }
+      if (nd.goUx !== undefined || d.goUx !== undefined) { d.goUx = nd.goUx; d.goUz = nd.goUz; d.goLen = nd.goLen; }
       if (L) {
         var s = L.space; s.on = kSpace.on && !(nd.receiver >= 0);
         if (s.on) { s.x = kSpace.x; s.z = kSpace.z; s.ux = kSpace.ux; s.uz = kSpace.uz; s.min = kSpace.min; s.max = kSpace.max; s.inset = kSpace.inset; }
@@ -13746,9 +15289,18 @@ window.CONFIG = {
       data = { aimZ: aimZ, power: power, assist: true, curve: !!curve, target: { x: side * P.HALF_L, z: aimZ * P.GOAL_W / 2 }, pick: pick, far: far, autoSide: !pick };
     } else if (k === 'pass') {
       dir.firm = true;
+      if (personOn(m)) { dir.go = true; if (cfg('pass_s_offside', 0) >= 0.5) dir.off = true; dir.fwd = true; }
       q = receiverFor(m, p, dir, 40, false);
       if (!q && cfg('pass_pick_any', 0) > 0) q = receiverFor(m, p, dir, 40, false, undefined, false, cfg('pass_pick_any', 0));
-      if (q) data = { receiver: q.id, target: meet(m, q, 'pass', power), assist: true, hold: power };
+      if (q) {
+        data = { receiver: q.id, target: meet(m, q, 'pass', power), assist: true, hold: power };
+        var gr = goRunOf(m, p, q);
+        if (gr) {
+          data.goUx = gr.ux; data.goUz = gr.uz; data.goLen = gr.len;
+          var gl = R11.Kicks.goLead ? R11.Kicks.goLead(m, p, q, m.ball.pos, gr.ux, gr.uz, gr.len, power) : null;
+          if (gl) data.target = gl;
+        }
+      }
       else {
         var sd = M.lerp(T.pass_space_min, T.pass_space_max, power);
         data = { receiver: -1, target: P.clampIn({ x: p.pos.x + dir.x * sd, z: p.pos.z + dir.z * sd }, 1), assist: true, hold: power };
@@ -13756,15 +15308,21 @@ window.CONFIG = {
       }
     } else if (k === 'through') {
       dir.firm = true; dir.off = true;
+      if (personOn(m)) { dir.go = true; dir.run = true; }
+      var noBack = personOn(m) && cfg('through_no_back', 0) >= 0.5 && side * dir.x > 0.3, px0 = side * p.pos.x;
+      if (noBack) pickOk = function (c) { return side * c.pos.x > px0 - 2; };
       q = receiverFor(m, p, dir, 45, true);
-      if (q && R11.Kicks.throughLead && cfg('through_assist_switch', 1) >= 0.5 && !R11.Kicks.throughLead(m, p, q)) {
+      pickOk = null;
+      if (q && R11.Kicks.throughLead && cfg('through_assist_switch', 1) >= 0.5 && !throughLeadFor(m, p, q)) {
         var ln = R11.Rules.secondLastX(m, 1 - p.team, side), bxs = side * m.ball.pos.x, offOn = m.o.offside !== false;
-        pickOk = function (c) { return !(offOn && offsideNow(m, c, side, ln, bxs)) && R11.Kicks.throughLead(m, p, c); };
+        pickOneLook = cfg('through_run_keep', 0) >= 0.5 && !!timedRun(m, q) && !(offOn && offsideNow(m, q, side, ln, bxs));
+        var only = pickOneLook && cfg('through_run_only', 0) >= 0.5;
+        pickOk = function (c) { return (!noBack || side * c.pos.x > px0 - 2) && !(offOn && offsideNow(m, c, side, ln, bxs)) && (!only || !!timedRun(m, c)) && throughLeadFor(m, p, c); };
         var q2 = receiverFor(m, p, dir, 45, true);
-        pickOk = null;
+        pickOk = null; pickOneLook = false;
         if (q2) q = q2;
       }
-      if (q) data = { receiver: q.id, target: { x: q.pos.x, z: q.pos.z }, assist: true, hold: power };
+      if (q) { data = { receiver: q.id, target: { x: q.pos.x, z: q.pos.z }, assist: true, hold: power }; runDirInto(m, q, data); }
       else {
         var td = M.lerp(14, 30, power);
         data = { receiver: -1, target: P.clampIn({ x: p.pos.x + dir.x * td, z: p.pos.z + dir.z * td }, 1), assist: true, hold: power };
@@ -14327,7 +15885,7 @@ window.CONFIG = {
     return '';
   }
 
-  R11.Control = { update: update, receiverFor: receiverFor, CHARGE: CHARGE, keeperHint: keeperHint, screenAngle: screenAngle };
+  R11.Control = { update: update, receiverFor: receiverFor, CHARGE: CHARGE, keeperHint: keeperHint, screenAngle: screenAngle, onPicture: onPicture };
 })(window.R11 = window.R11 || {});
 ;
 (function (R11) {
@@ -23498,9 +25056,10 @@ window.CONFIG = {
     var sup = Mood.support(m), size = Mood.size(m);
     return { m: m, support: sup, size: size, home: sup[0] > sup[1] ? 0 : sup[1] > sup[0] ? 1 : -1,
       excite: 0, shotUntil: -1, shotTeam: -1, shotKick: null, pulse: 0, moodDb: 0, moodTarget: 0, quietUntil: -9999,
-      lateBoost: 1, hush: 0, hushTarget: 0, rhythmBoost: 1, lastCheer: -99, lastReact: -99, scoreSeen: '', goalT: -99 };
+      lateBoost: 1, hush: 0, hushTarget: 0, rhythmBoost: 1, lastCheer: -99, lastReact: -99, scoreSeen: '', goalT: -99, settle: 0 };
   };
   function teamOnBall(m) {
+    if (m.restart && m.restart.team >= 0 && (m.phase === 'stopped' || m.phase === 'kickoff') && C('sound_restart_side', 0)) return m.restart.team;
     if (m.owner >= 0 && m.players[m.owner]) return m.players[m.owner].team;
     if (m.ball && m.ball.lastTeam >= 0) return m.ball.lastTeam;
     return m.possession >= 0 ? m.possession : -1;
@@ -23533,7 +25092,7 @@ window.CONFIG = {
       var t = teamOnBall(m);
       if (t >= 0 && m.attackSide) target = dangerOf(m, t) * (mo.support[t] + 0.35 * mo.support[1 - t]);
       if (m.t < mo.shotUntil) { var st = mo.shotTeam >= 0 ? mo.shotTeam : 0; target += 0.35 * (mo.support[st] + 0.35 * mo.support[1 - st]) / (mo.support[0] > mo.support[1] ? mo.support[0] + 0.35 * mo.support[1] : 0.675); }
-    } else if (m.phase === 'goal') target = m.lastGoal && mo.support[m.lastGoal.team] < 0.5 ? 0.1 : m.t - mo.goalT < 6 ? 0.45 : 0.25;
+    } else if (m.phase === 'goal') target = m.lastGoal && mo.support[m.lastGoal.team] < 0.5 ? 0.1 : m.t - mo.goalT < 6 ? 0.45 : Mood.settleTarget(mo, m) > 0 ? C('sound_settle_excite', 0.25) : 0.25;
     else if (m.phase === 'shootout') target = 0.3;
     return clamp(target * mo.lateBoost, 0, 1);
   };
@@ -23558,6 +25117,12 @@ window.CONFIG = {
     }
     mo.hushTarget = hush;
     mo.hush += (hush - mo.hush) * (1 - Math.exp(-dt / 0.6));
+    var st = Mood.settleTarget(mo, m);
+    mo.settle += (st - mo.settle) * (1 - Math.exp(-dt / Math.max(0.05, st > mo.settle ? C('sound_settle_in_s', 1.5) : C('sound_settle_out_s', 0.4))));
+  };
+  Mood.settleTarget = function (mo, m) {
+    if (!(C('sound_settle_db', 0) > 0) || !mo || !m || m.phase !== 'goal' || !m.lastGoal) return 0;
+    return mo.support[m.lastGoal.team] >= 0.5 && m.t - mo.goalT >= C('sound_settle_after_s', 8) ? 1 : 0;
   };
   Mood.view = function (mo, m) {
     if (!mo || !m) return 0.12;
@@ -23793,8 +25358,8 @@ window.CONFIG = {
       }
     }
     if (fl.net) {
-      var ns = fl.net.speed || 4;
-      sfx(out, 'net', clamp(-14 + 10 * clamp((ns - 3) / 15, 0, 1), -14, -4));
+      var ns = fl.net.speed || 4, gtop = fl.inGoal || m.phase === 'goal' ? C('sound_goal_net_top_db', 0) : 0;
+      sfx(out, 'net', clamp(-14 + 10 * clamp((ns - 3) / 15, 0, 1), -14, -4), 1, 0, gtop < 0 ? gtop : '');
       if (fl.net.part === 'outside' && fl.shotTeam >= 0 && !fl.inGoal) { moodCue(out, 'release', {}); re(out, 'ooh', 9, fl.shotTeam, { pri: 4 }); }
     }
     if (fl.bounce >= C('sound_bounce_min', 1.5) && !fl.post && !fl.net) sfx(out, 'bounce', clamp(-36 + 16 * clamp((fl.bounce - 1.5) / 8, 0, 1), -36, -20));
@@ -24181,7 +25746,7 @@ window.CONFIG = {
   var lastOwner = -1, lastBvx = 0, lastBvy = 0, lastBvz = 0, lastNet = null, lastShotKick = null, shotReacted = null, prevBx = 0, crossed = false;
   var R = rng(7331), srcCount = 0, cues = [], frameN = 0, trace = null, stepN = 0, sawWhistle = false, lastDuck = '', menuMode = false;
   var FADE_IN = null, FADE_OUT = null;
-  var lastTargets = {}, vtrace = null, errN = 0, errRun = 0, errAt = -99, failedN = 0, bedTimer = 0, bedSceneDb = 0;
+  var lastTargets = {}, vtrace = null, errN = 0, errRun = 0, errAt = -99, failedN = 0, bedTimer = 0, bedSceneDb = 0, settleDb = 0;
 
   function now() { return ac ? ac.currentTime : 0; }
   function soundError(where, e) {
@@ -24406,7 +25971,8 @@ window.CONFIG = {
     db += C('sound_sfx_db', 0);
     if (/^(kick_|header|touch|catch|parry|punch|tackle|block|punt)/.test(name)) {
       var lift = crowdLiftLu(), kick = name.indexOf('kick_') === 0;
-      db += lift > 0 ? (kick ? C('sound_kick_lift_share', 0.5) : 0.5) * Math.min(lift, 7) : kick ? C('sound_kick_dip', 0) * Math.max(lift, -6) : 0;
+      var field = /^(header|touch|tackle|block)/.test(name);
+      db += lift > 0 ? (kick ? C('sound_kick_lift_share', 0.5) : field ? C('sound_body_lift_share', 0.5) : 0.5) * Math.min(lift, 7) : kick ? C('sound_kick_dip', 0) * Math.max(lift, -6) : 0;
     }
     db = Math.min(top === 'strike' ? C('sound_strike_top_db', C('sound_sfx_top_db', -2.5)) : typeof top === 'number' ? top : C('sound_sfx_top_db', -2.5), db);
     var set = kit[name]; if (!set || !set.length || srcCount > 40) return;
@@ -24430,7 +25996,8 @@ window.CONFIG = {
   }
   function bedLu(e, sw, noEx) {
     e = clamp(e, 0, 1);
-    var A = C('sound_attack_lu', 6), c0 = 2 / (2 + Math.pow(10, -0.8)), m0 = 1 - c0, x1 = noEx ? 0 : Math.pow(10, A / 10) - c0 * Math.pow(10, -0.2) - m0, f = exShare(e);
+    var keep = noEx === true ? 0 : typeof noEx === 'number' ? clamp(noEx, 0, 1) : 1;
+    var A = C('sound_attack_lu', 6), c0 = 2 / (2 + Math.pow(10, -0.8)), m0 = 1 - c0, x1 = keep > 0 ? (Math.pow(10, A / 10) - c0 * Math.pow(10, -0.2) - m0) * keep : 0, f = exShare(e);
     if (sw === undefined) return 10 * Math.log(c0 * Math.pow(10, -0.2 * e) + m0 + (f > 0 ? x1 * f : 0)) / Math.LN10;
     return 10 * Math.log((c0 * Math.pow(10, -0.2 * e) + m0) * Math.pow(10, sw / 10) + (f > 0 ? x1 * f * Math.pow(10, (0.5 + 0.5 * sw) / 10) : 0)) / Math.LN10;
   }
@@ -24440,10 +26007,21 @@ window.CONFIG = {
     return e0 > 0 ? clamp((e - e0) / (1 - e0), 0, 1) : e;
   }
   function excitedOut(t) { return t < goalDuckUntil || (t >= oohOverFrom - 0.02 && t < oohOverUntil) || (t >= riseOverFrom - 0.02 && t < riseOverUntil); }
+  function riseShare(t) {
+    var T = C('sound_build_swell_s', 0);
+    if (!(T > 0) || !(riseSwellFrom >= 0)) return 1;
+    var s = Math.sin(Math.PI / 2 * clamp((t - riseSwellFrom) / T, 0, 1));
+    return s * s;
+  }
+  function exKeep(t) {
+    if (!excitedOut(t)) return 1;
+    if (t < goalDuckUntil || (t >= oohOverFrom - 0.02 && t < oohOverUntil)) return 0;
+    return C('sound_build_swell_keep', 0) ? 1 - riseShare(t) : 0;
+  }
   function bedNowLu(e, noEx) {
     if (!mood) return 0; if (e === undefined) e = mood.excite;
-    if (!C('sound_bed_model', 0)) return bedLu(e) + swellNow(e) * 0.8 + bedSceneDb;
-    return bedLu(e, swellNow(e), noEx || excitedOut(now())) + C('sound_shelf_lu_db', 0) * C('sound_excite_shelf_db', 3) * clamp(e, 0, 1) + mood.moodDb * 0.5 + bedSceneDb;
+    if (!C('sound_bed_model', 0)) return bedLu(e) + swellNow(e) * 0.8 + bedSceneDb + settleDb;
+    return bedLu(e, swellNow(e), noEx ? true : exKeep(now())) + C('sound_shelf_lu_db', 0) * C('sound_excite_shelf_db', 3) * clamp(e, 0, 1) + mood.moodDb * 0.5 + bedSceneDb + settleDb;
   }
   function bedNowLufs() {
     if (!mood) return C('sound_bed_lufs', -23);
@@ -24584,7 +26162,8 @@ window.CONFIG = {
     var A = C('sound_attack_lu', 6), ex1 = 10 * Math.log((Math.pow(10, A / 10) - Math.pow(10, -0.2)) / 2) / Math.LN10;
     var over = excitedOut(t);
     var riseOnly = over && !(t < goalDuckUntil || (t >= oohOverFrom - 0.02 && t < oohOverUntil));
-    var fe = exShare(e), exDb = fe > 0.001 && !over ? T + ex1 + 0.5 - exL + 10 * Math.log(fe) / Math.LN10 + 0.5 * sw : -120, exTau = over ? (riseOnly ? C('sound_excited_out_rise_s', C('sound_excited_out_s', 0.25)) : C('sound_excited_out_s', 0.25)) : 0.25;
+    var keep = exKeep(t), swelling = riseOnly && keep > 1e-4 && keep < 1;
+    var fe = exShare(e), exDb = fe > 0.001 && keep > 1e-4 ? T + ex1 + 0.5 - exL + 10 * Math.log(fe * keep) / Math.LN10 + 0.5 * sw : -120, exTau = swelling ? 0.03 : over ? (riseOnly ? C('sound_excited_out_rise_s', C('sound_excited_out_s', 0.25)) : C('sound_excited_out_s', 0.25)) : 0.25;
     setVoice('roarL', calmDb); setVoice('roarR', calmDb); setVoice('roarC', third); setVoice('exL', exDb, exTau); setVoice('exR', exDb, exTau);
     if (N.shelf) toward('shelf', N.shelf.gain, C('sound_excite_shelf_db', 3) * clamp(e, 0, 1), 0.4);
     var mu = clips.murmur, mv = voice('murmur');
@@ -24632,9 +26211,12 @@ window.CONFIG = {
     try {
       g.gain.setValueAtTime(0.0001, t);
       var acc = (o.accent || 1) * dbg(onsetDb);
-      g.gain.linearRampToValueAtTime(A * acc, t + o.att);
+      if (o.swell) for (var q = 1; q <= 8; q++) g.gain.linearRampToValueAtTime(A * acc * Math.sin(Math.PI * q / 16), t + o.att * q / 8);
+      else g.gain.linearRampToValueAtTime(A * acc, t + o.att);
       if (o.accent && o.accent !== 1) g.gain.setTargetAtTime(A, t + o.att, 0.25);
-      if (o.hold > 0) g.gain.setValueAtTime(A, t + o.att + o.hold);
+      var hEnd = A;
+      if (o.holdDb > 0 && o.hold > (o.holdAt || 0)) { var A2 = A * dbg(-o.holdDb), ha = o.holdAt || 0, ht = Math.max(0.05, o.holdTau || 1); g.gain.setTargetAtTime(A2, t + o.att + ha, ht); hEnd = A2 + (A - A2) * Math.exp(-(o.hold - ha) / ht); }
+      if (o.hold > 0) g.gain.setValueAtTime(hEnd, t + o.att + o.hold);
       g.gain.setTargetAtTime(0, t + o.att + Math.max(0, o.hold), fall / 3);
       if (o.rate1 && o.rate1 !== rate) { s.playbackRate.setValueAtTime(rate, t); s.playbackRate.linearRampToValueAtTime(o.rate1, t + (o.glide || len)); }
       if (o.rate2) s.playbackRate.linearRampToValueAtTime(o.rate2, t + (o.glide2 || len));
@@ -24655,9 +26237,13 @@ window.CONFIG = {
   var lastReactT = -99, reactLu = 0, reactAt = -99;
   function reactNowLu() { return Math.max(0, reactRawLu()); }
   function reactRawLu() { return reactLu - 3 * Math.max(0, now() - reactAt); }
-  function crowdLiftLu() { return Math.max(bedNowLufs() - C('sound_bed_lufs', -23), reactRawLu()); }
+  function crowdLiftLu() {
+    var b = bedNowLufs() - C('sound_bed_lufs', -23), t = now();
+    if (C('sound_hold_lift', 0) && mood && riseLu > -99 && t <= Math.min(riseEnd, riseOff + 0.1)) b = 10 * Math.log(Math.pow(10, b / 10) + Math.pow(10, (riseLu + Mood.sizeDb(mood.size) + mood.moodDb * 0.5) / 10) * riseShare(t)) / Math.LN10;
+    return Math.max(b, reactRawLu());
+  }
   var CAL = { rise: -1.6, ooh: -3.8, groan: -0.85, cheer: 0.5, boo: -6.5, roar: -2.9, applause: -3.3 };
-  var oohWhy = null, riseLu = -120, riseEnd = -1, riseOff = -1, lastOoh = null, oohOverFrom = -1, oohOverUntil = -1, riseOverFrom = -1, riseOverUntil = -1, riseOverPre = -120;
+  var oohWhy = null, riseLu = -120, riseEnd = -1, riseOff = -1, lastOoh = null, oohOverFrom = -1, oohOverUntil = -1, riseOverFrom = -1, riseOverUntil = -1, riseOverPre = -120, riseSwellFrom = -1;
   function riseRoom(own, over, lift) {
     var top = C('sound_build_top_lu', 5.5), e = Math.max(mood.excite, mm ? Mood.target(mood, mm) : 0), b = bedNowLu(e);
     if (!over) return Math.min(own, b >= top - 1 ? b - 6 : 10 * Math.log(Math.pow(10, top / 10) - Math.pow(10, b / 10)) / Math.LN10);
@@ -24668,10 +26254,10 @@ window.CONFIG = {
     var top = C('sound_ooh_top_lu', 7.2);
     own = Math.min(own, top);
     if (team >= 0 && mood.support[team] >= 0.5) {
-      var t = now(), crowd = Math.pow(10, bedNowLu() / 10) + (t <= Math.min(riseEnd, riseOff + 0.1) ? Math.pow(10, riseLu / 10) : 0) + strikesLu(t), cap = C('sound_ooh_floor_top_lu', top);
+      var t = now(), held = t <= Math.min(riseEnd, riseOff + 0.1), crowd = Math.pow(10, bedNowLu() / 10) + (held ? Math.pow(10, riseLu / 10) * riseShare(t) : 0) + strikesLu(t), cap = C('sound_ooh_floor_top_lu', top);
       if (t - riseOverFrom < 0.5 && riseOverPre > -99) { crowd = Math.max(crowd, Math.pow(10, riseOverPre / 10) + strikesLu(t)); cap += C('sound_ooh_quick_db', 0); }
       own = Math.max(own, Math.min(10 * Math.log(crowd) / Math.LN10 + C('sound_ooh_over_lu', 1.5), cap));
-      if (trace) oohWhy = { bed: +bedNowLu().toFixed(2), rise: t <= Math.min(riseEnd, riseOff + 0.1) ? +riseLu.toFixed(2) : null, strikes: +(10 * Math.log(strikesLu(t) + 1e-9) / Math.LN10).toFixed(2), quick: t - riseOverFrom < 0.5, crowd: +(10 * Math.log(crowd) / Math.LN10).toFixed(2) };
+      if (trace) oohWhy = { bed: +bedNowLu().toFixed(2), rise: held ? +riseLu.toFixed(2) : null, share: held ? +riseShare(t).toFixed(2) : null, strikes: +(10 * Math.log(strikesLu(t) + 1e-9) / Math.LN10).toFixed(2), quick: t - riseOverFrom < 0.5, crowd: +(10 * Math.log(crowd) / Math.LN10).toFixed(2) };
     }
     return own;
   }
@@ -24691,12 +26277,14 @@ window.CONFIG = {
     }
     var L = reactLufs(lu + (CAL[k] || 0), team, cu.abs) - (cu.cut || 0), pan = teamPan(team), rv;
     var luNow = L - C('sound_bed_lufs', -23);
-    if (luNow > reactNowLu()) { reactLu = luNow; reactAt = t; }
+    if (luNow > reactNowLu() && !(k === 'rise' && cu.hold && C('sound_hold_lift', 0))) { reactLu = luNow; reactAt = t; }
     if (trace) { trace.push({ t: t, kind: 'react', name: k, lu: cu.lu, team: team, lufs: L, own: +(lu + sup).toFixed(2), renew: ren ? ren.first : undefined, step: stepN, simT: mm ? mm.t : 0, why: k === 'ooh' ? oohWhy : undefined }); oohWhy = null; }
     pulse(k === 'roar' ? 0.25 : k === 'ooh' ? 0.2 : k === 'cheer' ? 0.1 : 0);
     if (k === 'rise') {
-      rv = reactVoice({ tag: 'rise', regions: ['rise', 'excited'], evenRef: ['rise', 'excited'], even: 2, len: (cu.dur || 2) + 1.2, gain: gainFor(c, ['rise', 'excited'], L, 1), att: 0.25, hold: cu.dur || 2, fall: 0.8, pan: pan * 0.7, t: t, pri: cu.pri, holdable: cu.hold });
-      if (rv && cu.hold) { held.push(rv); riseLu = lu + sup; riseEnd = t + 0.25 + (cu.dur || 2); riseOff = Infinity; if (riseOver) { riseOverFrom = t; riseOverUntil = riseEnd; } }
+      var sw0 = C('sound_build_swell_s', 0), swl = riseOver && sw0 > 0 && exKeep(now()) > 0.999 ? sw0 : 0;
+      var att = swl || 0.25, hold = Math.max(0.5, (cu.dur || 2) - Math.max(0, att - 0.25));
+      rv = reactVoice({ tag: 'rise', regions: ['rise', 'excited'], evenRef: ['rise', 'excited'], even: 2, len: (cu.dur || 2) + 1.2, gain: gainFor(c, ['rise', 'excited'], L, 1), att: att, swell: swl > 0, hold: hold, fall: 0.8, pan: pan * 0.7, t: t, pri: cu.pri, holdable: cu.hold });
+      if (rv && cu.hold) { held.push(rv); riseLu = lu + sup; riseEnd = t + att + hold; riseOff = Infinity; riseSwellFrom = swl > 0 ? t : -1; if (riseOver) { riseOverFrom = t; riseOverUntil = riseEnd; } }
     } else if (k === 'ooh') {
       var vs = [];
       if (ren) for (var q = 0; q < ren.voices.length; q++) fadeOut(ren.voices[q], 0.12);
@@ -24728,7 +26316,7 @@ window.CONFIG = {
     for (var i = 0; i < n; i++) {
       var r0 = 0.95 + R() * 0.04, r1 = 1.04 + R() * 0.06, r2 = 0.97 + R() * 0.06;
       reactVoice({ tag: 'roar', cands: 24, regions: C('sound_roar_fall', 0) ? ['rise', 'excited', 'fall'] : ['rise', 'excited'], evenRef: ['excited'], even: C('sound_roar_even_s', 2), evenOnset: C('sound_roar_even_onset_s', 0), onset: C('sound_roar_onset_db', 2.5), len: hold + (short ? 1.6 : 2.6 + 0.6 * R()), gain: gainFor(c, ['excited'], L + 1 + dL, n), att: 0.06 + R() * 0.04, hold: hold * (0.9 + R() * 0.2), fall: fall,
-        pan: clamp((pans[i] || 0) + (R() - 0.5) * 0.15, -1, 1), t: t + i * 0.01 + R() * 0.04, rate0: r0, rate1: r1, glide: 0.28 + R() * 0.15, rate2: r2, glide2: 3.5 + R() * 2, shelf: [5 + R() * 2, 2], accent: short ? 1 : dbg(C('sound_goal_burst_db', 2.3)), pri: 5 });
+        pan: clamp((pans[i] || 0) + (R() - 0.5) * 0.15, -1, 1), t: t + i * 0.01 + R() * 0.04, rate0: r0, rate1: r1, glide: 0.28 + R() * 0.15, rate2: r2, glide2: 3.5 + R() * 2, shelf: [5 + R() * 2, 2], accent: short ? 1 : dbg(C('sound_goal_burst_db', 2.3)), holdDb: short ? 0 : C('sound_goal_hold_db', 0), holdAt: C('sound_goal_hold_at_s', 0.6), holdTau: C('sound_goal_hold_tau_s', 1.2), pri: 5 });
     }
     if (short) return;
     if (C('sound_roar_takes_over', 0)) for (var q = 0; q < reacts.length; q++) { var o = reacts[q]; if (o.tag === 'rise' || (o.tag === 'ooh' && t - o.t < 0.6)) fadeOut(o, 0.06); }
@@ -24856,7 +26444,7 @@ window.CONFIG = {
   };
   function newMatch(m) {
     mm = m; mood = Mood.create(m); lastLog = m.log.length; lastOwner = m.owner; lastNet = m.ball.netHit; lastShotKick = m.ball.lastKick; shotReacted = null;
-    lastOoh = null; riseLu = -120; riseEnd = riseOff = -1; strikes.length = 0; oohOverFrom = oohOverUntil = riseOverFrom = riseOverUntil = -1; riseOverPre = -120;
+    lastOoh = null; riseLu = -120; riseEnd = riseOff = -1; strikes.length = 0; oohOverFrom = oohOverUntil = riseOverFrom = riseOverUntil = -1; riseOverPre = -120; riseSwellFrom = -1;
     prevBx = Math.abs(m.ball.pos.x); sawWhistle = false; rhythm = null; lastRhythm = -999; release();
     for (var i = 0; i < m.log.length; i++) if (m.log[i].type === 'whistle') sawWhistle = true;
   }
@@ -24916,6 +26504,7 @@ window.CONFIG = {
     wasIntro = intro;
     var c = clips.crowd, mu = clips.murmur, T = C('sound_bed_lufs', -23);
     var bed = 1, mur = 1, sfxG = 1, sceneG = 1;
+    settleDb = 0;
     var per = T - 10 * Math.log(2 + Math.pow(10, -0.8)) / Math.LN10;
     if (menu) {
       bed = 0; mur = mu ? dbg(C('sound_menu_lufs', -34) - (per - 8)) : 0; sfxG = 0;
@@ -24927,8 +26516,9 @@ window.CONFIG = {
     }
     if (!menu && mood) {
       var hush = Math.max(mood.hush, mood.hushTarget > 0.99 && m.shootout ? mood.hushTarget : 0);
-      bed *= dbg(-6 * hush + Mood.sizeDb(mood.size) + mood.moodDb * (pre ? 0 : 1));
-      mur *= dbg(2 * hush);
+      settleDb = pre ? 0 : -C('sound_settle_db', 0) * clamp(mood.settle || 0, 0, 1);
+      bed *= dbg(-6 * hush + Mood.sizeDb(mood.size) + mood.moodDb * (pre ? 0 : 1) + settleDb);
+      mur *= dbg(2 * hush + settleDb);
       if (t < goalDuckUntil) bed *= dbg(C('sound_goal_duck_db', -6));
     }
     if (scene === 'replay') sfxG = dbg(C('sound_replay_sfx_db', -12));
@@ -24997,7 +26587,7 @@ window.CONFIG = {
     return { context: ac ? ac.state : 'none', rate: ac ? ac.sampleRate : 0, decode: decodeState, why: decodeFail, clips: Object.keys(clips), kitLeft: kitQueue.length, voices: voices.length,
       sources: srcCount, reacts: reacts.length, scene: scene, volume: vol, gain: Kit.volumeGain(vol), excite: mood ? mood.excite : 0, mood: mood ? mood.moodDb : 0, broken: broken, leads: leadsOf(),
       pauseT: pauseT, pauseSuspended: pauseSusp, hidden: hidden, errors: errN, failed: failedN, swell: swellDb,
-      crowdLu: mood ? crowdLiftLu() : 0, bedLu: mood ? bedNowLu() : 0, exOut: excitedOut(now()) };
+      crowdLu: mood ? crowdLiftLu() : 0, bedLu: mood ? bedNowLu() : 0, settle: mood ? mood.settle : 0, settleDb: settleDb, exOut: excitedOut(now()), riseShare: riseShare(now()), exKeep: exKeep(now()) };
   };
   function leadsOf() { var o = {}; for (var k in clips) o[k] = Math.round(clips[k].lead * (ac ? ac.sampleRate : 48000)); return o; }
   S.clipInfo = function () {

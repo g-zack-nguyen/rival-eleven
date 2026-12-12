@@ -1,5 +1,5 @@
 /* Rival Eleven offline copy (sw.js): made by the Pages build from its template - do not edit */
-/* build 1.4.0-012b15760b84b66e: a cache-first copy of the game's 12 files, each checked against its sha256 */
+/* build 1.5.0-75fc7f791abfda64: a cache-first copy of the game's 12 files, each checked against its sha256 */
 'use strict';
 (function rivalElevenServiceWorker(BUILD, FILES) {
   const SCOPE = new URL('./', self.location.href);
@@ -75,11 +75,11 @@
       }
     })());
   });
-})("1.4.0-012b15760b84b66e", [
+})("1.5.0-75fc7f791abfda64", [
   ["apple-touch-icon.png","c724d6ccf03273ef49b3430e4a8ee54fa0d5836ceafc1b295f55948a644dd1d8"],
   ["favicon.png","06c9381c08b4bc9a2a93b4b63e7a069f5ffb19bc319bd2d0e3912223b52cc3de"],
-  ["game.css","e1247b5eae04b2bd62bb0ed4093ff0a000929d183b3be79383895f47ec44f0df"],
-  ["game.js","2a26f8567aec20717f10d7d82660c702a6e83efb47c36bee70c57aa5c39813e7"],
+  ["game.css","059cdf8596703dee4a6d8912a74088657a3db0ca3ee77dbf33057ee1ea599c39"],
+  ["game.js","6917e808687ac051b58fb21544bea2981eb64e083bc29a680f0684d62c12fb69"],
   ["icon-192.png","d08e19fb298bd6413d848cb450d0d7ffe92ab21acf3618547ac5cbcbf41389a5"],
   ["icon-512.png","903508a0d82e78b5136a9fe47dc154010bed9bdd13c0c58c9006c0104b0613d9"],
   ["index.html","89ae31f9e2c5f156a7afaac11a26f18c6e6c03fedd2feb5ab2064a2c9ffa25b7"],
